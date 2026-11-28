@@ -406,9 +406,9 @@ document.querySelectorAll("[data-open]").forEach(b =>
 
 // say plainly how old the underlying pull is, in case a scheduled run was missed
 (function freshness() {
-  const built = dt("2026-11-28T20:31:58Z");
+  const built = dt("2026-11-28T21:01:17Z");
   const el = document.getElementById("freshness");
-  if (!built) { el.textContent = "Sat 28 Nov, 1:31 PM"; return; }
+  if (!built) { el.textContent = "Sat 28 Nov, 2:01 PM"; return; }
   const mins = Math.round((Date.now() - built) / 60000);
   const age = mins < 90 ? mins + " min ago"
             : mins < 36 * 60 ? Math.round(mins / 60) + "h ago"
