@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-11-29T15:51:28Z",
-    "generated_local": "Sun 29 Nov, 8:51 AM",
-    "scanned": 355,
+    "generated_utc": "2026-11-29T18:15:28Z",
+    "generated_local": "Sun 29 Nov, 11:15 AM",
+    "scanned": 356,
     "surfaced": 35,
     "new": 0,
     "threshold": 60,
@@ -2740,12 +2740,12 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Sam+Barber",
-      "score": 69,
+      "score": 72,
       "score_parts": {
         "demand": 21.1,
         "scarcity": 18.7,
         "markup": 22.4,
-        "timing": 7.0
+        "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
