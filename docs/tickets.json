@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-11-30T22:52:48Z",
-    "generated_local": "Mon 30 Nov, 3:52 PM",
-    "scanned": 632,
-    "surfaced": 67,
-    "new": 0,
+    "generated_utc": "2026-12-01T00:19:09Z",
+    "generated_local": "Mon 30 Nov, 5:19 PM",
+    "scanned": 483,
+    "surfaced": 62,
+    "new": 7,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2656,435 +2656,22 @@
       ]
     },
     {
-      "id": "G5eVZ_9BABVSo",
-      "name": "Colors Presents: R&B Only (21+)",
-      "url": "https://www.universe.com/events/r-b-only-live-charlotte-nc-tickets-GWX9ZJ",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "R&B ONLY"
-      ],
-      "artist_upcoming": 36,
-      "venue": "The Fillmore Charlotte",
-      "city": "Charlotte",
-      "state": "NC",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-01-01T02:00:00Z",
-      "onsale_start": "2026-11-30T14:31:00Z",
-      "onsale_end": "2027-01-01T02:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=R%26B+ONLY",
-      "score": 67,
-      "score_parts": {
-        "demand": 22.0,
-        "scarcity": 20.9,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "G5dIZ_9xi0Q8l",
-      "name": "Tamar Braxton",
-      "url": "https://www.ticketmaster.com/tamar-braxton-houston-texas-04-11-2027/event/3A006578AC91A42B",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-12T00:00:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-04-12T02:00:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-11-30T15:01:00Z",
-          "end": "2027-03-15T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 64,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 18.2,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.4-2.3x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1A7Zk4SGkdWwqtB",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-chicago-illinois-03-07-2027/event/04006573FDC9DA7A",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "House of Blues Chicago",
-      "city": "Chicago",
-      "state": "IL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-08T01:00:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-03-08T01:00:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-11-30T15:00:00Z",
-          "end": "2027-02-09T04:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 64,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 18.2,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.4-2.3x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AAZk4MGkdD9GbH",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-cleveland-ohio-03-05-2027/event/05006577FB5CC63C",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "House of Blues Cleveland",
-      "city": "Cleveland",
-      "state": "OH",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-06T00:30:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-03-06T02:30:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-11-30T15:00:00Z",
-          "end": "2027-02-06T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "T-Mobile\u00ae Concert Perks + Fast Lane",
-          "start": "2026-11-30T15:00:00Z",
-          "end": "2027-03-03T03:00:00Z",
-          "url": "",
-          "how": "T-Mobile\u00ae Concert Perks + Fast Lane"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 64,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 18.2,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.4-2.3x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AeZk4SGkdZuxxl",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-philadelphia-pennsylvania-04-01-2027/event/02006573C03628AB",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "The Fillmore Philadelphia",
-      "city": "Philadelphia",
-      "state": "PA",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-04-02T00:00:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-04-02T02:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 62,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 20.9,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "vvG1VZ_9rPs02Y",
-      "name": "Tamar Braxton",
-      "url": "https://www.ticketmaster.com/tamar-braxton-miami-beach-florida-03-12-2027/event/0D006577A5C643F0",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
-      "city": "Miami Beach",
-      "state": "FL",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-03-13T01:00:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-03-13T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 62,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 20.9,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "G5viZ_93NiVMw",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-new-orleans-louisiana-04-10-2027/event/1B006574A3B34DF2",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "The Fillmore New Orleans",
-      "city": "New Orleans",
-      "state": "LA",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-04-11T00:00:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-04-11T02:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 62,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 20.9,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "G5eVZ_9reV7qt",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-greensboro-north-carolina-02-27-2027/event/2D00657782D04769",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "Piedmont Hall",
-      "city": "Greensboro",
-      "state": "NC",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-28T01:30:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-02-28T02:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 61,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 19.6,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "1kFOvPqvGAukX4C",
-      "name": "An Intimate Evening With Tamar Braxton",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-orlando-florida-03-14-2027/event/220065741D1BE54E",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Tamar Braxton"
-      ],
-      "artist_upcoming": 16,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-14T23:30:00Z",
-      "onsale_start": "2026-11-30T15:00:00Z",
-      "onsale_end": "2027-03-15T00:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tamar+Braxton",
-      "score": 60,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 18.2,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "1A9Zk4yGkdqRVEF",
-      "name": "MJ LIVE  Michael Jackson Tribute Concert",
-      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-06-2026/event/17006579DDBF49C8",
+      "id": "1AvjZ_9GkD-6miv",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-06-2026/event/1700657EE11EEB01",
       "segment": "Music",
       "genre": "Undefined",
       "artists": [
         "MJ LIVE \u2013 Michael Jackson Tribute Concert"
       ],
-      "artist_upcoming": 382,
+      "artist_upcoming": 389,
       "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
       "city": "Las Vegas",
       "state": "NV",
       "capacity": 2200,
       "capacity_source": "venue type",
       "event_date": "2026-12-07T04:30:00Z",
-      "onsale_start": "2026-11-30T17:00:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
       "onsale_end": "2026-12-07T04:30:00Z",
       "presales": [],
       "price_min": null,
@@ -3106,92 +2693,38 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "382 upcoming dates (heavy routing)",
+        "389 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.1x face"
       ]
     },
     {
-      "id": "vvG1YZ_9NlUUgZ",
-      "name": "Amira Elfeky",
-      "url": "https://www.ticketmaster.com/amira-elfeky-dallas-texas-02-13-2027/event/0C006578EBDB6D40",
+      "id": "1AvjZ_9GkD-FXid",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-13-2026/event/1700657EE123EB03",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Undefined",
       "artists": [
-        "Amira Elfeky",
-        "My Upside Down",
-        "Meghan Curtin"
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
       ],
-      "artist_upcoming": 14,
-      "venue": "The Echo Lounge & Music Hall",
-      "city": "Dallas",
-      "state": "TX",
-      "capacity": 1800,
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
       "capacity_source": "venue type",
-      "event_date": "2027-02-14T01:00:00Z",
-      "onsale_start": "2026-11-30T17:00:00Z",
-      "onsale_end": "2027-02-14T03:00:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-11-30T17:00:00Z",
-          "end": "2027-01-17T04:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
+      "event_date": "2026-12-14T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-14T04:30:00Z",
+      "presales": [],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Amira+Elfeky",
-      "score": 60,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
       "score_parts": {
-        "demand": 16.5,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A4vsuK",
-      "name": "Winyah",
-      "url": "https://www.ticketweb.com/event/winyah-bimbos-365-club-tickets/15071353",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Winyah"
-      ],
-      "artist_upcoming": 13,
-      "venue": "Bimbo's 365 Club",
-      "city": "San Francisco",
-      "state": "CA",
-      "capacity": 700,
-      "capacity_source": "exact",
-      "event_date": "2027-03-22T03:00:00Z",
-      "onsale_start": "2026-11-30T17:00:00Z",
-      "onsale_end": "2027-03-22T04:00:00Z",
-      "presales": [],
-      "price_min": 0.0,
-      "price_max": 0.0,
-      "seatgeek_url": "https://seatgeek.com/search?search=Winyah",
-      "score": 60,
-      "score_parts": {
-        "demand": 16.0,
-        "scarcity": 23.3,
+        "demand": 28,
+        "scarcity": 17.7,
         "markup": 15.1,
         "timing": 6.0
       },
@@ -3204,8 +2737,230 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (700 cap)",
-        "est. 1.3-2.1x face"
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
+      "id": "1AvjZ_9GkD-1Cio",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-18-2026/event/1700657EE128EB11",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
+      ],
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2026-12-19T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-19T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
+      "id": "1AvjZ_9GkD-5rih",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-19-2026/event/1700657EE12DEB1B",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
+      ],
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2026-12-20T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-20T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
+      "id": "1AvjZ_9GkD-GXiI",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-20-2026/event/1700657EE133EB28",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
+      ],
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2026-12-21T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-21T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
+      "id": "1AvjZ_9GkD-CCiS",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-26-2026/event/1700657EE138EB33",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
+      ],
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2026-12-27T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-27T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
+      "id": "1AvjZ_9GkD-2riH",
+      "name": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+      "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-27-2026/event/1700657EE13DEB3C",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "MJ LIVE \u2013 Michael Jackson Tribute Concert"
+      ],
+      "artist_upcoming": 389,
+      "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2026-12-28T04:30:00Z",
+      "onsale_start": "2026-12-01T02:00:00Z",
+      "onsale_end": "2026-12-28T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=MJ+LIVE+%E2%80%93+Michael+Jackson+Tribute+Concert",
+      "score": 67,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "389 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
       ]
     },
     {
