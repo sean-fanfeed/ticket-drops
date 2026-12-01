@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-01T00:19:09Z",
-    "generated_local": "Mon 30 Nov, 5:19 PM",
-    "scanned": 483,
+    "generated_utc": "2026-12-01T03:07:17Z",
+    "generated_local": "Mon 30 Nov, 8:07 PM",
+    "scanned": 493,
     "surfaced": 62,
-    "new": 7,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -4275,7 +4275,7 @@
         "The Haunt",
         "Renesans"
       ],
-      "artist_upcoming": 17,
+      "artist_upcoming": 18,
       "venue": "Mercury Ballroom",
       "city": "Louisville",
       "state": "KY",
@@ -4310,9 +4310,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Escape+the+Fate",
-      "score": 60,
+      "score": 61,
       "score_parts": {
-        "demand": 17.6,
+        "demand": 17.9,
         "scarcity": 20.7,
         "markup": 12.0,
         "timing": 10.0
