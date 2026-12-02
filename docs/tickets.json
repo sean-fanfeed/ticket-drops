@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-02T09:21:48Z",
-    "generated_local": "Wed 2 Dec, 2:21 AM",
-    "scanned": 940,
+    "generated_utc": "2026-12-02T11:16:34Z",
+    "generated_local": "Wed 2 Dec, 4:16 AM",
+    "scanned": 941,
     "surfaced": 164,
     "new": 0,
     "threshold": 60,
@@ -3961,7 +3961,7 @@
       "artists": [
         "Haute & Freddy"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 29,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -4019,7 +4019,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Haute+%26+Freddy",
       "score": 76,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.7,
         "scarcity": 20.9,
         "markup": 24.5,
         "timing": 10.0
@@ -4047,7 +4047,7 @@
       "artists": [
         "Haute & Freddy"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 29,
       "venue": "Roxian Theatre Presented By Citizens",
       "city": "McKees Rocks",
       "state": "PA",
@@ -4112,7 +4112,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Haute+%26+Freddy",
       "score": 73,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.7,
         "scarcity": 17.7,
         "markup": 24.5,
         "timing": 10.0
@@ -5724,7 +5724,7 @@
       "artists": [
         "Haute & Freddy"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 29,
       "venue": "The Anthem",
       "city": "Washington",
       "state": "DC",
@@ -5768,7 +5768,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Haute+%26+Freddy",
       "score": 63,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.7,
         "scarcity": 12.8,
         "markup": 19.8,
         "timing": 10.0
