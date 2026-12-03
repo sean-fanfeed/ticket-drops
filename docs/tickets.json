@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-03T08:14:42Z",
-    "generated_local": "Thu 3 Dec, 1:14 AM",
+    "generated_utc": "2026-12-03T12:00:25Z",
+    "generated_local": "Thu 3 Dec, 5:00 AM",
     "scanned": 1071,
     "surfaced": 176,
-    "new": 22,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -5725,72 +5725,6 @@
       ]
     },
     {
-      "id": "1AvbZ_pGkwPot1P",
-      "name": "Hot Wheels Monster Trucks Live Color Bash",
-      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA54692A5",
-      "segment": "Sports",
-      "genre": "Motorsports/Racing",
-      "artists": [
-        "Hot Wheels Monster Trucks Live Color Bash"
-      ],
-      "artist_upcoming": 90,
-      "venue": "Wright State University Nutter Center",
-      "city": "Dayton",
-      "state": "OH",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-08T23:00:00Z",
-      "onsale_start": "2026-12-04T15:00:00Z",
-      "onsale_end": "2027-05-08T23:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-01T15:00:00Z",
-          "end": "2026-12-04T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Hot Wheels Presale",
-          "start": "2026-12-01T15:00:00Z",
-          "end": "2026-12-04T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-04T15:00:00Z",
-          "end": "2027-05-08T23:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hot+Wheels+Monster+Trucks+Live+Color+Bash",
-      "score": 63,
-      "score_parts": {
-        "demand": 27.4,
-        "scarcity": 10.2,
-        "markup": 15.6,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "90 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
       "id": "1AvbZ_pGkwxPID0",
       "name": "Hot Wheels Monster Trucks Live Color Bash",
       "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA2968EE4",
@@ -5893,6 +5827,72 @@
           "name": "VIP Package Onsale",
           "start": "2026-12-04T15:00:00Z",
           "end": "2027-05-09T18:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hot+Wheels+Monster+Trucks+Live+Color+Bash",
+      "score": 63,
+      "score_parts": {
+        "demand": 27.4,
+        "scarcity": 10.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "90 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "1AvbZ_pGkwPot1P",
+      "name": "Hot Wheels Monster Trucks Live Color Bash",
+      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA54692A5",
+      "segment": "Sports",
+      "genre": "Motorsports/Racing",
+      "artists": [
+        "Hot Wheels Monster Trucks Live Color Bash"
+      ],
+      "artist_upcoming": 90,
+      "venue": "Wright State University Nutter Center",
+      "city": "Dayton",
+      "state": "OH",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-08T23:00:00Z",
+      "onsale_start": "2026-12-04T15:00:00Z",
+      "onsale_end": "2027-05-08T23:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-01T15:00:00Z",
+          "end": "2026-12-04T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Hot Wheels Presale",
+          "start": "2026-12-01T15:00:00Z",
+          "end": "2026-12-04T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-04T15:00:00Z",
+          "end": "2027-05-08T23:00:00Z",
           "url": "",
           "how": ""
         }
@@ -12248,7 +12248,7 @@
         "Slayyyter",
         "The Dare"
       ],
-      "artist_upcoming": 34,
+      "artist_upcoming": 35,
       "venue": "WAMU Theater",
       "city": "Seattle",
       "state": "WA",
@@ -12320,7 +12320,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
       "score": 68,
       "score_parts": {
-        "demand": 21.6,
+        "demand": 21.8,
         "scarcity": 17.7,
         "markup": 24.5,
         "timing": 4.0
