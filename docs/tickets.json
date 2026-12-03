@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-03T13:47:34Z",
-    "generated_local": "Thu 3 Dec, 6:47 AM",
-    "scanned": 1077,
-    "surfaced": 176,
-    "new": 0,
+    "generated_utc": "2026-12-03T15:17:14Z",
+    "generated_local": "Thu 3 Dec, 8:17 AM",
+    "scanned": 1118,
+    "surfaced": 180,
+    "new": 4,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2753,7 +2753,7 @@
       "artists": [
         "Sam Barber"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 37,
       "venue": "White Oak Music Hall Lawn",
       "city": "Houston",
       "state": "TX",
@@ -2797,7 +2797,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Sam+Barber",
       "score": 73,
       "score_parts": {
-        "demand": 21.8,
+        "demand": 22.1,
         "scarcity": 18.7,
         "markup": 22.4,
         "timing": 10.0
@@ -12215,12 +12215,12 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
-      "score": 69,
+      "score": 72,
       "score_parts": {
         "demand": 22.6,
         "scarcity": 17.7,
         "markup": 25,
-        "timing": 4.0
+        "timing": 7.0
       },
       "confidence": "low",
       "on_watchlist": false,
@@ -12235,6 +12235,328 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.6-2.8x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AeZkpvGkd0SrQZ",
+      "name": "Treaty Oak Revival - Best Behavior World Tour",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-newark-new-jersey-02-19-2027/event/02006581E4CDE680",
+      "segment": "Music",
+      "genre": "Country",
+      "artists": [
+        "Treaty Oak Revival"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "state": "NJ",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-20T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-02-20T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Venue/Radio Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "AEG Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
+      "score": 61,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 20.8,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.5x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1A4Zk4KGkdCTFWi",
+      "name": "Slayyyter: wor$t man in the world tour",
+      "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-washington-district-of-columbia-06-13-2027/event/15006553CEFC8F6C",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "artist_upcoming": 35,
+      "venue": "The Anthem",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 6000,
+      "capacity_source": "exact",
+      "event_date": "2027-06-14T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-06-14T01:30:00Z",
+      "presales": [
+        {
+          "name": "Amex Presale Tickets\u00ae",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae VIP Packages",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-10T17:45:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Preferred Tickets",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "I.M.P. Email Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Presale for members of the I.M.P. Newsletter."
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-03T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
+      "score": 61,
+      "score_parts": {
+        "demand": 21.8,
+        "scarcity": 12.8,
+        "markup": 19.8,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "est. 1.5-2.4x face",
+        "8 presale(s)"
+      ]
+    },
+    {
+      "id": "vv17fZ_9GkBxYSoE",
+      "name": "Treaty Oak Revival: Best Behavior World Tour",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
+      "segment": "Music",
+      "genre": "Country",
+      "artists": [
+        "Treaty Oak Revival",
+        "Fox N' Vead"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Ruoff Music Center",
+      "city": "Noblesville",
+      "state": "IN",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-07T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-08T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Preferred Seating Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Ruoff Employee Offer",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-10T02:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
+      "score": 61,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 20.8,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.5x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AvZkpvGkdreCUr",
+      "name": "Treaty Oak Revival",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-gilford-new-hampshire-08-13-2027/event/01006581DE08ED9E",
+      "segment": "Music",
+      "genre": "Country",
+      "artists": [
+        "Treaty Oak Revival",
+        "Ole 60",
+        "Austin Meade"
+      ],
+      "artist_upcoming": 40,
+      "venue": "BankNH Pavilion",
+      "city": "Gilford",
+      "state": "NH",
+      "capacity": 12000,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-13T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-08-13T23:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Live Nation Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Bank of NH Cardholder Presale",
+          "start": "2026-12-10T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
+      "score": 60,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 9.3,
+        "markup": 20.8,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~12,000 cap (from venue type)",
+        "est. 1.5-2.5x face",
         "3 presale(s)"
       ]
     },
