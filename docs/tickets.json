@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-03T15:17:14Z",
-    "generated_local": "Thu 3 Dec, 8:17 AM",
-    "scanned": 1118,
+    "generated_utc": "2026-12-03T15:55:54Z",
+    "generated_local": "Thu 3 Dec, 8:55 AM",
+    "scanned": 1067,
     "surfaced": 180,
-    "new": 4,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -5725,9 +5725,9 @@
       ]
     },
     {
-      "id": "1AvbZ_pGkwxPID0",
+      "id": "1AvbZ_pGkwPot1P",
       "name": "Hot Wheels Monster Trucks Live Color Bash",
-      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA2968EE4",
+      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA54692A5",
       "segment": "Sports",
       "genre": "Motorsports/Racing",
       "artists": [
@@ -5739,9 +5739,9 @@
       "state": "OH",
       "capacity": 10000,
       "capacity_source": "venue type",
-      "event_date": "2027-05-08T16:00:00Z",
+      "event_date": "2027-05-08T23:00:00Z",
       "onsale_start": "2026-12-04T15:00:00Z",
-      "onsale_end": "2027-05-08T16:00:00Z",
+      "onsale_end": "2027-05-08T23:00:00Z",
       "presales": [
         {
           "name": "VIP Package Presale",
@@ -5760,7 +5760,7 @@
         {
           "name": "VIP Package Onsale",
           "start": "2026-12-04T15:00:00Z",
-          "end": "2027-05-08T16:00:00Z",
+          "end": "2027-05-08T23:00:00Z",
           "url": "",
           "how": ""
         }
@@ -5857,9 +5857,9 @@
       ]
     },
     {
-      "id": "1AvbZ_pGkwPot1P",
+      "id": "1AvbZ_pGkwxPID0",
       "name": "Hot Wheels Monster Trucks Live Color Bash",
-      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA54692A5",
+      "url": "https://www.ticketmaster.com/hot-wheels-monster-trucks-live-color-dayton-ohio-05-08-2027/event/1600656CA2968EE4",
       "segment": "Sports",
       "genre": "Motorsports/Racing",
       "artists": [
@@ -5871,9 +5871,9 @@
       "state": "OH",
       "capacity": 10000,
       "capacity_source": "venue type",
-      "event_date": "2027-05-08T23:00:00Z",
+      "event_date": "2027-05-08T16:00:00Z",
       "onsale_start": "2026-12-04T15:00:00Z",
-      "onsale_end": "2027-05-08T23:00:00Z",
+      "onsale_end": "2027-05-08T16:00:00Z",
       "presales": [
         {
           "name": "VIP Package Presale",
@@ -5892,7 +5892,7 @@
         {
           "name": "VIP Package Onsale",
           "start": "2026-12-04T15:00:00Z",
-          "end": "2027-05-08T23:00:00Z",
+          "end": "2027-05-08T16:00:00Z",
           "url": "",
           "how": ""
         }
