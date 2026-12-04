@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-04T19:52:55Z",
-    "generated_local": "Fri 4 Dec, 12:52 PM",
-    "scanned": 1194,
+    "generated_utc": "2026-12-04T21:10:17Z",
+    "generated_local": "Fri 4 Dec, 2:10 PM",
+    "scanned": 1196,
     "surfaced": 203,
     "new": 0,
     "threshold": 60,
@@ -9452,7 +9452,7 @@
       "artists": [
         "Alaska Thunderfuck"
       ],
-      "artist_upcoming": 78,
+      "artist_upcoming": 79,
       "venue": "Bear Tooth Theatre",
       "city": "Anchorage",
       "state": "AK",
@@ -9496,7 +9496,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "78 upcoming dates (heavy routing)",
+        "79 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.8-2.9x face",
@@ -11902,7 +11902,7 @@
       "artists": [
         "Alaska Thunderfuck"
       ],
-      "artist_upcoming": 78,
+      "artist_upcoming": 79,
       "venue": "The Republik",
       "city": "Honolulu",
       "state": "HI",
@@ -11946,7 +11946,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "78 upcoming dates (heavy routing)",
+        "79 upcoming dates (heavy routing)",
         "est. 1.6-2.6x face",
         "2 presale(s)"
       ]
