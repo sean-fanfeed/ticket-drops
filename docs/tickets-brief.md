@@ -18,7 +18,7 @@
   Event Sat 30 Jan, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  71 - WWE
+  71 - WWE, WWE Monday Night RAW
   Huntington Center, Toledo OH
   On sale Fri 11 Sep, 8:00 AM (passed)
   Event Mon 7 Dec, 5:30 PM
