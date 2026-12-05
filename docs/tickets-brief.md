@@ -1,4 +1,4 @@
-203 ticket drops scoring 60+ in the next 14 days.
+57 ticket drops scoring 60+ in the next 14 days.
 
   64 - WWE
   PeoplesBank Arena, Hartford CT
@@ -22,12 +22,6 @@
   Huntington Center, Toledo OH
   On sale Fri 11 Sep, 8:00 AM (passed)
   Event Mon 7 Dec, 5:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
-  68 - WWE, WWE Friday Night SmackDown
-  Van Andel Arena, Grand Rapids MI
-  On sale Fri 11 Sep, 8:00 AM (passed)
-  Event Fri 4 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
   75 - WWE
@@ -70,4 +64,10 @@
   PPG Paints Arena, Pittsburgh PA
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Wed 30 Dec, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  67 - WWE Holiday Live Tour, WWE
+  Madison Square Garden, New York NY
+  On sale Fri 2 Oct, 8:00 AM (passed)
+  Event Sat 26 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
