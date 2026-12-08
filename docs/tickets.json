@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-08T02:32:32Z",
-    "generated_local": "Mon 7 Dec, 7:32 PM",
+    "generated_utc": "2026-12-08T03:01:55Z",
+    "generated_local": "Mon 7 Dec, 8:01 PM",
     "scanned": 734,
     "surfaced": 168,
     "new": 0,
@@ -8077,6 +8077,27 @@
           "end": "2026-12-11T04:00:00Z",
           "url": "",
           "how": "Ticketmaster Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-07-20T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
@@ -8101,7 +8122,7 @@
         "42 upcoming dates (heavy routing)",
         "~10,000 cap (from venue type)",
         "est. 1.5-2.5x face",
-        "1 presale(s)"
+        "4 presale(s)"
       ]
     },
     {
