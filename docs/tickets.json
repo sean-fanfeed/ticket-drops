@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-08T21:34:21Z",
-    "generated_local": "Tue 8 Dec, 2:34 PM",
-    "scanned": 1128,
-    "surfaced": 276,
-    "new": 2,
+    "generated_utc": "2026-12-08T22:36:39Z",
+    "generated_local": "Tue 8 Dec, 3:36 PM",
+    "scanned": 1182,
+    "surfaced": 285,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -3130,6 +3130,73 @@
       ]
     },
     {
+      "id": "k7v1F_bf6_tZM",
+      "name": "WWE Monday Night RAW",
+      "url": "https://www.ticketmaster.com/wwe-monday-night-raw-buffalo-new-york-03-22-2027/event/0000658507669037",
+      "segment": "Sports",
+      "genre": "Wrestling",
+      "artists": [
+        "WWE"
+      ],
+      "artist_upcoming": 40,
+      "venue": "KeyBank Center",
+      "city": "Buffalo",
+      "state": "NY",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-22T23:30:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-23T01:30:00Z",
+      "presales": [
+        {
+          "name": "WWE Presales",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "WWE is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-16T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
+      "score": 74,
+      "score_parts": {
+        "demand": 34.6,
+        "scarcity": 10.2,
+        "markup": 19.3,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": true,
+      "resale_multiple": [
+        1.4,
+        2.45
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "on your watchlist",
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.4-2.5x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "1AYZkpvGkd95kUX",
       "name": "WWE Road to WrestleMania",
       "url": "https://www.ticketmaster.com/wwe-road-to-wrestlemania-allentown-pennsylvania-03-25-2027/event/30006581D72C6DBE",
@@ -3201,73 +3268,6 @@
         "~10,000 cap (from venue type)",
         "est. 1.4-2.5x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "k7v1F_bf6_tZM",
-      "name": "WWE Monday Night RAW",
-      "url": "https://www.ticketmaster.com/wwe-monday-night-raw-buffalo-new-york-03-22-2027/event/0000658507669037",
-      "segment": "Sports",
-      "genre": "Wrestling",
-      "artists": [
-        "WWE"
-      ],
-      "artist_upcoming": 40,
-      "venue": "KeyBank Center",
-      "city": "Buffalo",
-      "state": "NY",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-22T23:30:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-23T01:30:00Z",
-      "presales": [
-        {
-          "name": "WWE Presales",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "WWE is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-03-16T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 74,
-      "score_parts": {
-        "demand": 34.6,
-        "scarcity": 10.2,
-        "markup": 19.3,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": true,
-      "resale_multiple": [
-        1.4,
-        2.45
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "on your watchlist",
-        "40 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.4-2.5x face",
-        "3 presale(s)"
       ]
     },
     {
@@ -4244,6 +4244,72 @@
       ]
     },
     {
+      "id": "vv1k7Z_bfxG7UB0q",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027 (18+)",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-boston-massachusetts-05-05-2027/event/0100658522DBA91D",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Paradise Rock Club presented by Citizens",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-05T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-06T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 69,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 22.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "vv1AOvPONGACphcB",
       "name": "Lennon Stella",
       "url": "https://www.ticketmaster.com/lennon-stella-philadelphia-pennsylvania-03-19-2027/event/020065823E59BB7A",
@@ -4593,72 +4659,6 @@
       ]
     },
     {
-      "id": "vv1k7Z_bfxG7UB0q",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027 (18+)",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-boston-massachusetts-05-05-2027/event/0100658522DBA91D",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "Paradise Rock Club presented by Citizens",
-      "city": "Boston",
-      "state": "MA",
-      "capacity": 800,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-05T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-06T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citizens Bank Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
-          "how": "Exclusive Presale for Citizens Bank Cardholders"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 68,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 22.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (800 cap)",
-        "~800 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
       "id": "1ApZkpdGkdB2L18",
       "name": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
       "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-louisville-kentucky-04-27-2027/event/16006583FA3DF290",
@@ -4930,7 +4930,7 @@
       "artists": [
         "Hippie Sabotage"
       ],
-      "artist_upcoming": 24,
+      "artist_upcoming": 25,
       "venue": "The Fillmore Charlotte",
       "city": "Charlotte",
       "state": "NC",
@@ -4974,7 +4974,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
       "score": 67,
       "score_parts": {
-        "demand": 19.6,
+        "demand": 19.8,
         "scarcity": 20.9,
         "markup": 16.1,
         "timing": 10.0
@@ -4991,6 +4991,57 @@
         "small room (1,150 cap)",
         "est. 1.3-2.2x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1A4ZkpeGkdja5wS",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-washington-district-of-columbia-05-09-2027/event/15006582DC24BCB3",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "9:30 CLUB",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 1200,
+      "capacity_source": "exact",
+      "event_date": "2027-05-09T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-10T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 67,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 20.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "est. 1.3-2.2x face",
+        "1 presale(s)"
       ]
     },
     {
@@ -5268,57 +5319,6 @@
       ]
     },
     {
-      "id": "1A4ZkpeGkdja5wS",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-washington-district-of-columbia-05-09-2027/event/15006582DC24BCB3",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "9:30 CLUB",
-      "city": "Washington",
-      "state": "DC",
-      "capacity": 1200,
-      "capacity_source": "exact",
-      "event_date": "2027-05-09T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-10T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 66,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 20.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "est. 1.3-2.2x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "vv1AeZkpeGkdKdqDR",
       "name": "Lyle Lovett and his Small Large Band",
       "url": "https://www.ticketmaster.com/lyle-lovett-and-his-small-large-montclair-new-jersey-05-08-2027/event/02006582D30DDEEF",
@@ -5375,6 +5375,79 @@
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AFZkpeGkeDB4C0",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-detroit-michigan-05-01-2027/event/08006582BBE953A4",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Saint Andrew's Hall",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 1500,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-01T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-02T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-29T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 66,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 19.6,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,500 cap)",
+        "~1,500 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -5565,13 +5638,6 @@
           "how": "Presale for members of the I.M.P. Newsletter."
         },
         {
-          "name": "Ticketmaster Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
           "name": "VIP Package Presale",
           "start": "2026-12-09T18:00:00Z",
           "end": "2026-12-11T03:00:00Z",
@@ -5613,7 +5679,7 @@
       "est_resale_max": null,
       "reasons": [
         "est. 1.5-2.4x face",
-        "9 presale(s)"
+        "8 presale(s)"
       ]
     },
     {
@@ -5904,79 +5970,6 @@
       "reasons": [
         "small room (1,150 cap)",
         "est. 1.4-2.3x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AFZkpeGkeDB4C0",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-detroit-michigan-05-01-2027/event/08006582BBE953A4",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "Saint Andrew's Hall",
-      "city": "Detroit",
-      "state": "MI",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-01T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-02T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-04-29T02:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 65,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 19.6,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.3-2.2x face",
         "4 presale(s)"
       ]
     },
@@ -6638,6 +6631,145 @@
       ]
     },
     {
+      "id": "1ApZkp7Gkdh8RrK",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-mckees-rocks-pennsylvania-05-04-2027/event/16006584DB42F793",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Roxian Theatre Presented By Citizens",
+      "city": "McKees Rocks",
+      "state": "PA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-04T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-05T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 17.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AeZkpdGkdmvNOy",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-philadelphia-pennsylvania-05-08-2027/event/02006583EE063839",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Theatre of Living Arts",
+      "city": "Philadelphia",
+      "state": "PA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-09T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-09T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-09T02:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 17.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "vv17fZ_9GkBxYSoE",
       "name": "Treaty Oak Revival: Best Behavior World Tour",
       "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-noblesville-indiana-05-07-2027/event/0500657EA2C33467",
@@ -6663,7 +6795,7 @@
           "start": "2026-12-09T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
           "url": "",
-          "how": ""
+          "how": "Exclusive Presale for Fans invited by the Artist."
         },
         {
           "name": "Preferred Seating Presale",
@@ -6699,6 +6831,20 @@
           "end": "2027-04-10T02:00:00Z",
           "url": "",
           "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-27T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
@@ -6723,7 +6869,7 @@
         "44 upcoming dates (heavy routing)",
         "~10,000 cap (from venue type)",
         "est. 1.5-2.5x face",
-        "6 presale(s)"
+        "8 presale(s)"
       ]
     },
     {
@@ -7413,72 +7559,6 @@
       ]
     },
     {
-      "id": "1ApZkp7Gkdh8RrK",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-mckees-rocks-pennsylvania-05-04-2027/event/16006584DB42F793",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "Roxian Theatre Presented By Citizens",
-      "city": "McKees Rocks",
-      "state": "PA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-04T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-05T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citizens Bank Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
-          "how": "Exclusive Presale for Citizens Bank Cardholders"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 17.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
       "id": "1ApZkpeGkdIGDVw",
       "name": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
       "url": "https://www.ticketmaster.com/flyleaf-with-lacey-sturm-20th-anniv-mckees-rocks-pennsylvania-04-20-2027/event/16006582E833BD32",
@@ -7751,79 +7831,6 @@
         "~1,500 cap (from venue type)",
         "est. 1.3-2.1x face",
         "6 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AeZkpdGkdmvNOy",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-philadelphia-pennsylvania-05-08-2027/event/02006583EE063839",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "Theatre of Living Arts",
-      "city": "Philadelphia",
-      "state": "PA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-09T00:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-09T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-04-09T02:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 17.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "4 presale(s)"
       ]
     },
     {
@@ -9152,6 +9159,207 @@
       ]
     },
     {
+      "id": "G5eVZ_93TrJLs",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-17-2027/event/2D006574BF7A67F1",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "First Horizon Coliseum",
+      "city": "Greensboro",
+      "state": "NC",
+      "capacity": 15000,
+      "capacity_source": "venue type",
+      "event_date": "2027-09-17T23:45:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-09-18T00:45:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-08T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-09-18T00:45:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 8.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~15,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "G5eVZ_93TOpOG",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-18-2027/event/2D006574BF81680C",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "First Horizon Coliseum",
+      "city": "Greensboro",
+      "state": "NC",
+      "capacity": 15000,
+      "capacity_source": "venue type",
+      "event_date": "2027-09-18T22:45:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-09-18T23:45:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-08T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-09-18T23:45:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 8.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~15,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "G5eVZ_93TxkOJ",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-19-2027/event/2D006574BF886826",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "First Horizon Coliseum",
+      "city": "Greensboro",
+      "state": "NC",
+      "capacity": 15000,
+      "capacity_source": "venue type",
+      "event_date": "2027-09-19T19:15:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-09-19T20:15:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-08T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-09-19T20:15:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 8.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~15,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "1AdZZ_9GkDKHgyP",
       "name": "PBR Team Series: NY Maverick Days",
       "url": "https://www.ticketmaster.com/pbr-team-series-ny-maverick-days-belmont-park-new-york-10-15-2027/event/3000657ED3F35E65",
@@ -9196,87 +9404,6 @@
           "name": "VIP Package Onsale",
           "start": "2026-12-11T15:00:00Z",
           "end": "2027-10-15T23:45:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "2 for 1 Tickets Offer",
-          "start": "2027-01-01T15:00:00Z",
-          "end": "2027-03-31T03:59:00Z",
-          "url": "",
-          "how": "2 for 1 Tickets Offer"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 62,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 7.9,
-        "markup": 15.6,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "161 upcoming dates (heavy routing)",
-        "~16,000 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "5 presale(s)"
-      ]
-    },
-    {
-      "id": "1AdZZ_9GkDKTPyR",
-      "name": "PBR Team Series: NY Maverick Days",
-      "url": "https://www.ticketmaster.com/pbr-team-series-ny-maverick-days-belmont-park-new-york-10-17-2027/event/3000657ED3FE5E6F",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 161,
-      "venue": "UBS Arena",
-      "city": "Belmont Park",
-      "state": "NY",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2027-10-17T19:15:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-10-17T19:15:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "PBR Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-10-17T19:15:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         },
@@ -9388,9 +9515,9 @@
       ]
     },
     {
-      "id": "G5eVZ_93TOpOG",
-      "name": "PBR: Teams",
-      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-18-2027/event/2D006574BF81680C",
+      "id": "1AdZZ_9GkDKTPyR",
+      "name": "PBR Team Series: NY Maverick Days",
+      "url": "https://www.ticketmaster.com/pbr-team-series-ny-maverick-days-belmont-park-new-york-10-17-2027/event/3000657ED3FE5E6F",
       "segment": "Sports",
       "genre": "Rodeo",
       "artists": [
@@ -9398,19 +9525,26 @@
         "PBR: Professional Bull Riders"
       ],
       "artist_upcoming": 161,
-      "venue": "First Horizon Coliseum",
-      "city": "Greensboro",
-      "state": "NC",
-      "capacity": 15000,
+      "venue": "UBS Arena",
+      "city": "Belmont Park",
+      "state": "NY",
+      "capacity": 16000,
       "capacity_source": "venue type",
-      "event_date": "2027-09-18T22:45:00Z",
+      "event_date": "2027-10-17T19:15:00Z",
       "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-09-18T23:45:00Z",
+      "onsale_end": "2027-10-17T19:15:00Z",
       "presales": [
         {
           "name": "Venue Presale",
           "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-08T04:59:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "PBR Presale",
+          "start": "2026-12-07T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
           "url": "",
           "how": ""
         },
@@ -9419,14 +9553,21 @@
           "start": "2026-12-07T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
           "url": "",
-          "how": ""
+          "how": "The artist is offering VIP Packages for this event."
         },
         {
           "name": "VIP Package Onsale",
           "start": "2026-12-11T15:00:00Z",
-          "end": "2027-09-18T23:45:00Z",
+          "end": "2027-10-17T19:15:00Z",
           "url": "",
-          "how": ""
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "2 for 1 Tickets Offer",
+          "start": "2027-01-01T15:00:00Z",
+          "end": "2027-03-31T03:59:00Z",
+          "url": "",
+          "how": "2 for 1 Tickets Offer"
         }
       ],
       "price_min": null,
@@ -9435,7 +9576,7 @@
       "score": 62,
       "score_parts": {
         "demand": 28,
-        "scarcity": 8.2,
+        "scarcity": 7.9,
         "markup": 15.6,
         "timing": 10.0
       },
@@ -9449,143 +9590,9 @@
       "est_resale_max": null,
       "reasons": [
         "161 upcoming dates (heavy routing)",
-        "~15,000 cap (from venue type)",
+        "~16,000 cap (from venue type)",
         "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5eVZ_93TrJLs",
-      "name": "PBR: Teams",
-      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-17-2027/event/2D006574BF7A67F1",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 161,
-      "venue": "First Horizon Coliseum",
-      "city": "Greensboro",
-      "state": "NC",
-      "capacity": 15000,
-      "capacity_source": "venue type",
-      "event_date": "2027-09-17T23:45:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-09-18T00:45:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-08T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-09-18T00:45:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 62,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 8.2,
-        "markup": 15.6,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "161 upcoming dates (heavy routing)",
-        "~15,000 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5eVZ_93TxkOJ",
-      "name": "PBR: Teams",
-      "url": "https://www.ticketmaster.com/pbr-teams-greensboro-north-carolina-09-19-2027/event/2D006574BF886826",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 161,
-      "venue": "First Horizon Coliseum",
-      "city": "Greensboro",
-      "state": "NC",
-      "capacity": 15000,
-      "capacity_source": "venue type",
-      "event_date": "2027-09-19T19:15:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-09-19T20:15:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-08T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-07T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-09-19T20:15:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 62,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 8.2,
-        "markup": 15.6,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "161 upcoming dates (heavy routing)",
-        "~15,000 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
+        "5 presale(s)"
       ]
     },
     {
@@ -12354,7 +12361,7 @@
       "artists": [
         "Hippie Sabotage"
       ],
-      "artist_upcoming": 24,
+      "artist_upcoming": 25,
       "venue": "The Fillmore New Orleans",
       "city": "New Orleans",
       "state": "LA",
@@ -12384,7 +12391,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
       "score": 67,
       "score_parts": {
-        "demand": 19.6,
+        "demand": 19.8,
         "scarcity": 20.9,
         "markup": 16.1,
         "timing": 10.0
@@ -13077,7 +13084,7 @@
       "artists": [
         "Hippie Sabotage"
       ],
-      "artist_upcoming": 24,
+      "artist_upcoming": 25,
       "venue": "House of Blues Houston",
       "city": "Houston",
       "state": "TX",
@@ -13121,7 +13128,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
       "score": 64,
       "score_parts": {
-        "demand": 19.6,
+        "demand": 19.8,
         "scarcity": 18.2,
         "markup": 16.1,
         "timing": 10.0
@@ -13284,6 +13291,79 @@
         "~500 cap (from venue type)",
         "est. 1.6-2.7x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AkZkpeGkeBE1wa",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027 - 18+",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-minneapolis-minnesota-04-20-2027/event/06006582BA9CAC89",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Uptown Theater Minneapolis",
+      "city": "Minneapolis",
+      "state": "MN",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-21T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-04-21T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-24T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 17.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -14045,79 +14125,6 @@
       ]
     },
     {
-      "id": "vv1AkZkpeGkeBE1wa",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027 - 18+",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-minneapolis-minnesota-04-20-2027/event/06006582BA9CAC89",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "Uptown Theater Minneapolis",
-      "city": "Minneapolis",
-      "state": "MN",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-21T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-04-21T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-03-24T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 17.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "1kFZvP-aGA2p7oR",
       "name": "Passion Pit - Spring Tour 2027",
       "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-huntsville-alabama-03-19-2027/event/200065849F58446F",
@@ -14669,7 +14676,7 @@
           "start": "2026-12-09T16:00:00Z",
           "end": "2026-12-11T04:00:00Z",
           "url": "",
-          "how": "Artist Presale"
+          "how": "Exclusive Presale for Fans invited by the Artist."
         },
         {
           "name": "Presale",
@@ -14981,6 +14988,228 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_KN_kryB",
+      "name": "PBR Teams: Rattler Days",
+      "url": "https://www.ticketmaster.com/pbr-teams-rattler-days-fort-worth-texas-10-01-2027/event/0C006538D919EE7A",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Ariat Arena",
+      "city": "Fort Worth",
+      "state": "TX",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-10-02T00:45:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-10-02T01:15:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-10-02T00:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "PBR PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "PBR PRESALE"
+        },
+        {
+          "name": "RATTLERS PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "RATTLERS PRESALE"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.9,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_KN_6XBe",
+      "name": "PBR Teams: Rattler Days",
+      "url": "https://www.ticketmaster.com/pbr-teams-rattler-days-fort-worth-texas-10-02-2027/event/0C006538D91FEE82",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Ariat Arena",
+      "city": "Fort Worth",
+      "state": "TX",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-10-02T23:45:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-10-03T00:15:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-10-02T23:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "PBR PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "PBR PRESALE"
+        },
+        {
+          "name": "RATTLERS PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "RATTLERS PRESALE"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.9,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_KN_FXBu",
+      "name": "PBR Teams: Rattler Days",
+      "url": "https://www.ticketmaster.com/pbr-teams-rattler-days-fort-worth-texas-10-03-2027/event/0C006538D923EE8D",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Ariat Arena",
+      "city": "Fort Worth",
+      "state": "TX",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-10-03T19:15:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-10-03T20:15:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-10-03T18:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "PBR PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "PBR PRESALE"
+        },
+        {
+          "name": "RATTLERS PRESALE",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T15:55:00Z",
+          "url": "",
+          "how": "RATTLERS PRESALE"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 62,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.9,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -15520,6 +15749,204 @@
       ]
     },
     {
+      "id": "vvG1YZ_pEflb_B",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-oklahoma-city-oklahoma-08-06-2027/event/0C006569D4AD867A",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Paycom Center",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "capacity": 18203,
+      "capacity_source": "exact",
+      "event_date": "2027-08-07T00:45:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-08-07T02:45:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-08-07T02:45:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Presales",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 61,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.3,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_pE4_zhY",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-oklahoma-city-oklahoma-08-07-2027/event/0C006569D56786F0",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Paycom Center",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "capacity": 18203,
+      "capacity_source": "exact",
+      "event_date": "2027-08-07T23:45:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-08-08T01:45:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-08-08T01:45:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Presales",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 61,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.3,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_pE4TFL6",
+      "name": "PBR: Teams",
+      "url": "https://www.ticketmaster.com/pbr-teams-oklahoma-city-oklahoma-08-08-2027/event/0C006569D5FC87C7",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Paycom Center",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "capacity": 18203,
+      "capacity_source": "exact",
+      "event_date": "2027-08-08T18:45:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-08-08T20:45:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-08-08T20:45:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Presales",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 61,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 7.3,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "vv1AkZk44GkdueqNu",
       "name": "Slayyyter: wor$t man in the world tour",
       "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-saint-louis-missouri-07-29-2027/event/06006555CD09D8CD",
@@ -15680,72 +16107,6 @@
       ]
     },
     {
-      "id": "G5viZ_9MsV2Zn",
-      "name": "PBR Teams: Stampede Days - Nashville, TN",
-      "url": "https://www.ticketmaster.com/pbr-teams-stampede-days-nashville-tn-nashville-tennessee-09-26-2027/event/1B00657DF1D0F02A",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 161,
-      "venue": "Bridgestone Arena",
-      "city": "Nashville",
-      "state": "TN",
-      "capacity": 20000,
-      "capacity_source": "exact",
-      "event_date": "2027-09-26T19:15:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-09-26T21:15:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-07T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-07T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-09-26T21:15:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 60,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 6.8,
-        "markup": 15.6,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "161 upcoming dates (heavy routing)",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
       "id": "G5viZ_9MsYTZK",
       "name": "PBR Teams: Stampede Days - Nashville, TN",
       "url": "https://www.ticketmaster.com/pbr-teams-stampede-days-nashville-tn-nashville-tennessee-09-24-2027/event/1B00657DF1C3F013",
@@ -15849,6 +16210,72 @@
           "name": "VIP Package Onsale",
           "start": "2026-12-11T16:00:00Z",
           "end": "2027-09-26T01:45:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 60,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 6.8,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_9MsV2Zn",
+      "name": "PBR Teams: Stampede Days - Nashville, TN",
+      "url": "https://www.ticketmaster.com/pbr-teams-stampede-days-nashville-tn-nashville-tennessee-09-26-2027/event/1B00657DF1D0F02A",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Bridgestone Arena",
+      "city": "Nashville",
+      "state": "TN",
+      "capacity": 20000,
+      "capacity_source": "exact",
+      "event_date": "2027-09-26T19:15:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-09-26T21:15:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-09-26T21:15:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         }
@@ -17284,6 +17711,20 @@
           "end": "2026-12-11T06:00:00Z",
           "url": "",
           "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Brit Floyd's VIP Meet & Greet Experience",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Brit Floyd's VIP Performance with Meet & Greet Experience"
         }
       ],
       "price_min": null,
@@ -17309,7 +17750,7 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.3x face",
-        "2 presale(s)"
+        "4 presale(s)"
       ]
     },
     {
@@ -17452,6 +17893,64 @@
       ]
     },
     {
+      "id": "vv1AaZkp7GkeT0XJu",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-santa-ana-california-06-11-2027/event/09006584BF93E98D",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 25,
+      "venue": "The Observatory",
+      "city": "Santa Ana",
+      "state": "CA",
+      "capacity": 1000,
+      "capacity_source": "exact",
+      "event_date": "2027-06-12T02:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-06-12T04:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 68,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 21.6,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,000 cap)",
+        "est. 1.3-2.2x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "vv11e8vPOtx9_ovu",
       "name": "Whitey Morgan and the 78s",
       "url": "https://www.ticketmaster.com/whitey-morgan-and-the-78s-santa-ana-california-02-19-2027/event/090065829897651C",
@@ -17500,64 +17999,6 @@
         "small room (1,000 cap)",
         "est. 1.5-2.6x face",
         "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AaZkp7GkeT0XJu",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-santa-ana-california-06-11-2027/event/09006584BF93E98D",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 24,
-      "venue": "The Observatory",
-      "city": "Santa Ana",
-      "state": "CA",
-      "capacity": 1000,
-      "capacity_source": "exact",
-      "event_date": "2027-06-12T02:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-06-12T04:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 67,
-      "score_parts": {
-        "demand": 19.6,
-        "scarcity": 21.6,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,000 cap)",
-        "est. 1.3-2.2x face",
-        "2 presale(s)"
       ]
     },
     {
@@ -17948,7 +18389,7 @@
       "artists": [
         "Hippie Sabotage"
       ],
-      "artist_upcoming": 24,
+      "artist_upcoming": 25,
       "venue": "House of Blues Las Vegas ",
       "city": "Las Vegas",
       "state": "NV",
@@ -17978,7 +18419,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
       "score": 64,
       "score_parts": {
-        "demand": 19.6,
+        "demand": 19.8,
         "scarcity": 18.2,
         "markup": 16.1,
         "timing": 10.0
@@ -18147,7 +18588,7 @@
       "artists": [
         "Hippie Sabotage"
       ],
-      "artist_upcoming": 24,
+      "artist_upcoming": 25,
       "venue": "House of Blues San Diego",
       "city": "San Diego",
       "state": "CA",
@@ -18191,7 +18632,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
       "score": 64,
       "score_parts": {
-        "demand": 19.6,
+        "demand": 19.8,
         "scarcity": 18.2,
         "markup": 16.1,
         "timing": 10.0
@@ -18262,6 +18703,207 @@
         "~1,200 cap (from venue type)",
         "est. 1.5-2.6x face",
         "1 presale(s)"
+      ]
+    },
+    {
+      "id": "vv170Z_9GkD_Nyi9",
+      "name": "PBR: Teams Series",
+      "url": "https://www.ticketmaster.com/pbr-teams-series-anaheim-california-08-13-2027/event/0900657ED98F9B17",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Honda Center",
+      "city": "Anaheim",
+      "state": "CA",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-14T02:45:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-08-14T03:45:00Z",
+      "presales": [
+        {
+          "name": "PRESALE",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-08-14T03:45:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 64,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 10.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vv170Z_9GkD_Etin",
+      "name": "PBR: Teams Series",
+      "url": "https://www.ticketmaster.com/pbr-teams-series-anaheim-california-08-14-2027/event/0900657ED99E9B2A",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Honda Center",
+      "city": "Anaheim",
+      "state": "CA",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-15T01:45:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-08-15T02:45:00Z",
+      "presales": [
+        {
+          "name": "PRESALE",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-08-15T02:45:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 64,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 10.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "vv170Z_9GkD_lyiU",
+      "name": "PBR: Teams Series",
+      "url": "https://www.ticketmaster.com/pbr-teams-series-anaheim-california-08-15-2027/event/0900657ED9AF9B36",
+      "segment": "Sports",
+      "genre": "Rodeo",
+      "artists": [
+        "PBR: Teams",
+        "PBR: Professional Bull Riders"
+      ],
+      "artist_upcoming": 161,
+      "venue": "Honda Center",
+      "city": "Anaheim",
+      "state": "CA",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-15T19:15:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-08-15T20:15:00Z",
+      "presales": [
+        {
+          "name": "PRESALE",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-07T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-08-15T20:15:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
+      "score": 64,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 10.2,
+        "markup": 15.6,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "161 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -18537,6 +19179,20 @@
       "onsale_end": "2027-02-28T05:00:00Z",
       "presales": [
         {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
           "name": "Artist Presale",
           "start": "2026-12-09T18:00:00Z",
           "end": "2026-12-11T06:00:00Z",
@@ -18565,7 +19221,7 @@
       "reasons": [
         "small room (2,000 cap)",
         "est. 1.3-2.1x face",
-        "1 presale(s)"
+        "3 presale(s)"
       ]
     },
     {
