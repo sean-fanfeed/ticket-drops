@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_utc": "2026-12-07T23:14:55Z",
-    "generated_local": "Mon 7 Dec, 4:14 PM",
-    "scanned": 913,
-    "surfaced": 174,
+    "generated_utc": "2026-12-08T00:44:51Z",
+    "generated_local": "Mon 7 Dec, 5:44 PM",
+    "scanned": 731,
+    "surfaced": 168,
     "new": 0,
     "threshold": 60,
     "days": 14,
@@ -2312,268 +2312,6 @@
       ]
     },
     {
-      "id": "vv1AvZkpdGkdATLmQ",
-      "name": "Will Linley - Could This Be Forever? [MOVED FROM CAFE 939]",
-      "url": "https://www.ticketmaster.com/will-linley-could-this-be-forever-boston-massachusetts-04-09-2027/event/01006583C5FDFB9A",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Will Linley"
-      ],
-      "artist_upcoming": 10,
-      "venue": "Brighton Music Hall presented by Citizens",
-      "city": "Boston",
-      "state": "MA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-09T23:00:00Z",
-      "onsale_start": "2026-12-07T15:00:00Z",
-      "onsale_end": "2027-04-10T01:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Will+Linley",
-      "score": 64,
-      "score_parts": {
-        "demand": 14.6,
-        "scarcity": 18.7,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "G5dIZ_9NEC0fM",
-      "name": "PBR Three-Day Package Ticket Includes Access to All Days",
-      "url": "https://www.ticketmaster.com/pbr-threeday-package-ticket-includes-access-austin-texas-08-20-2027/event/3A006578E73A4537",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders",
-        "Gambler Days"
-      ],
-      "artist_upcoming": 160,
-      "venue": "Moody Center ATX",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-08-20",
-      "onsale_start": "2026-12-07T16:00:00Z",
-      "onsale_end": "2027-08-23T00:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 60,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 10.2,
-        "markup": 15.6,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "160 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A4ekAS",
-      "name": "POINT NORTH - THE MONUMENT WORLD TOUR",
-      "url": "https://www.ticketweb.com/event/point-north-the-crescent-ballroom-tickets/15086173",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Point North"
-      ],
-      "artist_upcoming": 21,
-      "venue": "Crescent Ballroom",
-      "city": "Phoenix",
-      "state": "AZ",
-      "capacity": 550,
-      "capacity_source": "exact",
-      "event_date": "2027-05-03T02:30:00Z",
-      "onsale_start": "2026-12-07T17:00:00Z",
-      "onsale_end": "2027-05-03T05:00:00Z",
-      "presales": [],
-      "price_min": 0.0,
-      "price_max": 0.0,
-      "seatgeek_url": "https://seatgeek.com/search?search=Point+North",
-      "score": 64,
-      "score_parts": {
-        "demand": 18.8,
-        "scarcity": 24.5,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (550 cap)",
-        "est. 1.3-2.1x face"
-      ]
-    },
-    {
-      "id": "vv1AaZkpdGkdbILbK",
-      "name": "PBR Fri - Sat Package",
-      "url": "https://www.ticketmaster.com/pbr-fri-sat-package-anaheim-california-08-14-2027/event/09006583D8A1F613",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 160,
-      "venue": "Honda Center",
-      "city": "Anaheim",
-      "state": "CA",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-08-15T01:45:00Z",
-      "onsale_start": "2026-12-07T18:00:00Z",
-      "onsale_end": "2027-08-15T01:45:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 60,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 10.2,
-        "markup": 15.6,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "160 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
-      "id": "vv1AaZkpdGkdbnTb0",
-      "name": "PBR Sat - Sun Package",
-      "url": "https://www.ticketmaster.com/pbr-sat-sun-package-anaheim-california-08-15-2027/event/09006583D8ABF624",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 160,
-      "venue": "Honda Center",
-      "city": "Anaheim",
-      "state": "CA",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-08-15T19:15:00Z",
-      "onsale_start": "2026-12-07T18:00:00Z",
-      "onsale_end": "2027-08-15T19:15:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 60,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 10.2,
-        "markup": 15.6,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "160 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
-      "id": "vv1AaZkpdGkdbtRbq",
-      "name": "PBR Three-Day Package",
-      "url": "https://www.ticketmaster.com/pbr-threeday-package-anaheim-california-08-15-2027/event/09006583D8A6F61D",
-      "segment": "Sports",
-      "genre": "Rodeo",
-      "artists": [
-        "PBR: Teams",
-        "PBR: Professional Bull Riders"
-      ],
-      "artist_upcoming": 160,
-      "venue": "Honda Center",
-      "city": "Anaheim",
-      "state": "CA",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-08-16T01:45:00Z",
-      "onsale_start": "2026-12-07T18:00:00Z",
-      "onsale_end": "2027-08-16T01:45:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=PBR%3A+Teams",
-      "score": 60,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 10.2,
-        "markup": 15.6,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "160 upcoming dates (heavy routing)",
-        "~10,000 cap (from venue type)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
       "id": "1kAOvP_SGA13yKD",
       "name": "Monster Jam",
       "url": "https://www.ticketmaster.com/monster-jam-lexington-kentucky-05-22-2027/event/160065673A4B94FB",
@@ -4123,7 +3861,7 @@
       "artists": [
         "David Kushner"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "9:30 CLUB",
       "city": "Washington",
       "state": "DC",
@@ -4160,7 +3898,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.7,
         "markup": 15.1,
         "timing": 10.0
@@ -4515,6 +4253,85 @@
       ]
     },
     {
+      "id": "vv1AvZkpvGkdS4x7f",
+      "name": "David Kushner",
+      "url": "https://www.ticketmaster.com/david-kushner-boston-massachusetts-04-11-2027/event/01006581F3562114",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 32,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-11T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-12T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-05T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "vv1AvZkpdGkdFI8wr",
       "name": "Absolutely: Paracosm The Tour",
       "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-boston-massachusetts-04-15-2027/event/01006583C8A10C9E",
@@ -4720,85 +4537,6 @@
       ]
     },
     {
-      "id": "vv1AvZkpvGkdS4x7f",
-      "name": "David Kushner",
-      "url": "https://www.ticketmaster.com/david-kushner-boston-massachusetts-04-11-2027/event/01006581F3562114",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "David Kushner"
-      ],
-      "artist_upcoming": 31,
-      "venue": "Citizens House of Blues Boston",
-      "city": "Boston",
-      "state": "MA",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-11T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-04-12T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-04-05T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Citizens Bank Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
-          "how": "Exclusive Presale for Citizens Bank Cardholders"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "5 presale(s)"
-      ]
-    },
-    {
       "id": "vvG1zZ_9V-4GGk",
       "name": "David Kushner World Tour",
       "url": "https://www.ticketmaster.com/david-kushner-world-tour-atlanta-georgia-04-17-2027/event/0E00657D2154C306",
@@ -4807,7 +4545,7 @@
       "artists": [
         "David Kushner"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "Buckhead Theatre by SCANA Energy",
       "city": "Atlanta",
       "state": "GA",
@@ -4872,7 +4610,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
       "score": 64,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -7806,6 +7544,178 @@
       ]
     },
     {
+      "id": "G5dIZ_b6kqkIg",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-houston-texas-03-10-2027/event/3A006581C6746A35",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-11T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-11T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-02-11T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-04T04:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1k8Z_9jeG7s2JC",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-chicago-illinois-04-02-2027/event/0400657702C4F98E",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Chicago",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-03T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-04-03T00:00:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-06T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-27T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "G5dIZ_b2CUt2e",
       "name": "Absolutely: Paracosm The Tour",
       "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-houston-texas-04-10-2027/event/3A006583CEDA93C2",
@@ -7924,178 +7834,6 @@
       ]
     },
     {
-      "id": "G5dIZ_b6kqkIg",
-      "name": "David Kushner World Tour",
-      "url": "https://www.ticketmaster.com/david-kushner-world-tour-houston-texas-03-10-2027/event/3A006581C6746A35",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "David Kushner"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-11T01:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-03-11T03:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-02-11T04:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-03-04T04:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1k8Z_9jeG7s2JC",
-      "name": "David Kushner World Tour",
-      "url": "https://www.ticketmaster.com/david-kushner-world-tour-chicago-illinois-04-02-2027/event/0400657702C4F98E",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "David Kushner"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Chicago",
-      "city": "Chicago",
-      "state": "IL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-03T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-04-03T00:00:00Z",
-      "presales": [
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-03-06T04:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-03-27T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
-      ]
-    },
-    {
       "id": "vv11vOvPOtqO_vv5",
       "name": "David Kushner World Tour\u00a0",
       "url": "https://www.ticketmaster.com/david-kushner-world-tour-minneapolis-minnesota-03-31-2027/event/060065829760641A",
@@ -8104,7 +7842,7 @@
       "artists": [
         "David Kushner"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "Uptown Theater Minneapolis",
       "city": "Minneapolis",
       "state": "MN",
@@ -8162,7 +7900,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
       "score": 64,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -9386,6 +9124,48 @@
       ]
     },
     {
+      "id": "vvG1YZ_b2MrXUx",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-dallas-texas-03-12-2027/event/0C006583F77BEDA2",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Dallas ",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-13T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-13T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 61,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
       "id": "vv1A6Zk4SGkdExQoC",
       "name": "The Sweet Caroline Tour Starring Jay White",
       "url": "https://www.ticketmaster.com/the-sweet-caroline-tour-starring-jay-waukegan-illinois-03-20-2027/event/07006573E789A44E",
@@ -9757,48 +9537,6 @@
         "160 upcoming dates (heavy routing)",
         "est. 1.3-2.2x face",
         "3 presale(s)"
-      ]
-    },
-    {
-      "id": "vvG1YZ_b2MrXUx",
-      "name": "David Kushner World Tour",
-      "url": "https://www.ticketmaster.com/david-kushner-world-tour-dallas-texas-03-12-2027/event/0C006583F77BEDA2",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "David Kushner"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Dallas ",
-      "city": "Dallas",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-13T01:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-03-13T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
-      "score": 60,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face"
       ]
     },
     {
@@ -11212,7 +10950,7 @@
       "artists": [
         "David Kushner"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "The Castro Theatre",
       "city": "San Francisco",
       "state": "CA",
@@ -11225,14 +10963,14 @@
         {
           "name": "APE Presale",
           "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
           "url": "",
           "how": "APE Presale"
         },
         {
           "name": "Artist Presale",
           "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
           "url": "",
           "how": "Artist Presale"
         },
@@ -11256,7 +10994,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
       "score": 64,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -12280,6 +12018,34 @@
           "end": "2026-12-12T03:00:00Z",
           "url": "https://signup.livenation.com/creed?ac_link=ntm_Creed27-1_edposinfo",
           "how": "Available for All Fans - Sign Up in Advance"
+        },
+        {
+          "name": "Creed VIP Packages Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "Artist Presale Creed VIP Packages",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2026-12-12T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Creed VIP Packages",
+          "start": "2026-12-12T14:00:00Z",
+          "end": "2026-12-12T16:45:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Creed VIP Packages Onsale",
+          "start": "2026-12-12T17:00:00Z",
+          "end": "2027-07-23T16:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
@@ -12305,7 +12071,7 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.3x face",
-        "5 presale(s)"
+        "9 presale(s)"
       ]
     },
     {
