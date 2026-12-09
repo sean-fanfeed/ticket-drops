@@ -1,4 +1,4 @@
-287 ticket drops scoring 60+ in the next 14 days.
+307 ticket drops scoring 60+ in the next 14 days.
 
   68 - WWE
   PeoplesBank Arena, Hartford CT
@@ -61,13 +61,13 @@
   Face TBA - est. resale 1.4-2.45x face (low conf)
 
   71 - WWE Holiday Live Tour, WWE
-  Little Caesars Arena, Detroit MI
-  On sale Fri 2 Oct, 8:00 AM (passed)
-  Event Tue 29 Dec, 5:30 PM
-  Face TBA - est. resale 1.4-2.45x face (low conf)
-
-  70 - WWE Holiday Live Tour, WWE
   Madison Square Garden, New York NY
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Sat 26 Dec, 5:30 PM
+  Face TBA - est. resale 1.4-2.45x face (low conf)
+
+  71 - WWE Holiday Live Tour, WWE
+  Little Caesars Arena, Detroit MI
+  On sale Fri 2 Oct, 8:00 AM (passed)
+  Event Tue 29 Dec, 5:30 PM
   Face TBA - est. resale 1.4-2.45x face (low conf)
