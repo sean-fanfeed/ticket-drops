@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-10T01:43:07Z",
-    "generated_local": "Wed 9 Dec, 6:43 PM",
+    "generated_utc": "2026-12-10T03:36:16Z",
+    "generated_local": "Wed 9 Dec, 8:36 PM",
     "scanned": 1124,
     "surfaced": 305,
     "new": 0,
@@ -4171,8 +4171,8 @@
     },
     {
       "id": "1ApZkpeGke0xPV8",
-      "name": "Yacht Rock Revue",
-      "url": "https://www.ticketmaster.com/yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
+      "name": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+      "url": "https://www.ticketmaster.com/siriusxm-cann-present-yacht-rock-revue-lexington-kentucky-06-24-2027/event/16006582A48A5D10",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
@@ -20290,7 +20290,7 @@
           "start": "2026-12-10T20:00:00Z",
           "end": "2026-12-11T07:00:00Z",
           "url": "",
-          "how": ""
+          "how": "Exclusive Presale for Fans invited by the Artist."
         },
         {
           "name": "Reserved by Spotify",
