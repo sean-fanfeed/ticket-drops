@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-11T02:52:30Z",
-    "generated_local": "Thu 10 Dec, 7:52 PM",
-    "scanned": 983,
-    "surfaced": 284,
-    "new": 3,
+    "generated_utc": "2026-12-11T04:41:50Z",
+    "generated_local": "Thu 10 Dec, 9:41 PM",
+    "scanned": 1110,
+    "surfaced": 313,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -1176,7 +1176,8 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "WWE Holiday Live Tour"
       ],
       "artist_upcoming": 42,
       "venue": "CURE Insurance Arena",
@@ -2621,6 +2622,72 @@
       ]
     },
     {
+      "id": "1A4ZkpvGkdJNyU-",
+      "name": "Lennon Stella",
+      "url": "https://www.ticketmaster.com/lennon-stella-washington-district-of-columbia-03-16-2027/event/15006581E68F9DA1",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Lennon Stella",
+        "Kate Stephenson"
+      ],
+      "artist_upcoming": 16,
+      "venue": "9:30 CLUB",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 1200,
+      "capacity_source": "exact",
+      "event_date": "2027-03-16T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-17T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-09T04:55:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Lennon+Stella",
+      "score": 72,
+      "score_parts": {
+        "demand": 17.2,
+        "scarcity": 20.7,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "est. 1.6-2.7x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "G5vVZ_b1YdNbt",
       "name": "FOREVER K-Pop: A Celebration Concert",
       "url": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-red-bank-new-jersey-03-21-2027/event/1D006582B00E3629",
@@ -3819,6 +3886,168 @@
       ]
     },
     {
+      "id": "vv1AOvPONGACphcB",
+      "name": "Lennon Stella",
+      "url": "https://www.ticketmaster.com/lennon-stella-philadelphia-pennsylvania-03-19-2027/event/020065823E59BB7A",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Lennon Stella",
+        "Kate Stephenson"
+      ],
+      "artist_upcoming": 16,
+      "venue": "Theatre of Living Arts",
+      "city": "Philadelphia",
+      "state": "PA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-20T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-20T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-02-20T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-12T04:55:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Lennon+Stella",
+      "score": 69,
+      "score_parts": {
+        "demand": 17.2,
+        "scarcity": 17.7,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.7x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1zZ_b53Azwi",
+      "name": "Jason Isbell and the 400 Unit",
+      "url": "https://www.ticketmaster.com/jason-isbell-and-the-400-unit-savannah-georgia-02-25-2027/event/0E006582D2178CAC",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Jason Isbell and the 400 Unit"
+      ],
+      "artist_upcoming": 42,
+      "venue": "Savannah Civic Center - Johnny Mercer Theatre",
+      "city": "Savannah",
+      "state": "GA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-26T01:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-02-26T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Ticketmaster Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Jason+Isbell+and+the+400+Unit",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.9,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "42 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "G5eVZ_b6B67yr",
       "name": "Jason Isbell and the 400 Unit",
       "url": "https://www.ticketmaster.com/jason-isbell-and-the-400-unit-north-myrtle-beach-south-carolina-02-28-2027/event/2D006581FA1C4E5E",
@@ -4032,168 +4261,6 @@
       ]
     },
     {
-      "id": "vv1AOvPONGACphcB",
-      "name": "Lennon Stella",
-      "url": "https://www.ticketmaster.com/lennon-stella-philadelphia-pennsylvania-03-19-2027/event/020065823E59BB7A",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Lennon Stella",
-        "Kate Stephenson"
-      ],
-      "artist_upcoming": 16,
-      "venue": "Theatre of Living Arts",
-      "city": "Philadelphia",
-      "state": "PA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-20T00:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-20T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-08T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-08T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-02-20T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-08T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-03-12T04:55:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Lennon+Stella",
-      "score": 69,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 17.7,
-        "markup": 24.5,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.6-2.7x face",
-        "6 presale(s)"
-      ]
-    },
-    {
-      "id": "vvG1zZ_b53Azwi",
-      "name": "Jason Isbell and the 400 Unit",
-      "url": "https://www.ticketmaster.com/jason-isbell-and-the-400-unit-savannah-georgia-02-25-2027/event/0E006582D2178CAC",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Jason Isbell and the 400 Unit"
-      ],
-      "artist_upcoming": 42,
-      "venue": "Savannah Civic Center - Johnny Mercer Theatre",
-      "city": "Savannah",
-      "state": "GA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-26T01:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-02-26T03:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        },
-        {
-          "name": "Ticketmaster Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Ticketmaster Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Jason+Isbell+and+the+400+Unit",
-      "score": 69,
-      "score_parts": {
-        "demand": 22.9,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "42 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "1A4Zk4KGkdCTFWi",
       "name": "Slayyyter: wor$t man in the world tour",
       "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-washington-district-of-columbia-06-13-2027/event/15006553CEFC8F6C",
@@ -4295,6 +4362,142 @@
       ]
     },
     {
+      "id": "vv1AFZkp7Gkdc_lA4",
+      "name": "WRIF PRESENTS: STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "url": "https://www.ticketmaster.com/wrif-presents-starset-t-h-e-detroit-michigan-04-24-2027/event/08006584ED66B155",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "STARSET",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "artist_upcoming": 39,
+      "venue": "The Fillmore Detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-24T21:15:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-24T23:15:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=STARSET",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.4,
+        "scarcity": 20.9,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
+      ]
+    },
+    {
+      "id": "1A4Zkp7GkdYm5RT",
+      "name": "STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "url": "https://www.ticketmaster.com/starset-t-h-e-r-e-silver-spring-maryland-04-08-2027/event/15006584F0B8BBFF",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "STARSET",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "artist_upcoming": 39,
+      "venue": "The Fillmore Silver Spring",
+      "city": "Silver Spring",
+      "state": "MD",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-08T22:15:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-09T00:15:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-13T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=STARSET",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.4,
+        "scarcity": 20.9,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "G5eVZ_bCb9teE",
       "name": "Hippie Sabotage: High Off Revolution Tour 2027",
       "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-charlotte-north-carolina-05-14-2027/event/2D006583985E90A7",
@@ -4367,6 +4570,57 @@
       ]
     },
     {
+      "id": "1A4ZkpeGkdja5wS",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-washington-district-of-columbia-05-09-2027/event/15006582DC24BCB3",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 30,
+      "venue": "9:30 CLUB",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 1200,
+      "capacity_source": "exact",
+      "event_date": "2027-05-09T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-10T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 68,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 20.7,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "est. 1.3-2.2x face",
+        "1 presale(s)"
+      ]
+    },
+    {
       "id": "G5vVZ_9YVqFrg",
       "name": "Masters of the Mic featuring Doug E. Fresh",
       "url": "https://www.ticketmaster.com/masters-of-the-mic-featuring-doug-mashantucket-connecticut-05-22-2027/event/1D00657C347487B5",
@@ -4421,57 +4675,6 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.5-2.5x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "1A4ZkpeGkdja5wS",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-washington-district-of-columbia-05-09-2027/event/15006582DC24BCB3",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 30,
-      "venue": "9:30 CLUB",
-      "city": "Washington",
-      "state": "DC",
-      "capacity": 1200,
-      "capacity_source": "exact",
-      "event_date": "2027-05-09T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-05-10T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 68,
-      "score_parts": {
-        "demand": 20.9,
-        "scarcity": 20.7,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "est. 1.3-2.2x face",
         "1 presale(s)"
       ]
     },
@@ -4915,6 +5118,137 @@
         "~1,800 cap (from venue type)",
         "est. 1.5-2.5x face",
         "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AOvPOyGA1zEXA",
+      "name": "Madness",
+      "url": "https://www.ticketmaster.com/madness-philadelphia-pennsylvania-05-19-2027/event/020065839AE27F85",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Madness",
+        "The Mighty Mighty Bosstones"
+      ],
+      "artist_upcoming": 30,
+      "venue": "The Fillmore Philadelphia",
+      "city": "Philadelphia",
+      "state": "PA",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-05-20T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-20T02:00:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-05-13T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Madness",
+      "score": 67,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 20.9,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "1AvfZ_9GkBRfJ97",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-washington-district-of-columbia-04-15-2027/event/1500657EAF5265C4",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "9:30 CLUB",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 1200,
+      "capacity_source": "exact",
+      "event_date": "2027-04-15T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-16T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-09T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 67,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 20.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -5384,62 +5718,170 @@
       ]
     },
     {
-      "id": "1kAOvPOyGACrUk8",
-      "name": "Hippie Sabotage",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-lexington-kentucky-04-28-2027/event/160065839E7B6190",
+      "id": "vv1AAZk44Gkdbae5H",
+      "name": "Slayyyter: wor$t man in the world tour",
+      "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-columbus-ohio-06-29-2027/event/05006555D82422FC",
       "segment": "Music",
-      "genre": "Dance/Electronic",
+      "genre": "Pop",
       "artists": [
-        "Hippie Sabotage"
+        "Slayyyter",
+        "The Dare"
       ],
-      "artist_upcoming": 30,
-      "venue": "Manchester Music Hall",
-      "city": "Lexington",
-      "state": "KY",
-      "capacity": 1800,
+      "artist_upcoming": 40,
+      "venue": "Schottenstein Center",
+      "city": "Columbus",
+      "state": "OH",
+      "capacity": 10000,
       "capacity_source": "venue type",
-      "event_date": "2027-04-29T00:00:00Z",
+      "event_date": "2027-06-30T00:00:00Z",
       "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-04-29T01:00:00Z",
+      "onsale_end": "2027-06-30T02:00:00Z",
       "presales": [
         {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
           "url": "",
-          "how": "Artist Presale"
+          "how": "Ticketmaster Presale"
+        },
+        {
+          "name": "Amex Preferred Tickets\u00ae",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
         },
         {
           "name": "Venue Presale",
           "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
+          "end": "2026-12-11T03:00:00Z",
           "url": "",
           "how": "Venue Presale"
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae VIP Packages",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-09T17:45:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-19T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
       "score": 66,
       "score_parts": {
-        "demand": 20.9,
-        "scarcity": 18.7,
-        "markup": 16.1,
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 22.9,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.6,
+        2.6
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.6-2.6x face",
+        "8 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AOvPOtGACpEEQ",
+      "name": "CROWDED HOUSE - The Far Beyond Tour 2027",
+      "url": "https://www.ticketmaster.com/crowded-house-the-far-beyond-tour-philadelphia-pennsylvania-04-29-2027/event/020065829E5A79DA",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Crowded House"
+      ],
+      "artist_upcoming": 27,
+      "venue": "The Fillmore Philadelphia",
+      "city": "Philadelphia",
+      "state": "PA",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-30T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-30T02:00:00Z",
+      "presales": [
+        {
+          "name": "Private Universe Presale",
+          "start": "2026-12-09T13:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "General Fan Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Crowded+House",
+      "score": 66,
+      "score_parts": {
+        "demand": 20.3,
+        "scarcity": 20.9,
+        "markup": 15.1,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
         1.35,
-        2.2
+        2.1
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "2 presale(s)"
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -5515,6 +5957,74 @@
         "small room (1,150 cap)",
         "est. 1.3-2.1x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AvZkpkGke-PpfR",
+      "name": "STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "url": "https://www.ticketmaster.com/starset-t-h-e-r-e-boston-massachusetts-04-05-2027/event/01006586A195652F",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "STARSET",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "artist_upcoming": 39,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-05T21:15:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-05T23:15:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=STARSET",
+      "score": 66,
+      "score_parts": {
+        "demand": 22.4,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -6097,6 +6607,193 @@
       ]
     },
     {
+      "id": "vv1AvZkpvGkdS4x7f",
+      "name": "David Kushner",
+      "url": "https://www.ticketmaster.com/david-kushner-boston-massachusetts-04-11-2027/event/01006581F3562114",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-11T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-12T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-05T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AvZkpeGkdhquIk",
+      "name": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
+      "url": "https://www.ticketmaster.com/flyleaf-with-lacey-sturm-20th-anniv-boston-massachusetts-04-23-2027/event/01006582DB74DA06",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Flyleaf",
+        "Lacey Sturm"
+      ],
+      "artist_upcoming": 33,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-23T22:30:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-24T00:30:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-08T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "Local Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-23T03:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Blabbermouth Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-27T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "KINGDOMCORE Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Flyleaf",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "9 presale(s)"
+      ]
+    },
+    {
       "id": "G5vVZ_93TeKHv",
       "name": "Scotty McCreery",
       "url": "https://www.ticketmaster.com/scotty-mccreery-wallingford-connecticut-04-23-2027/event/1D006574BF093F01",
@@ -6166,6 +6863,78 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1A4ZkpvGkde6JUs",
+      "name": "Molly Santana - Black Punk Tour",
+      "url": "https://www.ticketmaster.com/molly-santana-black-punk-tour-silver-spring-maryland-03-27-2027/event/15006581C21E6DB1",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Molly Santana"
+      ],
+      "artist_upcoming": 12,
+      "venue": "The Fillmore Silver Spring",
+      "city": "Silver Spring",
+      "state": "MD",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-03-28T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-28T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-01T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Molly+Santana",
+      "score": 65,
+      "score_parts": {
+        "demand": 15.6,
+        "scarcity": 20.9,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.4-2.3x face",
         "4 presale(s)"
       ]
     },
@@ -6771,6 +7540,376 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "12 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1kOZ_bFeG7W_4D",
+      "name": "Third Eye Blind & 311",
+      "url": "https://www.ticketmaster.com/third-eye-blind-311-clarkston-michigan-07-01-2027/event/0800658202F5957B",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Third Eye Blind",
+        "311",
+        "Saves the Day"
+      ],
+      "artist_upcoming": 32,
+      "venue": "Pine Knob Music Theatre",
+      "city": "Clarkston",
+      "state": "MI",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-07-01T22:15:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-07-01T22:15:00Z",
+      "presales": [
+        {
+          "name": "Reserved by Spotify",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Available to eligible Spotify Premium subscribers. Terms apply"
+        },
+        {
+          "name": "313 Presents Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "313 Presents Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-04T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Artist Fan Club Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Fan Club Presale"
+        },
+        {
+          "name": "Third Eye Blind Presale",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "311 Presale",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "Saves the Day Presale",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-25T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Third+Eye+Blind",
+      "score": 64,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "11 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1zZ_9V-4GGk",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-atlanta-georgia-04-17-2027/event/0E00657D2154C306",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "Buckhead Theatre by SCANA Energy",
+      "city": "Atlanta",
+      "state": "GA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-18T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-04T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-11T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "T-Mobile Offer",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-15T02:00:00Z",
+          "url": "",
+          "how": "T-Mobile Offer"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 64,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "7 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AFZkpeGkeUHVWl",
+      "name": "The Hu & Apocalyptica",
+      "url": "https://www.ticketmaster.com/the-hu-apocalyptica-detroit-michigan-04-27-2027/event/08006582B6F34F6B",
+      "segment": "Music",
+      "genre": "Metal",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SK\u00c1LD"
+      ],
+      "artist_upcoming": 33,
+      "venue": "The Fillmore Detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-27T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-28T01:00:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T14:45:00Z",
+          "url": "",
+          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-31T02:00:00Z",
+          "url": "",
+          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T14:45:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T14:45:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T14:00:00Z",
+          "url": "",
+          "how": "The tour is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-23T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=The+HU",
+      "score": 64,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 20.9,
+        "markup": 12.0,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1FOZ_b1faxZdCA8",
+      "name": "Jewel - An Evening with Jewel",
+      "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-detroit-michigan-05-27-2027/event/0800658294262D4F",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Jewel"
+      ],
+      "artist_upcoming": 18,
+      "venue": "The Fillmore Detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-05-27T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-28T01:00:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-30T02:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Jewel",
+      "score": 64,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 20.9,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -7606,92 +8745,240 @@
       ]
     },
     {
-      "id": "1kFOvPOOGA5YkBx",
-      "name": "Passion Pit - Spring Tour 2027",
-      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-orlando-florida-03-11-2027/event/220065820BC06EA2",
+      "id": "vv1AvZk4fGkewuh2Z",
+      "name": "Slayyyter: wor$t man in the world tour",
+      "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-17-2027/event/01006554B235B3C0",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Pop",
       "artists": [
-        "Passion Pit"
+        "Slayyyter",
+        "The Dare"
       ],
-      "artist_upcoming": 23,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-12T00:00:00Z",
+      "artist_upcoming": 40,
+      "venue": "Agganis Arena",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-18T00:00:00Z",
       "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-12T02:00:00Z",
+      "onsale_end": "2027-06-18T01:00:00Z",
       "presales": [
         {
+          "name": "Amex Presale Tickets\u00ae",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Preferred Tickets",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
           "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
           "url": "",
           "how": ""
         },
         {
-          "name": "LIVE NATION PRESALE",
+          "name": "Venue Presale",
           "start": "2026-12-10T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae VIP Packages",
+          "start": "2026-12-09T14:00:00Z",
+          "end": "2026-12-09T17:45:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-07T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
       "score": 63,
       "score_parts": {
-        "demand": 19.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
+        "demand": 22.6,
+        "scarcity": 7.9,
+        "markup": 22.9,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.6,
+        2.6
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
+        "40 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.6-2.6x face",
+        "8 presale(s)"
       ]
     },
     {
-      "id": "G5eVZ_b1VpiZ7",
-      "name": "Passion Pit - Spring Tour 2027",
-      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-north-myrtle-beach-south-carolina-03-21-2027/event/2D006582B45AC004",
+      "id": "vv1AvZk4fGkewCl24",
+      "name": "Slayyyter: wor$t man in the world tour",
+      "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-18-2027/event/01006554B23AB3D5",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Pop",
       "artists": [
-        "Passion Pit"
+        "Slayyyter",
+        "The Dare"
       ],
-      "artist_upcoming": 23,
-      "venue": "House of Blues Myrtle Beach",
-      "city": "North Myrtle Beach",
-      "state": "SC",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-21T23:00:00Z",
+      "artist_upcoming": 40,
+      "venue": "Agganis Arena",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-19T00:00:00Z",
       "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-22T01:00:00Z",
+      "onsale_end": "2027-06-19T01:00:00Z",
       "presales": [
         {
+          "name": "Amex Presale Tickets\u00ae",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Preferred Tickets",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
           "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
           "url": "",
           "how": ""
         },
         {
+          "name": "Venue Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae VIP Packages",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-06-08T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
+      "score": 63,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 7.9,
+        "markup": 22.9,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.6,
+        2.6
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.6-2.6x face",
+        "8 presale(s)"
+      ]
+    },
+    {
+      "id": "1AvfZ_9GkRtYi3r",
+      "name": "Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin",
+      "url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E",
+      "segment": "Music",
+      "genre": "Metal",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "artist_upcoming": 28,
+      "venue": "The Fillmore Silver Spring",
+      "city": "Silver Spring",
+      "state": "MD",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-30T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-01T01:00:00Z",
+      "presales": [
+        {
           "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T17:00:00Z",
+          "start": "2026-12-08T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T19:00:00Z",
           "end": "2026-12-11T03:00:00Z",
           "url": "",
           "how": ""
@@ -7699,158 +8986,39 @@
         {
           "name": "Citi\u00ae Cardmember Preferred Tickets",
           "start": "2026-12-11T15:00:00Z",
-          "end": "2027-03-08T03:00:00Z",
+          "end": "2027-04-03T02:00:00Z",
           "url": "",
           "how": ""
         },
         {
           "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "G5eVZ_bCR-Gbr",
-      "name": "Passion Pit - Spring Tour 2027",
-      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-charleston-south-carolina-03-13-2027/event/2D006583AF84C61E",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Passion Pit"
-      ],
-      "artist_upcoming": 23,
-      "venue": "The Charleston Music Hall",
-      "city": "Charleston",
-      "state": "SC",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-14T01:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-14T03:00:00Z",
-      "presales": [
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Artist Presale",
           "start": "2026-12-09T15:00:00Z",
           "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "seatgeek_url": "https://seatgeek.com/search?search=Carpenter+Brut",
       "score": 63,
       "score_parts": {
-        "demand": 19.3,
-        "scarcity": 18.7,
-        "markup": 15.1,
+        "demand": 20.5,
+        "scarcity": 20.9,
+        "markup": 12.0,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.25,
+        1.9
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5eVZ_bLJ-wlZ",
-      "name": "Beth Hart",
-      "url": "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1051720~05de892e-fe79-4e77-8f75-9f03e89f9235&",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Beth Hart"
-      ],
-      "artist_upcoming": 26,
-      "venue": "Carolina Theatre - Durham",
-      "city": "Durham",
-      "state": "NC",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-30T00:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-04-30T00:00:00Z",
-      "presales": [
-        {
-          "name": "Live Nation Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Beth+Hart",
-      "score": 63,
-      "score_parts": {
-        "demand": 20.0,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
+        "small room (1,150 cap)",
+        "4 presale(s)"
       ]
     },
     {
@@ -7991,6 +9159,123 @@
         "~1,500 cap (from venue type)",
         "est. 1.3-2.1x face",
         "6 presale(s)"
+      ]
+    },
+    {
+      "id": "1kFOvPOOGA5YkBx",
+      "name": "Passion Pit - Spring Tour 2027",
+      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-orlando-florida-03-11-2027/event/220065820BC06EA2",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Passion Pit"
+      ],
+      "artist_upcoming": 23,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-12T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-12T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
+      ]
+    },
+    {
+      "id": "G5eVZ_bCR-Gbr",
+      "name": "Passion Pit - Spring Tour 2027",
+      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-charleston-south-carolina-03-13-2027/event/2D006583AF84C61E",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Passion Pit"
+      ],
+      "artist_upcoming": 23,
+      "venue": "The Charleston Music Hall",
+      "city": "Charleston",
+      "state": "SC",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-14T01:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-14T03:00:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
       ]
     },
     {
@@ -8331,6 +9616,137 @@
       ]
     },
     {
+      "id": "G5eVZ_b1VpiZ7",
+      "name": "Passion Pit - Spring Tour 2027",
+      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-north-myrtle-beach-south-carolina-03-21-2027/event/2D006582B45AC004",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Passion Pit"
+      ],
+      "artist_upcoming": 23,
+      "venue": "House of Blues Myrtle Beach",
+      "city": "North Myrtle Beach",
+      "state": "SC",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-21T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-22T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-08T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5eVZ_bLJ-wlZ",
+      "name": "Beth Hart",
+      "url": "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1051720~05de892e-fe79-4e77-8f75-9f03e89f9235&",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Beth Hart"
+      ],
+      "artist_upcoming": 26,
+      "venue": "Carolina Theatre - Durham",
+      "city": "Durham",
+      "state": "NC",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-30T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-30T00:00:00Z",
+      "presales": [
+        {
+          "name": "Live Nation Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Beth+Hart",
+      "score": 63,
+      "score_parts": {
+        "demand": 20.0,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "G5diZ_fEM8I2E",
       "name": "Slayyyter: wor$t man in the world tour",
       "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-22-2027/event/3B006549F74283E7",
@@ -8521,6 +9937,86 @@
       "reasons": [
         "small room (1,150 cap)",
         "est. 1.3-2.1x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AvZkpeGkdwR8JN",
+      "name": "THE HU x Apocalyptica",
+      "url": "https://www.ticketmaster.com/the-hu-x-apocalyptica-boston-massachusetts-05-04-2027/event/01006582F2BD09A3",
+      "segment": "Music",
+      "genre": "Metal",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SK\u00c1LD"
+      ],
+      "artist_upcoming": 33,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-05-04T22:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-05-05T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T14:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T14:00:00Z",
+          "url": "",
+          "how": "The tour is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-04-30T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T14:00:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T14:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=The+HU",
+      "score": 62,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 18.2,
+        "markup": 12.0,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
         "5 presale(s)"
       ]
     },
@@ -9419,131 +10915,6 @@
       ]
     },
     {
-      "id": "G5eVZ_9Dk3WMh",
-      "name": "Mon Rov\u00eea - Bloodline Tour",
-      "url": "https://www.ticketmaster.com/mon-rovia-bloodline-tour-charlotte-north-carolina-04-09-2027/event/2D00657EC64BDDDB",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mon Rovia"
-      ],
-      "artist_upcoming": 11,
-      "venue": "The Fillmore Charlotte",
-      "city": "Charlotte",
-      "state": "NC",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-04-10T00:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-04-10T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T15:00:00Z",
-          "end": "2026-12-11T04:59:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-03-10T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mon+Rovia",
-      "score": 61,
-      "score_parts": {
-        "demand": 15.1,
-        "scarcity": 20.9,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "G5vVZ_9YSyIro",
-      "name": "Jewel - An Evening with Jewel",
-      "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-mashantucket-connecticut-04-24-2027/event/1D00657C33E68791",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Jewel",
-        "Atz Lee Kilcher"
-      ],
-      "artist_upcoming": 18,
-      "venue": "Premier Theater at Foxwoods Resort Casino",
-      "city": "Mashantucket",
-      "state": "CT",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-24T23:00:00Z",
-      "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-04-25T01:00:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Jewel",
-      "score": 61,
-      "score_parts": {
-        "demand": 17.9,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "G5vVZ_b5Qs4v1",
       "name": "BECK: RIDE LONESOME TOUR",
       "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-wallingford-connecticut-04-18-2027/event/1D006582DAC5504A",
@@ -9632,6 +11003,172 @@
       ]
     },
     {
+      "id": "G5eVZ_9Dk3WMh",
+      "name": "Mon Rov\u00eea - Bloodline Tour",
+      "url": "https://www.ticketmaster.com/mon-rovia-bloodline-tour-charlotte-north-carolina-04-09-2027/event/2D00657EC64BDDDB",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mon Rovia"
+      ],
+      "artist_upcoming": 11,
+      "venue": "The Fillmore Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-10T00:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-10T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-10T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mon+Rovia",
+      "score": 61,
+      "score_parts": {
+        "demand": 15.1,
+        "scarcity": 20.9,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "k7v17_bCbG7DF73",
+      "name": "BECK: RIDE LONESOME TOUR",
+      "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-albany-new-york-04-15-2027/event/0000658398EC8112",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Beck"
+      ],
+      "artist_upcoming": 18,
+      "venue": "The Palace Theatre Albany",
+      "city": "Albany",
+      "state": "NY",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-15T23:30:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-16T01:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Palace Member Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Palace Member Presale"
+        },
+        {
+          "name": "CSEA Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "CSEA Presale"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-26T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Reserved by Spotify",
+          "start": "2026-12-08T21:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Available to eligible Spotify Premium subscribers. Terms apply"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Beck",
+      "score": 61,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "7 presale(s)"
+      ]
+    },
+    {
       "id": "vv17FZ_9GkDbUQy0",
       "name": "An Evening with Jewel with special guest Atz Lee Kilcher",
       "url": "https://www.ticketmaster.com/an-evening-with-jewel-with-special-hershey-pennsylvania-04-18-2027/event/0200657ED8D9AE64",
@@ -9688,6 +11225,59 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "G5vVZ_9YSyIro",
+      "name": "Jewel - An Evening with Jewel",
+      "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-mashantucket-connecticut-04-24-2027/event/1D00657C33E68791",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Jewel",
+        "Atz Lee Kilcher"
+      ],
+      "artist_upcoming": 18,
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "city": "Mashantucket",
+      "state": "CT",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-24T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-04-25T01:00:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Jewel",
+      "score": 61,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "1 presale(s)"
       ]
     },
     {
@@ -10433,54 +12023,53 @@
       ]
     },
     {
-      "id": "1kAOvPO0GA5_d5T",
-      "name": "HED PE with PRIMER 55",
-      "url": "https://www.ticketmaster.com/hed-pe-with-primer-55-louisville-kentucky-03-18-2027/event/160065824B6432FF",
+      "id": "vv1AvZkp7Gken01Y0",
+      "name": "The Hellp",
+      "url": "https://www.ticketmaster.com/the-hellp-boston-massachusetts-05-05-2027/event/01006584AA90AC24",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
-        "(Hed) P.E.",
-        "Primer 55"
+        "The Hellp"
       ],
-      "artist_upcoming": 10,
-      "venue": "Mercury Ballroom",
-      "city": "Louisville",
-      "state": "KY",
-      "capacity": 1200,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-18T23:00:00Z",
+      "artist_upcoming": 14,
+      "venue": "Citizens House of Blues Boston",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-05-05T23:00:00Z",
       "onsale_start": "2026-12-11T15:00:00Z",
-      "onsale_end": "2027-03-19T01:00:00Z",
+      "onsale_end": "2027-05-06T01:00:00Z",
       "presales": [
         {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
+          "name": "Artist Presale",
+          "start": "2026-12-09T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
           "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+          "how": ""
         },
         {
           "name": "LIVE NATION PRESALE",
           "start": "2026-12-10T15:00:00Z",
-          "end": "2026-12-11T03:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
           "url": "https://www.livenation.com/allaccess",
           "how": "Available exclusively to Live Nation All Access members"
         },
         {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T15:00:00Z",
-          "end": "2027-03-18T02:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T04:59:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=%28Hed%29+P.E.",
+      "seatgeek_url": "https://seatgeek.com/search?search=The+Hellp",
       "score": 60,
       "score_parts": {
-        "demand": 14.6,
-        "scarcity": 20.7,
+        "demand": 16.5,
+        "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
       },
@@ -10493,8 +12082,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,200 cap)",
-        "~1,200 cap (from venue type)",
+        "small room (2,000 cap)",
         "est. 1.3-2.1x face",
         "3 presale(s)"
       ]
@@ -10636,6 +12224,73 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "5 presale(s)"
+      ]
+    },
+    {
+      "id": "1kAOvPO0GA5_d5T",
+      "name": "HED PE with PRIMER 55",
+      "url": "https://www.ticketmaster.com/hed-pe-with-primer-55-louisville-kentucky-03-18-2027/event/160065824B6432FF",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "(Hed) P.E.",
+        "Primer 55"
+      ],
+      "artist_upcoming": 10,
+      "venue": "Mercury Ballroom",
+      "city": "Louisville",
+      "state": "KY",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-18T23:00:00Z",
+      "onsale_start": "2026-12-11T15:00:00Z",
+      "onsale_end": "2027-03-19T01:00:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T15:00:00Z",
+          "end": "2026-12-11T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T15:00:00Z",
+          "end": "2027-03-18T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=%28Hed%29+P.E.",
+      "score": 60,
+      "score_parts": {
+        "demand": 14.6,
+        "scarcity": 20.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -11939,6 +13594,80 @@
       ]
     },
     {
+      "id": "vv1kvZvPOIGAGyejM",
+      "name": "Keyshia Cole - The Love Like This Tour",
+      "url": "https://www.ticketmaster.com/keyshia-cole-the-love-like-this-rosemont-illinois-02-16-2027/event/040065828CE42737",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Keyshia Cole",
+        "Jess Hilarious"
+      ],
+      "artist_upcoming": 26,
+      "venue": "Rosemont Theatre",
+      "city": "Rosemont",
+      "state": "IL",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-17T02:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-02-17T02:00:00Z",
+      "presales": [
+        {
+          "name": "ARTIST PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T15:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "PROMOTER PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T15:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VENUE PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T15:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "TICKETMASTER PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T15:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Keyshia+Cole",
+      "score": 66,
+      "score_parts": {
+        "demand": 20.0,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "vv1AkZkpeGkdCWuE_",
       "name": "MOVEMENTS: HAPPIER NOW USA TOUR [2027]",
       "url": "https://www.ticketmaster.com/movements-happier-now-usa-tour-2027-minneapolis-minnesota-04-19-2027/event/06006582CEF4D9D9",
@@ -12094,137 +13823,6 @@
       ]
     },
     {
-      "id": "G5dIZ_b2CUt2e",
-      "name": "Absolutely: Paracosm the Tour",
-      "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-houston-texas-04-10-2027/event/3A006583CEDA93C2",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Absolutely",
-        "NOAH NOAH"
-      ],
-      "artist_upcoming": 21,
-      "venue": "The Bronze Peacock at House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-11T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-04-11T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Fans invited by the Artist."
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Absolutely",
-      "score": 65,
-      "score_parts": {
-        "demand": 18.8,
-        "scarcity": 18.2,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.4-2.3x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5dIZ_b2rV1md",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-houston-texas-05-27-2027/event/3A006583DED0AB83",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 30,
-      "venue": "House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-05-28T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-05-28T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T05:59:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-04-30T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 65,
-      "score_parts": {
-        "demand": 20.9,
-        "scarcity": 18.2,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.2x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "G5dIZ_b6kqkIg",
       "name": "David Kushner World Tour",
       "url": "https://www.ticketmaster.com/david-kushner-world-tour-houston-texas-03-10-2027/event/3A006581C6746A35",
@@ -12308,6 +13906,250 @@
         "small room (2,000 cap)",
         "est. 1.3-2.1x face",
         "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1k8Z_9jeG7s2JC",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-chicago-illinois-04-02-2027/event/0400657702C4F98E",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "House of Blues Chicago",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-03T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-04-03T00:00:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-06T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-27T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_b2MrXUx",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-dallas-texas-03-12-2027/event/0C006583F77BEDA2",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "House of Blues Dallas ",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-13T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-13T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-02-13T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-06T04:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ_b2rV1md",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-houston-texas-05-27-2027/event/3A006583DED0AB83",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 30,
+      "venue": "House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-05-28T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-05-28T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-04-30T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 65,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 18.2,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.2x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -12570,6 +14412,65 @@
       ]
     },
     {
+      "id": "G5dIZ_b2CUt2e",
+      "name": "Absolutely: Paracosm the Tour",
+      "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-houston-texas-04-10-2027/event/3A006583CEDA93C2",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Absolutely",
+        "NOAH NOAH"
+      ],
+      "artist_upcoming": 21,
+      "venue": "The Bronze Peacock at House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-11T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-04-11T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Absolutely",
+      "score": 65,
+      "score_parts": {
+        "demand": 18.8,
+        "scarcity": 18.2,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.4-2.3x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "G5viZ_bKOgvvN",
       "name": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
       "url": "https://www.ticketmaster.com/flyleaf-with-lacey-sturm-20th-anniv-memphis-tennessee-05-08-2027/event/1B006584E0D41063",
@@ -12779,57 +14680,6 @@
         "~1,800 cap (from venue type)",
         "est. 1.4-2.4x face",
         "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5viZ_9DQFsDf",
-      "name": "Forever K-Pop",
-      "url": "https://www.ticketmaster.com/forever-kpop-shreveport-louisiana-03-31-2027/event/1B00657EDA231ED4",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Forever K-Pop"
-      ],
-      "artist_upcoming": 23,
-      "venue": "Shreveport Municipal Memorial Auditorium",
-      "city": "Shreveport",
-      "state": "LA",
-      "capacity": 4000,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-31T23:30:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-04-01T01:30:00Z",
-      "presales": [
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-03-25T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Forever+K-Pop",
-      "score": 64,
-      "score_parts": {
-        "demand": 19.3,
-        "scarcity": 14.8,
-        "markup": 19.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "~4,000 cap (from venue type)",
-        "est. 1.5-2.4x face",
-        "1 presale(s)"
       ]
     },
     {
@@ -13055,6 +14905,57 @@
         "~500 cap (from venue type)",
         "est. 1.6-2.7x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_9DQFsDf",
+      "name": "Forever K-Pop",
+      "url": "https://www.ticketmaster.com/forever-kpop-shreveport-louisiana-03-31-2027/event/1B00657EDA231ED4",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Forever K-Pop"
+      ],
+      "artist_upcoming": 23,
+      "venue": "Shreveport Municipal Memorial Auditorium",
+      "city": "Shreveport",
+      "state": "LA",
+      "capacity": 4000,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-31T23:30:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-04-01T01:30:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-03-25T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Forever+K-Pop",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 14.8,
+        "markup": 19.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~4,000 cap (from venue type)",
+        "est. 1.5-2.4x face",
+        "1 presale(s)"
       ]
     },
     {
@@ -13522,68 +15423,142 @@
       ]
     },
     {
-      "id": "1kFZvP-aGA2p7oR",
-      "name": "Passion Pit - Spring Tour 2027",
-      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-huntsville-alabama-03-19-2027/event/200065849F58446F",
+      "id": "vv1A7Zk4yGkdCz65s",
+      "name": "Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin",
+      "url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-chicago-illinois-05-14-2027/event/04006579CEE072F1",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Metal",
       "artists": [
-        "Passion Pit"
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
       ],
-      "artist_upcoming": 23,
-      "venue": "VBC Mars Music Hall",
-      "city": "Huntsville",
-      "state": "AL",
-      "capacity": 1800,
+      "artist_upcoming": 28,
+      "venue": "Aragon Ballroom",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 1200,
       "capacity_source": "venue type",
-      "event_date": "2027-03-20T01:00:00Z",
+      "event_date": "2027-05-14T23:30:00Z",
       "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-03-20T02:00:00Z",
+      "onsale_end": "2027-05-14T23:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T20:00:00Z",
+          "end": "2026-12-10T16:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T17:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-04-30T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Carpenter+Brut",
+      "score": 63,
+      "score_parts": {
+        "demand": 20.5,
+        "scarcity": 20.7,
+        "markup": 12.0,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vv167Zk4MP4ZAu7Fae",
+      "name": "La Oreja de Van Gogh - Tantas Cosas que Contar Tour 2027",
+      "url": "https://www.ticketmaster.com/la-oreja-de-van-gogh-tantas-rosemont-illinois-10-07-2027/event/04006577955C3781",
+      "segment": "Music",
+      "genre": "Latin",
+      "artists": [
+        "La Oreja de Van Gogh"
+      ],
+      "artist_upcoming": 13,
+      "venue": "Rosemont Theatre",
+      "city": "Rosemont",
+      "state": "IL",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-10-08T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-10-08T02:00:00Z",
       "presales": [
         {
           "name": "Artist Presale",
           "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
           "url": "",
           "how": ""
         },
         {
           "name": "Venue Presale",
           "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
           "url": "",
           "how": ""
         },
         {
           "name": "LIVE NATION PRESALE",
           "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
+          "end": "2026-12-11T05:59:00Z",
           "url": "https://www.livenation.com/allaccess",
           "how": "Available exclusively to Live Nation All Access members"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "seatgeek_url": "https://seatgeek.com/search?search=La+Oreja+de+Van+Gogh",
       "score": 63,
       "score_parts": {
-        "demand": 19.3,
-        "scarcity": 18.7,
-        "markup": 15.1,
+        "demand": 16.0,
+        "scarcity": 17.7,
+        "markup": 19.3,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.45,
+        2.4
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.4x face",
         "3 presale(s)"
       ]
     },
@@ -13659,144 +15634,6 @@
       "reasons": [
         "small room (2,000 cap)",
         "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "G5dIZ_b-g2eGR",
-      "name": "BECK: RIDE LONESOME TOUR",
-      "url": "https://urldefense.com/v3/__https:/texasperformingarts.evenue.net/event/TXW27/BH05037__;!!GeIQSb45FBw!t_Y3qtqLg251pR9WOlVzCPqdkftbwAPI3JtZVmgcFYF4cVAUSoapOey8rz6siw3tC60ooRT5k-IcLBF4H76IfZGFprLrmkY$",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Beck"
-      ],
-      "artist_upcoming": 18,
-      "venue": "Bass Concert Hall",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-04T00:30:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-05-04T00:30:00Z",
-      "presales": [
-        {
-          "name": "Citi Presale",
-          "start": "2026-12-08T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Nation/Venue",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Beck",
-      "score": 63,
-      "score_parts": {
-        "demand": 17.9,
-        "scarcity": 19.6,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5dIZ_bL6OppQ",
-      "name": "Protect: Ball Hog For Life",
-      "url": "https://www.ticketmaster.com/protect-ball-hog-for-life-houston-texas-03-07-2027/event/3A006587C781659A",
-      "segment": "Music",
-      "genre": "Hip-Hop/Rap",
-      "artists": [
-        "Protect"
-      ],
-      "artist_upcoming": 8,
-      "venue": "The Bronze Peacock at House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-03-08T01:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-03-08T03:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-02-08T04:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Protect",
-      "score": 63,
-      "score_parts": {
-        "demand": 13.4,
-        "scarcity": 18.2,
-        "markup": 21.4,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.55,
-        2.5
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.5-2.5x face",
         "4 presale(s)"
       ]
     },
@@ -14086,6 +15923,72 @@
       ]
     },
     {
+      "id": "1kFZvP-aGA2p7oR",
+      "name": "Passion Pit - Spring Tour 2027",
+      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-huntsville-alabama-03-19-2027/event/200065849F58446F",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Passion Pit"
+      ],
+      "artist_upcoming": 23,
+      "venue": "VBC Mars Music Hall",
+      "city": "Huntsville",
+      "state": "AL",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-20T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-20T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "vvG1YZ_baZ9jV8",
       "name": "Passion Pit - Spring Tour 2027",
       "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-fort-worth-texas-03-02-2027/event/0C006582405DCD10",
@@ -14142,6 +16045,144 @@
         "~1,800 cap (from venue type)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ_b-g2eGR",
+      "name": "BECK: RIDE LONESOME TOUR",
+      "url": "https://urldefense.com/v3/__https:/texasperformingarts.evenue.net/event/TXW27/BH05037__;!!GeIQSb45FBw!t_Y3qtqLg251pR9WOlVzCPqdkftbwAPI3JtZVmgcFYF4cVAUSoapOey8rz6siw3tC60ooRT5k-IcLBF4H76IfZGFprLrmkY$",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Beck"
+      ],
+      "artist_upcoming": 18,
+      "venue": "Bass Concert Hall",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 1500,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-04T00:30:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-05-04T00:30:00Z",
+      "presales": [
+        {
+          "name": "Citi Presale",
+          "start": "2026-12-08T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Live Nation/Venue",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Beck",
+      "score": 63,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 19.6,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,500 cap)",
+        "~1,500 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "3 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ_bL6OppQ",
+      "name": "Protect: Ball Hog For Life",
+      "url": "https://www.ticketmaster.com/protect-ball-hog-for-life-houston-texas-03-07-2027/event/3A006587C781659A",
+      "segment": "Music",
+      "genre": "Hip-Hop/Rap",
+      "artists": [
+        "Protect"
+      ],
+      "artist_upcoming": 8,
+      "venue": "The Bronze Peacock at House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-03-08T01:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-08T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-02-08T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Protect",
+      "score": 63,
+      "score_parts": {
+        "demand": 13.4,
+        "scarcity": 18.2,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.5-2.5x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -14435,6 +16476,87 @@
       ]
     },
     {
+      "id": "vvG1YZ_bkHM0yW",
+      "name": "BECK: RIDE LONESOME TOUR",
+      "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-dallas-texas-05-02-2027/event/0C006581BCDE4E7D",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Beck",
+        "Wayne Faler"
+      ],
+      "artist_upcoming": 18,
+      "venue": "Music Hall At Fair Park",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-03T00:30:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-05-03T02:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-04-12T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Reserved by Spotify",
+          "start": "2026-12-08T22:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Available to eligible Spotify Premium subscribers. Terms apply"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Beck",
+      "score": 62,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "G5dIZ_bF8GiPx",
       "name": "Passion Pit - Spring Tour 2027",
       "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-san-antonio-texas-03-04-2027/event/3A0065821032C962",
@@ -14491,95 +16613,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5viZ_9J3ZpNs",
-      "name": "Treaty Oak Revival - Best Behavior World Tour",
-      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Treaty Oak Revival",
-        "Fox N' Vead",
-        "Dolly Shine"
-      ],
-      "artist_upcoming": 47,
-      "venue": "First National Bank Arena",
-      "city": "Jonesboro",
-      "state": "AR",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-14T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-05-14T00:00:00Z",
-      "presales": [
-        {
-          "name": "General Presale",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "General Presale"
-        },
-        {
-          "name": "AEG PRESALE",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "AEG PRESALE"
-        },
-        {
-          "name": "Ticketmaster Presale",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Ticketmaster Presale"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Fans invited by the Artist."
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-09T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T16:00:00Z",
-          "end": "2027-05-03T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
-      "score": 62,
-      "score_parts": {
-        "demand": 23.5,
-        "scarcity": 7.9,
-        "markup": 20.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.5
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "47 upcoming dates (heavy routing)",
-        "~16,000 cap (from venue type)",
-        "est. 1.5-2.5x face",
-        "6 presale(s)"
       ]
     },
     {
@@ -14742,6 +16775,95 @@
         "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_9J3ZpNs",
+      "name": "Treaty Oak Revival - Best Behavior World Tour",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-jonesboro-arkansas-05-13-2027/event/1B006579920168F1",
+      "segment": "Music",
+      "genre": "Country",
+      "artists": [
+        "Treaty Oak Revival",
+        "Fox N' Vead",
+        "Dolly Shine"
+      ],
+      "artist_upcoming": 47,
+      "venue": "First National Bank Arena",
+      "city": "Jonesboro",
+      "state": "AR",
+      "capacity": 16000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-14T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-05-14T00:00:00Z",
+      "presales": [
+        {
+          "name": "General Presale",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "General Presale"
+        },
+        {
+          "name": "AEG PRESALE",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "AEG PRESALE"
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Ticketmaster Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T16:00:00Z",
+          "end": "2027-05-03T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
+      "score": 62,
+      "score_parts": {
+        "demand": 23.5,
+        "scarcity": 7.9,
+        "markup": 20.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "47 upcoming dates (heavy routing)",
+        "~16,000 cap (from venue type)",
+        "est. 1.5-2.5x face",
+        "6 presale(s)"
       ]
     },
     {
@@ -15026,58 +17148,6 @@
       ]
     },
     {
-      "id": "G5dIZ_br_iSwp",
-      "name": "Digable Planets",
-      "url": "https://www.ticketmaster.com/digable-planets-houston-texas-03-24-2027/event/3A00658799B33C96",
-      "segment": "Music",
-      "genre": "Hip-Hop/Rap",
-      "artists": [
-        "Digable Planets"
-      ],
-      "artist_upcoming": 5,
-      "venue": "White Oak Music Hall - Downstairs",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-25T00:00:00Z",
-      "onsale_start": "2026-12-11T16:00:00Z",
-      "onsale_end": "2027-03-25T03:00:00Z",
-      "presales": [
-        {
-          "name": "Presale",
-          "start": "2026-12-10T16:00:00Z",
-          "end": "2026-12-11T04:00:00Z",
-          "url": "",
-          "how": "Seated Artist Presale & Local Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Digable+Planets",
-      "score": 61,
-      "score_parts": {
-        "demand": 10.9,
-        "scarcity": 18.7,
-        "markup": 21.4,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.55,
-        2.5
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.5-2.5x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "vv1kbZ_bk9G7lU2M",
       "name": "BECK: RIDE LONESOME TOUR",
       "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
@@ -15214,6 +17284,58 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.6-2.7x face",
+        "1 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ_br_iSwp",
+      "name": "Digable Planets",
+      "url": "https://www.ticketmaster.com/digable-planets-houston-texas-03-24-2027/event/3A00658799B33C96",
+      "segment": "Music",
+      "genre": "Hip-Hop/Rap",
+      "artists": [
+        "Digable Planets"
+      ],
+      "artist_upcoming": 5,
+      "venue": "White Oak Music Hall - Downstairs",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-25T00:00:00Z",
+      "onsale_start": "2026-12-11T16:00:00Z",
+      "onsale_end": "2027-03-25T03:00:00Z",
+      "presales": [
+        {
+          "name": "Presale",
+          "start": "2026-12-10T16:00:00Z",
+          "end": "2026-12-11T04:00:00Z",
+          "url": "",
+          "how": "Seated Artist Presale & Local Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Digable+Planets",
+      "score": 61,
+      "score_parts": {
+        "demand": 10.9,
+        "scarcity": 18.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.5-2.5x face",
         "1 presale(s)"
       ]
     },
@@ -16058,65 +18180,6 @@
       ]
     },
     {
-      "id": "1kk8vP-zGA2d3ag",
-      "name": "Absolutely: Paracosm the Tour",
-      "url": "https://www.ticketweb.com/event/absolutely-paracosm-the-tour-crescent-ballroom-tickets/15090653?theme=crescentballroom",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Absolutely",
-        "NOAH NOAH"
-      ],
-      "artist_upcoming": 21,
-      "venue": "Crescent Ballroom",
-      "city": "Phoenix",
-      "state": "AZ",
-      "capacity": 550,
-      "capacity_source": "exact",
-      "event_date": "2027-04-07T03:00:00Z",
-      "onsale_start": "2026-12-11T17:00:00Z",
-      "onsale_end": "2027-04-07T03:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-10T17:00:00Z",
-          "end": "2026-12-11T05:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Nation Presale",
-          "start": "2026-12-10T19:00:00Z",
-          "end": "2026-12-11T05:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Absolutely",
-      "score": 72,
-      "score_parts": {
-        "demand": 18.8,
-        "scarcity": 24.5,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (550 cap)",
-        "est. 1.4-2.3x face",
-        "2 presale(s)"
-      ]
-    },
-    {
       "id": "1A_ZkpvGkdrJzd7",
       "name": "Tove Lo - ESTRUS TOUR ",
       "url": "https://www.ticketmaster.com/tove-lo-estrus-tour-tempe-arizona-04-09-2027/event/19006581DE9B80C4",
@@ -16933,7 +18996,7 @@
         "Willow Avalon",
         "Briscoe"
       ],
-      "artist_upcoming": 15,
+      "artist_upcoming": 14,
       "venue": "City Hall Lawn",
       "city": "Meridian",
       "state": "MS",
@@ -16946,9 +19009,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Midland",
-      "score": 65,
+      "score": 64,
       "score_parts": {
-        "demand": 16.9,
+        "demand": 16.5,
         "scarcity": 19.6,
         "markup": 22.4,
         "timing": 6.0
@@ -16965,6 +19028,109 @@
         "small room (1,500 cap)",
         "~1,500 cap (from venue type)",
         "est. 1.5-2.6x face"
+      ]
+    },
+    {
+      "id": "vvG1HZ_4pYSj3i",
+      "name": "Slayyyter: wor$t man in the world tour",
+      "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-seattle-washington-07-10-2027/event/0F006555B0CDC4AC",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "artist_upcoming": 40,
+      "venue": "WAMU Theater",
+      "city": "Seattle",
+      "state": "WA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-07-11T03:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-07-11T04:00:00Z",
+      "presales": [
+        {
+          "name": "Amex Presale Tickets\u00ae",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Amex Presale Tickets\u00ae VIP Packages",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-09T20:45:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms apply."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T21:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T21:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-07-01T00:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Amex Preferred Tickets",
+          "start": "2026-12-09T17:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://americanexpress.com/entertainment",
+          "how": "Available for Card Members, while supplies last. Terms Apply."
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Ticketmaster Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Slayyyter",
+      "score": 75,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 25,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.75,
+        2.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.8-2.9x face",
+        "8 presale(s)"
       ]
     },
     {
@@ -17260,6 +19426,171 @@
       ]
     },
     {
+      "id": "vvG1iZ_b62WfeC",
+      "name": "Lennon Stella",
+      "url": "https://www.ticketmaster.com/lennon-stella-san-diego-california-02-19-2027/event/0B006581CFF5408E",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Lennon Stella"
+      ],
+      "artist_upcoming": 16,
+      "venue": "The Observatory North Park",
+      "city": "San Diego",
+      "state": "CA",
+      "capacity": 1000,
+      "capacity_source": "exact",
+      "event_date": "2027-02-20T03:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-02-20T05:00:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-01-23T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-08T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-02-12T07:55:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Lennon+Stella",
+      "score": 73,
+      "score_parts": {
+        "demand": 17.2,
+        "scarcity": 21.6,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,000 cap)",
+        "est. 1.6-2.7x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AaZkp7GkdOF7to",
+      "name": "FOREVER K-POP - A celebration concert",
+      "url": "https://www.ticketmaster.com/forever-kpop-a-celebration-concert-los-angeles-california-04-08-2027/event/09006584E0204A51",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Forever K-Pop"
+      ],
+      "artist_upcoming": 23,
+      "venue": "The Wiltern",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 1850,
+      "capacity_source": "exact",
+      "event_date": "2027-04-09T02:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-04-09T04:00:00Z",
+      "presales": [
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-03-09T06:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-04-02T05:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-10T20:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Forever+K-Pop",
+      "score": 72,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 18.6,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,850 cap)",
+        "est. 1.6-2.7x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "vvG1IZ_bLsHhuK",
       "name": "Brit Floyd Animals 50: World Tour 2027",
       "url": "https://www.ticketmaster.com/brit-floyd-animals-50-world-tour-inglewood-california-06-19-2027/event/0A006587F1F1B353",
@@ -17415,6 +19746,144 @@
       ]
     },
     {
+      "id": "vvG1HZ_b27HML4",
+      "name": "Lennon Stella",
+      "url": "https://www.ticketmaster.com/lennon-stella-seattle-washington-02-24-2027/event/0F006583C4F377D5",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Lennon Stella"
+      ],
+      "artist_upcoming": 16,
+      "venue": "Neptune Theatre",
+      "city": "Seattle",
+      "state": "WA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-25T04:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-02-25T04:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-08T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Local Media Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-08T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-02-17T07:55:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Lennon+Stella",
+      "score": 69,
+      "score_parts": {
+        "demand": 17.2,
+        "scarcity": 17.7,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.7x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AaZkp7GkeT0XJu",
+      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
+      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-santa-ana-california-06-11-2027/event/09006584BF93E98D",
+      "segment": "Music",
+      "genre": "Dance/Electronic",
+      "artists": [
+        "Hippie Sabotage"
+      ],
+      "artist_upcoming": 30,
+      "venue": "The Observatory",
+      "city": "Santa Ana",
+      "state": "CA",
+      "capacity": 1000,
+      "capacity_source": "exact",
+      "event_date": "2027-06-12T02:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-06-12T04:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
+      "score": 69,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 21.6,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,000 cap)",
+        "est. 1.3-2.2x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "G5vYZ_b6m3OT-",
       "name": "Lennon Stella",
       "url": "https://www.ticketmaster.com/lennon-stella-san-francisco-california-02-21-2027/event/1C006581EE4A0FE1",
@@ -17485,64 +19954,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.6-2.7x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AaZkp7GkeT0XJu",
-      "name": "Hippie Sabotage: High Off Revolution Tour 2027",
-      "url": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-santa-ana-california-06-11-2027/event/09006584BF93E98D",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Hippie Sabotage"
-      ],
-      "artist_upcoming": 30,
-      "venue": "The Observatory",
-      "city": "Santa Ana",
-      "state": "CA",
-      "capacity": 1000,
-      "capacity_source": "exact",
-      "event_date": "2027-06-12T02:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-06-12T04:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Hippie+Sabotage",
-      "score": 69,
-      "score_parts": {
-        "demand": 20.9,
-        "scarcity": 21.6,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,000 cap)",
-        "est. 1.3-2.2x face",
-        "2 presale(s)"
       ]
     },
     {
@@ -17669,131 +20080,6 @@
       ]
     },
     {
-      "id": "G5vYZ_bLipCzb",
-      "name": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
-      "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-napa-california-05-18-2027/event/1C006587EC58EE18",
-      "segment": "Music",
-      "genre": "Jazz",
-      "artists": [
-        "Scott Bradlee's Postmodern Jukebox"
-      ],
-      "artist_upcoming": 69,
-      "venue": "Uptown Theatre Napa",
-      "city": "Napa",
-      "state": "CA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-19T03:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-05-19T05:00:00Z",
-      "presales": [
-        {
-          "name": "Venue Membership Presale",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
-          "url": "https://www.uptowntheatrenapa.com/membership/",
-          "how": "Members only access."
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
-          "url": "",
-          "how": "VIP Package Presale"
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-11T18:00:00Z",
-          "end": "2027-05-12T05:00:00Z",
-          "url": "",
-          "how": "VIP Packages Public Onsale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Scott+Bradlee%27s+Postmodern+Jukebox",
-      "score": 66,
-      "score_parts": {
-        "demand": 25.8,
-        "scarcity": 17.7,
-        "markup": 12.0,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.25,
-        1.9
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "69 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5vYZ_brGLU6U",
-      "name": "Chuwi",
-      "url": "https://www.ticketmaster.com/chuwi-san-francisco-california-05-11-2027/event/1C0065878C7F61F6",
-      "segment": "Music",
-      "genre": "Latin",
-      "artists": [
-        "Chuwi"
-      ],
-      "artist_upcoming": 22,
-      "venue": "The Castro Theatre",
-      "city": "San Francisco",
-      "state": "CA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-12T03:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-05-12T04:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T20:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "APE Presale",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": "APE Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Chuwi",
-      "score": 66,
-      "score_parts": {
-        "demand": 19.1,
-        "scarcity": 17.7,
-        "markup": 19.3,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.4x face",
-        "2 presale(s)"
-      ]
-    },
-    {
       "id": "vvG1iZ_b1iqwj5",
       "name": "Passion Pit - Spring Tour 2027",
       "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-san-diego-california-02-26-2027/event/0B006582AC77270B",
@@ -17863,6 +20149,72 @@
         "small room (1,000 cap)",
         "est. 1.3-2.1x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5vYZ_bLipCzb",
+      "name": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
+      "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-napa-california-05-18-2027/event/1C006587EC58EE18",
+      "segment": "Music",
+      "genre": "Jazz",
+      "artists": [
+        "Scott Bradlee's Postmodern Jukebox"
+      ],
+      "artist_upcoming": 69,
+      "venue": "Uptown Theatre Napa",
+      "city": "Napa",
+      "state": "CA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-19T03:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-05-19T05:00:00Z",
+      "presales": [
+        {
+          "name": "Venue Membership Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.uptowntheatrenapa.com/membership/",
+          "how": "Members only access."
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "VIP Package Presale"
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-05-12T05:00:00Z",
+          "url": "",
+          "how": "VIP Packages Public Onsale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Scott+Bradlee%27s+Postmodern+Jukebox",
+      "score": 66,
+      "score_parts": {
+        "demand": 25.8,
+        "scarcity": 17.7,
+        "markup": 12.0,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "69 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "3 presale(s)"
       ]
     },
     {
@@ -18248,76 +20600,68 @@
       ]
     },
     {
-      "id": "G5vYZ_9zb3JzB",
-      "name": "David Kushner World Tour",
-      "url": "https://www.ticketmaster.com/david-kushner-world-tour-san-francisco-california-03-19-2027/event/1C00657E184A6E3A",
+      "id": "vv1AaZkp7GkeBmuyg",
+      "name": "Chuyin: Rehabilitado Tour",
+      "url": "https://www.ticketmaster.com/chuyin-rehabilitado-tour-anaheim-california-02-05-2027/event/09006584BAB8DE75",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Latin",
       "artists": [
-        "David Kushner"
+        "Chuyin"
       ],
-      "artist_upcoming": 33,
-      "venue": "The Castro Theatre",
-      "city": "San Francisco",
+      "artist_upcoming": 13,
+      "venue": "House of Blues Anaheim",
+      "city": "Anaheim",
       "state": "CA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-20T03:00:00Z",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-02-06T03:00:00Z",
       "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-03-20T04:00:00Z",
+      "onsale_end": "2027-02-06T05:00:00Z",
       "presales": [
         {
-          "name": "APE Presale",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": "APE Presale"
-        },
-        {
           "name": "Artist Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "start": "2026-12-10T20:00:00Z",
+          "end": "2026-12-11T07:00:00Z",
           "url": "",
-          "how": "Artist Presale"
+          "how": ""
         },
         {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T20:00:00Z",
+          "end": "2026-12-11T07:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
         },
         {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-11T18:00:00Z",
-          "end": "2027-03-13T06:00:00Z",
+          "name": "Reserved by Spotify",
+          "start": "2026-12-10T00:00:00Z",
+          "end": "2026-12-11T07:00:00Z",
           "url": "",
-          "how": "For events with prior presales, availability may be limited."
+          "how": "Available to eligible Spotify Premium subscribers. Terms apply"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "seatgeek_url": "https://seatgeek.com/search?search=Chuyin",
       "score": 64,
       "score_parts": {
-        "demand": 21.4,
-        "scarcity": 17.7,
-        "markup": 15.1,
+        "demand": 16.0,
+        "scarcity": 18.2,
+        "markup": 19.3,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.45,
+        2.4
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
+        "small room (2,000 cap)",
+        "est. 1.4-2.4x face",
+        "3 presale(s)"
       ]
     },
     {
@@ -18544,6 +20888,79 @@
         "small room (1,000 cap)",
         "est. 1.3-2.1x face",
         "3 presale(s)"
+      ]
+    },
+    {
+      "id": "G5vYZ_9zb3JzB",
+      "name": "David Kushner World Tour",
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-san-francisco-california-03-19-2027/event/1C00657E184A6E3A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "David Kushner"
+      ],
+      "artist_upcoming": 33,
+      "venue": "The Castro Theatre",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-20T03:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-03-20T04:00:00Z",
+      "presales": [
+        {
+          "name": "APE Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": "APE Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T07:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-03-13T06:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=David+Kushner",
+      "score": 64,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -19205,83 +21622,75 @@
       ]
     },
     {
-      "id": "G5vYZ_b7Fc0r0",
-      "name": "Molly Santana",
-      "url": "https://www.ticketmaster.com/molly-santana-san-francisco-california-04-10-2027/event/1C00658108B647A4",
+      "id": "vv1AaZkpdGkdHL01e",
+      "name": "Passion Pit - Spring Tour 2027",
+      "url": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-anaheim-california-04-15-2027/event/09006583FC7E4282",
       "segment": "Music",
-      "genre": "R&B",
+      "genre": "Rock",
       "artists": [
-        "Molly Santana"
+        "Passion Pit"
       ],
-      "artist_upcoming": 12,
-      "venue": "August Hall",
-      "city": "San Francisco",
+      "artist_upcoming": 23,
+      "venue": "House of Blues Anaheim",
+      "city": "Anaheim",
       "state": "CA",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-11T03:00:00Z",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-16T02:00:00Z",
       "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-04-11T05:00:00Z",
+      "onsale_end": "2027-04-16T04:00:00Z",
       "presales": [
         {
           "name": "Artist Presale",
           "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "end": "2026-12-11T06:00:00Z",
           "url": "",
           "how": ""
         },
         {
           "name": "LIVE NATION PRESALE",
           "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "end": "2026-12-11T06:00:00Z",
           "url": "https://www.livenation.com/allaccess",
           "how": "Available exclusively to Live Nation All Access members"
         },
         {
-          "name": "Mastercard Presale Tickets",
-          "start": "2026-12-08T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T20:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
           "url": "",
-          "how": ""
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
         },
         {
-          "name": "Mastercard Preferred Offer",
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
           "start": "2026-12-11T18:00:00Z",
-          "end": "2027-03-14T06:00:00Z",
+          "end": "2027-03-16T05:00:00Z",
           "url": "",
-          "how": ""
+          "how": "For Citi\u00ae Cardmembers"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Molly+Santana",
+      "seatgeek_url": "https://seatgeek.com/search?search=Passion+Pit",
       "score": 63,
       "score_parts": {
-        "demand": 15.6,
-        "scarcity": 19.6,
-        "markup": 18.2,
+        "demand": 19.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.45,
-        2.3
+        1.35,
+        2.1
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "5 presale(s)"
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -19739,6 +22148,94 @@
       ]
     },
     {
+      "id": "vv1AaZkpdGkeMoida",
+      "name": "BECK: RIDE LONESOME TOUR",
+      "url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-hollywood-california-05-08-2027/event/09006583B746C0C9",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Beck",
+        "Wayne Faler"
+      ],
+      "artist_upcoming": 18,
+      "venue": "Dolby Theatre",
+      "city": "Hollywood",
+      "state": "CA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-09T02:30:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-05-09T02:30:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-08T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Dolby Theatre Presale",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Dolby Theatre Presale"
+        },
+        {
+          "name": "Reserved by Spotify",
+          "start": "2026-12-09T00:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Available to eligible Spotify Premium subscribers. Terms apply"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-04-11T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Beck",
+      "score": 61,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "1kAYvPrFGA5aDoj",
       "name": "Jewel - An Evening with Jewel",
       "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-las-vegas-nevada-07-17-2027/event/170065788B27B45C",
@@ -19798,92 +22295,48 @@
       ]
     },
     {
-      "id": "G5vYZ_bA8ylJA",
-      "name": "An Acoustic Evening with MATISYAHU",
-      "url": "https://www.ticketmaster.com/an-acoustic-evening-with-matisyahu-napa-california-03-13-2027/event/1C00658150E6B985",
+      "id": "G5vYZ_brp8M6e",
+      "name": "Dwight Yoakam",
+      "url": "https://www.ticketmaster.com/dwight-yoakam-stockton-california-02-11-2027/event/1C006587964371C2",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Country",
       "artists": [
-        "MATISYAHU"
+        "Dwight Yoakam"
       ],
-      "artist_upcoming": 15,
-      "venue": "Napa Music Hall",
-      "city": "Napa",
+      "artist_upcoming": 5,
+      "venue": "Bob Hope Theatre",
+      "city": "Stockton",
       "state": "CA",
-      "capacity": 1800,
+      "capacity": 2200,
       "capacity_source": "venue type",
-      "event_date": "2027-03-14T04:00:00Z",
+      "event_date": "2027-02-12T03:00:00Z",
       "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-03-14T06:00:00Z",
+      "onsale_end": "2027-02-12T05:00:00Z",
       "presales": [
         {
-          "name": "Matisyahu Presale",
+          "name": "Artist Presale",
           "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "end": "2026-12-11T06:00:00Z",
           "url": "",
-          "how": "Aritst Presale"
+          "how": "Artist Presale"
         },
         {
           "name": "Venue Presale",
           "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T07:59:00Z",
+          "end": "2026-12-11T06:00:00Z",
           "url": "",
           "how": "Venue Presale"
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=MATISYAHU",
+      "seatgeek_url": "https://seatgeek.com/search?search=Dwight+Yoakam",
       "score": 61,
       "score_parts": {
-        "demand": 16.9,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5vYZ_bGBOeFq",
-      "name": "Whitey Morgan & the 78s",
-      "url": "https://www.ticketmaster.com/whitey-morgan-the-78s-napa-california-02-26-2027/event/1C0065833A80221D",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Whitey Morgan & the 78s"
-      ],
-      "artist_upcoming": 9,
-      "venue": "Napa Music Hall",
-      "city": "Napa",
-      "state": "CA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-27T04:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-02-27T06:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Whitey+Morgan+%26+the+78s",
-      "score": 61,
-      "score_parts": {
-        "demand": 14.0,
-        "scarcity": 18.7,
+        "demand": 10.9,
+        "scarcity": 17.7,
         "markup": 22.4,
-        "timing": 6.0
+        "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
@@ -19894,9 +22347,10 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.5-2.6x face"
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.5-2.6x face",
+        "2 presale(s)"
       ]
     },
     {
@@ -19931,65 +22385,6 @@
           "end": "2026-12-11T06:00:00Z",
           "url": "",
           "how": "Artist Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Dwight+Yoakam",
-      "score": 61,
-      "score_parts": {
-        "demand": 10.9,
-        "scarcity": 17.7,
-        "markup": 22.4,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.55,
-        2.6
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.5-2.6x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5vYZ_brp8M6e",
-      "name": "Dwight Yoakam",
-      "url": "https://www.ticketmaster.com/dwight-yoakam-stockton-california-02-11-2027/event/1C006587964371C2",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Dwight Yoakam"
-      ],
-      "artist_upcoming": 5,
-      "venue": "Bob Hope Theatre",
-      "city": "Stockton",
-      "state": "CA",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-12T03:00:00Z",
-      "onsale_start": "2026-12-11T18:00:00Z",
-      "onsale_end": "2027-02-12T05:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-09T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-10T18:00:00Z",
-          "end": "2026-12-11T06:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
         }
       ],
       "price_min": null,
@@ -20087,6 +22482,80 @@
       "reasons": [
         "small room (2,000 cap)",
         "est. 1.6-2.7x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1ke8vPOwGA5jnn7",
+      "name": "Enter Shikari: 2027 Tour",
+      "url": "https://www.ticketmaster.com/enter-shikari-2027-tour-los-angeles-california-04-17-2027/event/090065832B72AA84",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Enter Shikari",
+        "letlive",
+        "Initiate"
+      ],
+      "artist_upcoming": 13,
+      "venue": "The Wiltern",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 1850,
+      "capacity_source": "exact",
+      "event_date": "2027-04-18T01:00:00Z",
+      "onsale_start": "2026-12-11T18:00:00Z",
+      "onsale_end": "2027-04-18T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-10T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-09T18:00:00Z",
+          "end": "2026-12-11T06:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-11T18:00:00Z",
+          "end": "2027-03-18T05:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Enter+Shikari",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.0,
+        "scarcity": 18.6,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,850 cap)",
+        "est. 1.3-2.1x face",
         "4 presale(s)"
       ]
     },
