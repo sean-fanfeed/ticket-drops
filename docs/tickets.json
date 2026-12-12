@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-12T04:28:06Z",
-    "generated_local": "Fri 11 Dec, 9:28 PM",
-    "scanned": 270,
+    "generated_utc": "2026-12-12T06:07:10Z",
+    "generated_local": "Fri 11 Dec, 11:07 PM",
+    "scanned": 272,
     "surfaced": 59,
     "new": 0,
     "threshold": 60,
@@ -2747,7 +2747,7 @@
       "artists": [
         "Beck"
       ],
-      "artist_upcoming": 21,
+      "artist_upcoming": 22,
       "venue": "Majestic Theatre San Antonio",
       "city": "San Antonio",
       "state": "TX",
@@ -2784,7 +2784,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Beck",
       "score": 62,
       "score_parts": {
-        "demand": 18.8,
+        "demand": 19.1,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
