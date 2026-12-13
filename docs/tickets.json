@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-13T05:16:03Z",
-    "generated_local": "Sat 12 Dec, 10:16 PM",
-    "scanned": 231,
-    "surfaced": 57,
-    "new": 0,
+    "generated_utc": "2026-12-13T22:15:02Z",
+    "generated_local": "Sun 13 Dec, 3:15 PM",
+    "scanned": 239,
+    "surfaced": 60,
+    "new": 3,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -910,7 +910,7 @@
         {
           "name": "VIP Package",
           "start": "2026-10-02T14:00:00Z",
-          "end": "2026-12-20T03:00:00Z",
+          "end": "2026-12-22T03:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         }
@@ -2532,7 +2532,8 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "WWE Monday Night RAW"
       ],
       "artist_upcoming": 42,
       "venue": "CFG Bank Arena",
@@ -2606,7 +2607,8 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "WWE Monday Night RAW"
       ],
       "artist_upcoming": 42,
       "venue": "Colonial Life Arena",
@@ -2737,6 +2739,92 @@
         "42 upcoming dates (heavy routing)",
         "est. 1.4-2.5x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "rZ7HnEZ1A47ovK",
+      "name": "Kota the Friend & Friends",
+      "url": "https://www.ticketweb.com/event/kota-the-friend-friends-blue-note-jazz-club-tickets/15111053",
+      "segment": "Music",
+      "genre": "Hip-Hop/Rap",
+      "artists": [
+        "Kota the Friend"
+      ],
+      "artist_upcoming": 4,
+      "venue": "Blue Note Jazz Club",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-12T03:30:00Z",
+      "onsale_start": "2026-12-13T14:45:00Z",
+      "onsale_end": "2027-01-12T03:30:00Z",
+      "presales": [],
+      "price_min": 32.47,
+      "price_max": 43.8,
+      "seatgeek_url": "https://seatgeek.com/search?search=Kota+the+Friend",
+      "score": 60,
+      "score_parts": {
+        "demand": 9.8,
+        "scarcity": 22.7,
+        "markup": 21.4,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": 50,
+      "est_resale_max": 110,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.5-2.5x face"
+      ]
+    },
+    {
+      "id": "rZ7HnEZ1A47ovd",
+      "name": "Kota the Friend & Friends",
+      "url": "https://www.ticketweb.com/event/kota-the-friend-friends-blue-note-jazz-club-tickets/15111043",
+      "segment": "Music",
+      "genre": "Hip-Hop/Rap",
+      "artists": [
+        "Kota the Friend"
+      ],
+      "artist_upcoming": 4,
+      "venue": "Blue Note Jazz Club",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-12T01:00:00Z",
+      "onsale_start": "2026-12-13T14:45:00Z",
+      "onsale_end": "2027-01-12T01:00:00Z",
+      "presales": [],
+      "price_min": 32.47,
+      "price_max": 43.8,
+      "seatgeek_url": "https://seatgeek.com/search?search=Kota+the+Friend",
+      "score": 60,
+      "score_parts": {
+        "demand": 9.8,
+        "scarcity": 22.7,
+        "markup": 21.4,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": 50,
+      "est_resale_max": 110,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.5-2.5x face"
       ]
     },
     {
@@ -3369,9 +3457,9 @@
       ]
     },
     {
-      "id": "vv1AvZk4wGkdMbQmb",
+      "id": "vv1AvZk4wGkdMQ1Rv",
       "name": "Monster Jam Freestyle Mania presented by Spin Master",
-      "url": "https://www.ticketmaster.com/monster-jam-freestyle-mania-presented-by-hampton-virginia-04-23-2027/event/01006572F761AB98",
+      "url": "https://www.ticketmaster.com/monster-jam-freestyle-mania-presented-by-hampton-virginia-04-24-2027/event/01006572F768ABC1",
       "segment": "Sports",
       "genre": "Motorsports/Racing",
       "artists": [
@@ -3384,9 +3472,9 @@
       "state": "VA",
       "capacity": 15000,
       "capacity_source": "venue type",
-      "event_date": "2027-04-23T23:00:00Z",
+      "event_date": "2027-04-24T22:00:00Z",
       "onsale_start": "2026-12-15T15:00:00Z",
-      "onsale_end": "2027-04-24T01:00:00Z",
+      "onsale_end": "2027-04-25T00:00:00Z",
       "presales": [
         {
           "name": "Feld Preferred presale",
@@ -3429,9 +3517,9 @@
       ]
     },
     {
-      "id": "vv1AvZk4wGkdMQ1Rv",
+      "id": "vv1AvZk4wGkdMbQmb",
       "name": "Monster Jam Freestyle Mania presented by Spin Master",
-      "url": "https://www.ticketmaster.com/monster-jam-freestyle-mania-presented-by-hampton-virginia-04-24-2027/event/01006572F768ABC1",
+      "url": "https://www.ticketmaster.com/monster-jam-freestyle-mania-presented-by-hampton-virginia-04-23-2027/event/01006572F761AB98",
       "segment": "Sports",
       "genre": "Motorsports/Racing",
       "artists": [
@@ -3444,9 +3532,9 @@
       "state": "VA",
       "capacity": 15000,
       "capacity_source": "venue type",
-      "event_date": "2027-04-24T22:00:00Z",
+      "event_date": "2027-04-23T23:00:00Z",
       "onsale_start": "2026-12-15T15:00:00Z",
-      "onsale_end": "2027-04-25T00:00:00Z",
+      "onsale_end": "2027-04-24T01:00:00Z",
       "presales": [
         {
           "name": "Feld Preferred presale",
@@ -3898,6 +3986,60 @@
       "reasons": [
         "small room (2,000 cap)",
         "est. 1.4-2.4x face",
+        "1 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ_buBZ3E7",
+      "name": "The Polyphonic Spree 24th Annual Holiday Extravaganza",
+      "url": "https://www.ticketmaster.com/the-polyphonic-spree-24th-annual-holiday-dallas-texas-12-11-2027/event/0C0065837A0129C4",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "The Polyphonic Spree",
+        "Broadway Dallas"
+      ],
+      "artist_upcoming": 134,
+      "venue": "Music Hall At Fair Park",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-12-12T01:00:00Z",
+      "onsale_start": "2026-12-20T04:55:00Z",
+      "onsale_end": "2027-12-12T01:00:00Z",
+      "presales": [
+        {
+          "name": "Group Presale",
+          "start": "2026-12-14T16:00:00Z",
+          "end": "2026-12-19T05:59:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=The+Polyphonic+Spree",
+      "score": 72,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 18.7,
+        "markup": 18.2,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "134 upcoming dates (heavy routing)",
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.4-2.3x face",
         "1 presale(s)"
       ]
     }
