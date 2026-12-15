@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-15T02:41:59Z",
-    "generated_local": "Mon 14 Dec, 7:41 PM",
-    "scanned": 498,
-    "surfaced": 108,
-    "new": 61,
+    "generated_utc": "2026-12-15T07:01:01Z",
+    "generated_local": "Tue 15 Dec, 12:01 AM",
+    "scanned": 466,
+    "surfaced": 107,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2167,108 +2167,6 @@
         "~16,000 cap (from venue type)",
         "est. 1.4-2.5x face",
         "2 presale(s)"
-      ]
-    },
-    {
-      "id": "1AeFZ_pGknt5AZ8",
-      "name": "WWE John Cena Classic",
-      "url": "https://www.ticketmaster.com/wwe-john-cena-classic-kissimmee-florida-12-14-2026/event/2200656AA92C5010",
-      "segment": "Sports",
-      "genre": "Wrestling",
-      "artists": [
-        "WWE"
-      ],
-      "artist_upcoming": 43,
-      "venue": "The Arena at ESPN Wide World of Sports",
-      "city": "Kissimmee",
-      "state": "FL",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2026-12-15T00:30:00Z",
-      "onsale_start": "2026-11-20T15:00:00Z",
-      "onsale_end": "2026-12-15T02:30:00Z",
-      "presales": [
-        {
-          "name": "WWE 2026 Presale",
-          "start": "2026-11-19T17:00:00Z",
-          "end": "2026-11-20T04:59:00Z",
-          "url": "",
-          "how": "WWE 2026 Presale"
-        },
-        {
-          "name": "Club WWE Members Offer",
-          "start": "2026-11-19T15:00:00Z",
-          "end": "2026-11-20T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Black Friday-Cyber Monday WWE Ticket Off",
-          "start": "2026-11-27T05:01:00Z",
-          "end": "2026-12-01T04:59:00Z",
-          "url": "",
-          "how": "Black Friday-Cyber Monday WWE Ticket Off"
-        },
-        {
-          "name": "NXT UNIVERSE OFFER",
-          "start": "2026-12-10T14:00:00Z",
-          "end": "2026-12-14T17:00:00Z",
-          "url": "",
-          "how": "NXT UNIVERSE OFFER"
-        },
-        {
-          "name": "Me + 3 Promotional Offer",
-          "start": "2026-11-20T23:00:00Z",
-          "end": "2026-12-14T03:00:00Z",
-          "url": "",
-          "how": "Me + 3 Promotional Offer"
-        },
-        {
-          "name": "Black Friday\u2013Cyber Monday WWE Offer",
-          "start": "2026-11-27T05:01:00Z",
-          "end": "2026-12-01T04:59:00Z",
-          "url": "",
-          "how": "Black Friday\u2013Cyber Monday WWE Ticket Offer"
-        },
-        {
-          "name": "Ticket Deals Offer",
-          "start": "2026-11-27T05:01:00Z",
-          "end": "2026-12-15T02:30:00Z",
-          "url": "",
-          "how": "Ticket Deals Offer"
-        },
-        {
-          "name": "Club WWE Buy One Get One Offer",
-          "start": "2026-12-10T14:00:00Z",
-          "end": "2026-12-14T17:00:00Z",
-          "url": "",
-          "how": "Club WWE Buy One Get One Offer"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 72,
-      "score_parts": {
-        "demand": 35.0,
-        "scarcity": 7.9,
-        "markup": 19.3,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": true,
-      "resale_multiple": [
-        1.4,
-        2.45
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "on your watchlist",
-        "43 upcoming dates (heavy routing)",
-        "~16,000 cap (from venue type)",
-        "est. 1.4-2.5x face",
-        "8 presale(s)"
       ]
     },
     {
@@ -7255,8 +7153,8 @@
     },
     {
       "id": "1A_ZkpdGkdBsygQ",
-      "name": "Bonnie Raitt LIVE 2027 TOUR",
-      "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-tour-tucson-arizona-04-05-2027/event/19006583FAC79D5A",
+      "name": "Bonnie Raitt: Live 2027",
+      "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-tucson-arizona-04-05-2027/event/19006583FAC79D5A",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
