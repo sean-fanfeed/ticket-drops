@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-15T08:54:32Z",
-    "generated_local": "Tue 15 Dec, 1:54 AM",
+    "generated_utc": "2026-12-15T10:18:02Z",
+    "generated_local": "Tue 15 Dec, 3:18 AM",
     "scanned": 469,
     "surfaced": 107,
     "new": 0,
@@ -5695,7 +5695,7 @@
       "artists": [
         "Crowded House"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 32,
       "venue": "Boch Center Shubert Theatre",
       "city": "Boston",
       "state": "MA",
@@ -5732,7 +5732,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Crowded+House",
       "score": 64,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.3,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
