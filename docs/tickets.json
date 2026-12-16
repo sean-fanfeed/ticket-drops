@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-16T20:24:32Z",
-    "generated_local": "Wed 16 Dec, 1:24 PM",
-    "scanned": 1009,
+    "generated_utc": "2026-12-16T21:22:37Z",
+    "generated_local": "Wed 16 Dec, 2:22 PM",
+    "scanned": 1015,
     "surfaced": 215,
     "new": 0,
     "threshold": 60,
@@ -6229,7 +6229,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "The Fillmore Philadelphia",
       "city": "Philadelphia",
       "state": "PA",
@@ -6287,7 +6287,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -6317,7 +6317,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -6375,7 +6375,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -6940,7 +6940,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "MGM Music Hall at Fenway",
       "city": "Boston",
       "state": "MA",
@@ -6991,7 +6991,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -7480,7 +7480,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -7524,7 +7524,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -7554,7 +7554,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -7598,7 +7598,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -8741,7 +8741,7 @@
     },
     {
       "id": "k7vGF_bncDQ-0",
-      "name": "Luther Black and the Cold Hard Facts, Glenn Morrow's Cry For Help, All",
+      "name": "Luther Black and the Cold Hard Facts, Glenn Morrow's Cry For Help",
       "url": "https://www.ticketmaster.com/luther-black-and-the-cold-hard-new-york-new-york-02-07-2027/event/0000658AADEDA864",
       "segment": "Music",
       "genre": "Country",
@@ -9833,7 +9833,7 @@
       "artists": [
         "KC & the Sunshine Band"
       ],
-      "artist_upcoming": 16,
+      "artist_upcoming": 17,
       "venue": "Hackensack Meridian Health Theatre at the Count Basie Center ",
       "city": "Red Bank",
       "state": "NJ",
@@ -9856,7 +9856,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=KC+%26+the+Sunshine+Band",
       "score": 60,
       "score_parts": {
-        "demand": 17.2,
+        "demand": 17.6,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -10329,7 +10329,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "South Side Ballroom",
       "city": "Dallas",
       "state": "TX",
@@ -10373,7 +10373,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 20.7,
         "markup": 15.1,
         "timing": 10.0
@@ -10404,7 +10404,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -10469,7 +10469,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -10499,7 +10499,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "The Fillmore New Orleans",
       "city": "New Orleans",
       "state": "LA",
@@ -10543,7 +10543,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -10906,7 +10906,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "Satellite Music Hall",
       "city": "Memphis",
       "state": "TN",
@@ -10950,7 +10950,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -10981,7 +10981,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "House of Blues Houston",
       "city": "Houston",
       "state": "TX",
@@ -11039,7 +11039,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -11285,7 +11285,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 30,
+      "artist_upcoming": 31,
       "venue": "Uptown Theater",
       "city": "Kansas City",
       "state": "MO",
@@ -11329,7 +11329,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 20.9,
+        "demand": 21.1,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -11584,7 +11584,7 @@
       "artists": [
         "Mayday Parade"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "Ryman Auditorium",
       "city": "Nashville",
       "state": "TN",
@@ -11614,7 +11614,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 63,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 17.4,
         "markup": 15.1,
         "timing": 10.0
@@ -12635,7 +12635,7 @@
       "artists": [
         "KC & the Sunshine Band"
       ],
-      "artist_upcoming": 16,
+      "artist_upcoming": 17,
       "venue": "Uptown Theater",
       "city": "Kansas City",
       "state": "MO",
@@ -12658,7 +12658,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=KC+%26+the+Sunshine+Band",
       "score": 60,
       "score_parts": {
-        "demand": 17.2,
+        "demand": 17.6,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -12738,7 +12738,7 @@
       "artists": [
         "KC & the Sunshine Band"
       ],
-      "artist_upcoming": 16,
+      "artist_upcoming": 17,
       "venue": "The Astro Theater",
       "city": "La Vista",
       "state": "NE",
@@ -12768,7 +12768,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=KC+%26+the+Sunshine+Band",
       "score": 60,
       "score_parts": {
-        "demand": 17.2,
+        "demand": 17.6,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -12830,7 +12830,7 @@
         },
         {
           "name": "VIP Package Onsale",
-          "start": "2026-12-18T15:00:00Z",
+          "start": "2026-12-18T17:00:00Z",
           "end": "2027-02-28T03:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
