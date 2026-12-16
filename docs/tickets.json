@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-16T04:30:55Z",
-    "generated_local": "Tue 15 Dec, 9:30 PM",
+    "generated_utc": "2026-12-16T05:11:42Z",
+    "generated_local": "Tue 15 Dec, 10:11 PM",
     "scanned": 777,
     "surfaced": 196,
     "new": 0,
@@ -13755,12 +13755,12 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=The+Polyphonic+Spree",
-      "score": 72,
+      "score": 75,
       "score_parts": {
         "demand": 28,
         "scarcity": 18.7,
         "markup": 18.2,
-        "timing": 7.0
+        "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
