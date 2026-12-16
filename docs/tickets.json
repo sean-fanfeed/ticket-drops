@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-16T21:22:37Z",
-    "generated_local": "Wed 16 Dec, 2:22 PM",
-    "scanned": 1015,
-    "surfaced": 215,
-    "new": 0,
+    "generated_utc": "2026-12-16T21:49:34Z",
+    "generated_local": "Wed 16 Dec, 2:49 PM",
+    "scanned": 1016,
+    "surfaced": 216,
+    "new": 1,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2981,6 +2981,49 @@
       "reasons": [
         "small room (300 cap)",
         "~300 cap (from venue type)",
+        "est. 1.6-2.7x face"
+      ]
+    },
+    {
+      "id": "vv1AaZkp8GkeWlaBy",
+      "name": "Wake the Wild",
+      "url": "https://www.ticketmaster.com/wake-the-wild-los-angeles-california-01-30-2027/event/09006590BDAC9EB9",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Wake the Wild"
+      ],
+      "artist_upcoming": 1,
+      "venue": "The Moroccan Lounge",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-31T05:30:00Z",
+      "onsale_start": "2026-12-16T21:30:00Z",
+      "onsale_end": "2027-01-31T07:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Wake+the+Wild",
+      "score": 60,
+      "score_parts": {
+        "demand": 4.2,
+        "scarcity": 25.0,
+        "markup": 24.5,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)",
         "est. 1.6-2.7x face"
       ]
     },
@@ -6803,7 +6846,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -6847,7 +6890,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 66,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -7240,7 +7283,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "Citizens House of Blues Boston",
       "city": "Boston",
       "state": "MA",
@@ -7277,7 +7320,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -7626,7 +7669,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -7656,7 +7699,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -8054,7 +8097,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "House of Blues Myrtle Beach",
       "city": "North Myrtle Beach",
       "state": "SC",
@@ -8098,7 +8141,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -8178,7 +8221,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "Archer Music Hall",
       "city": "Allentown",
       "state": "PA",
@@ -8208,7 +8251,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -8397,7 +8440,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "State Theatre",
       "city": "Portland",
       "state": "ME",
@@ -8427,7 +8470,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 63,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -8508,7 +8551,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "Dome at Toyota Oakdale Theatre",
       "city": "Wallingford",
       "state": "CT",
@@ -8545,7 +8588,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 63,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -10701,7 +10744,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -10752,7 +10795,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 66,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -11067,7 +11110,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "House of Blues Houston",
       "city": "Houston",
       "state": "TX",
@@ -11111,7 +11154,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -11139,7 +11182,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "House of Blues Chicago",
       "city": "Chicago",
       "state": "IL",
@@ -11183,7 +11226,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -11211,7 +11254,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "House of Blues Dallas ",
       "city": "Dallas",
       "state": "TX",
@@ -11255,7 +11298,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -11525,7 +11568,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 27,
+      "artist_upcoming": 28,
       "venue": "The Astro Theater",
       "city": "La Vista",
       "state": "NE",
@@ -11555,7 +11598,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 63,
       "score_parts": {
-        "demand": 20.3,
+        "demand": 20.5,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
