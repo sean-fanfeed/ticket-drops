@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-17T18:02:44Z",
-    "generated_local": "Thu 17 Dec, 11:02 AM",
-    "scanned": 963,
-    "surfaced": 234,
-    "new": 4,
+    "generated_utc": "2026-12-17T18:29:45Z",
+    "generated_local": "Thu 17 Dec, 11:29 AM",
+    "scanned": 962,
+    "surfaced": 233,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -5797,48 +5797,6 @@
       "event_date": "2027-05-06T01:00:00Z",
       "onsale_start": "2026-12-17T20:00:00Z",
       "onsale_end": "2027-05-06T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
-      "score": 60,
-      "score_parts": {
-        "demand": 16.5,
-        "scarcity": 25.0,
-        "markup": 12.0,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.25,
-        1.9
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (500 cap)",
-        "~500 cap (from venue type)"
-      ]
-    },
-    {
-      "id": "1kAYvP0vGA27Pbm",
-      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-05-19-2027/event/170065901F12562E",
-      "segment": "Music",
-      "genre": "Undefined",
-      "artists": [
-        "Deja Vu - Dance and Show Band"
-      ],
-      "artist_upcoming": 14,
-      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-      "city": "Las Vegas",
-      "state": "NV",
-      "capacity": 500,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-20T01:00:00Z",
-      "onsale_start": "2026-12-17T20:00:00Z",
-      "onsale_end": "2027-05-20T03:00:00Z",
       "presales": [],
       "price_min": null,
       "price_max": null,
