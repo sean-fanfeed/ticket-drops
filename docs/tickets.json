@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-16T21:49:34Z",
-    "generated_local": "Wed 16 Dec, 2:49 PM",
-    "scanned": 1016,
-    "surfaced": 216,
-    "new": 1,
+    "generated_utc": "2026-12-17T13:45:47Z",
+    "generated_local": "Thu 17 Dec, 6:45 AM",
+    "scanned": 800,
+    "surfaced": 220,
+    "new": 15,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2572,462 +2572,6 @@
       ]
     },
     {
-      "id": "vvG1zZ_bRLxT5D",
-      "name": "Treaty Oak Revival - Best Behavior World Tour",
-      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Treaty Oak Revival",
-        "KG And The Bad Habits",
-        "Fox N' Vead"
-      ],
-      "artist_upcoming": 62,
-      "venue": "Enmarket Arena",
-      "city": "Savannah",
-      "state": "GA",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-26T00:00:00Z",
-      "onsale_start": "2026-12-16T15:00:00Z",
-      "onsale_end": "2027-02-26T01:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2027-02-15T22:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Treaty+Oak+Revival",
-      "score": 64,
-      "score_parts": {
-        "demand": 25.2,
-        "scarcity": 7.9,
-        "markup": 20.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.5
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "62 upcoming dates (heavy routing)",
-        "~16,000 cap (from venue type)",
-        "est. 1.5-2.5x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vv17bZ_bGkXfOPDV",
-      "name": "Mdou Moctar (solo)",
-      "url": "https://www.ticketmaster.com/mdou-moctar-solo-saint-louis-missouri-03-07-2027/event/0600658F94825EF4",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Mdou Moctar"
-      ],
-      "artist_upcoming": 5,
-      "venue": "Delmar Hall",
-      "city": "Saint Louis",
-      "state": "MO",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-08T02:00:00Z",
-      "onsale_start": "2026-12-16T15:00:00Z",
-      "onsale_end": "2027-03-08T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mdou+Moctar",
-      "score": 61,
-      "score_parts": {
-        "demand": 10.9,
-        "scarcity": 19.6,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A478ZS",
-      "name": "Spencer Sutherland: L\u00e9 Lovesick Tour",
-      "url": "https://www.ticketweb.com/event/spencer-sutherland-l-lovesick-tour-crescent-ballroom-tickets/15110033",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Spencer Sutherland"
-      ],
-      "artist_upcoming": 12,
-      "venue": "Crescent Ballroom",
-      "city": "Phoenix",
-      "state": "AZ",
-      "capacity": 550,
-      "capacity_source": "exact",
-      "event_date": "2027-04-29T02:30:00Z",
-      "onsale_start": "2026-12-16T16:00:00Z",
-      "onsale_end": "2027-04-29T05:00:00Z",
-      "presales": [],
-      "price_min": 0.0,
-      "price_max": 0.0,
-      "seatgeek_url": "https://seatgeek.com/search?search=Spencer+Sutherland",
-      "score": 71,
-      "score_parts": {
-        "demand": 15.6,
-        "scarcity": 24.5,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (550 cap)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkA79",
-      "name": "Forever K-Pop",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkA79",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Forever K-Pop"
-      ],
-      "artist_upcoming": 28,
-      "venue": "Virginia Theatre",
-      "city": "Champaign",
-      "state": "IL",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-11T00:30:00Z",
-      "onsale_start": "2026-12-16T16:00:00Z",
-      "onsale_end": "2027-03-11T00:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Forever+K-Pop",
-      "score": 69,
-      "score_parts": {
-        "demand": 20.5,
-        "scarcity": 17.7,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "1AeZZ_bGkRehJ-O",
-      "name": "Liverpool Legends",
-      "url": "https://www.ticketmaster.com/liverpool-legends-huntsville-alabama-02-10-2027/event/2000658BC26E6860",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Liverpool Legends"
-      ],
-      "artist_upcoming": 18,
-      "venue": "VBC Mars Music Hall",
-      "city": "Huntsville",
-      "state": "AL",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-11T01:00:00Z",
-      "onsale_start": "2026-12-16T16:00:00Z",
-      "onsale_end": "2027-02-11T02:00:00Z",
-      "presales": [
-        {
-          "name": "Presale Offer",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-16T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Liverpool+Legends",
-      "score": 62,
-      "score_parts": {
-        "demand": 17.9,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "1AtZkp8GkdHvvvz",
-      "name": "Liquid Stranger",
-      "url": "https://www.ticketweb.com/event/liquid-stranger-royale-boston-tickets/15120613?REFERRAL_ID=tmfeed",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Liquid Stranger"
-      ],
-      "artist_upcoming": 33,
-      "venue": "Royale Boston",
-      "city": "Boston",
-      "state": "MA",
-      "capacity": 1100,
-      "capacity_source": "exact",
-      "event_date": "2027-02-13T03:00:00Z",
-      "onsale_start": "2026-12-16T17:00:00Z",
-      "onsale_end": "2027-02-13T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Liquid+Stranger",
-      "score": 65,
-      "score_parts": {
-        "demand": 21.4,
-        "scarcity": 21.1,
-        "markup": 16.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,100 cap)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
-      "id": "1AvfZ_bGklR-DgF",
-      "name": "Bon Entendeur",
-      "url": "https://www.ticketmaster.com/bon-entendeur-washington-district-of-columbia-09-16-2027/event/1500658AEF87BD48",
-      "segment": "Music",
-      "genre": "Dance/Electronic",
-      "artists": [
-        "Bon Entendeur"
-      ],
-      "artist_upcoming": 17,
-      "venue": "9:30 CLUB",
-      "city": "Washington",
-      "state": "DC",
-      "capacity": 1200,
-      "capacity_source": "exact",
-      "event_date": "2027-09-16T23:00:00Z",
-      "onsale_start": "2026-12-16T17:00:00Z",
-      "onsale_end": "2027-09-17T01:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Bon+Entendeur",
-      "score": 60,
-      "score_parts": {
-        "demand": 17.6,
-        "scarcity": 20.7,
-        "markup": 16.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.2
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "est. 1.3-2.2x face"
-      ]
-    },
-    {
-      "id": "vv17bZ_bGkl9ZFuH",
-      "name": "Sawyer Hill",
-      "url": "https://www.ticketmaster.com/sawyer-hill-kansas-city-missouri-02-26-2027/event/0600658AD700837C",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Sawyer Hill"
-      ],
-      "artist_upcoming": 12,
-      "venue": "recordBar",
-      "city": "Kansas City",
-      "state": "MO",
-      "capacity": 300,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-27T02:00:00Z",
-      "onsale_start": "2026-12-16T18:00:00Z",
-      "onsale_end": "2027-02-27T00:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-16T18:00:00Z",
-          "end": "2027-02-23T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Sawyer+Hill",
-      "score": 66,
-      "score_parts": {
-        "demand": 15.6,
-        "scarcity": 25.0,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (300 cap)",
-        "~300 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A479vN",
-      "name": "RIKI",
-      "url": "https://www.ticketweb.com/event/riki-valley-bar-tickets/15117063",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Riki"
-      ],
-      "artist_upcoming": 1,
-      "venue": "Valley Bar",
-      "city": "Phoenix",
-      "state": "AZ",
-      "capacity": 300,
-      "capacity_source": "venue type",
-      "event_date": "2027-03-14T02:00:00Z",
-      "onsale_start": "2026-12-16T18:00:00Z",
-      "onsale_end": "2027-03-14T04:15:00Z",
-      "presales": [],
-      "price_min": 28.83,
-      "price_max": 28.83,
-      "seatgeek_url": "https://seatgeek.com/search?search=Riki",
-      "score": 60,
-      "score_parts": {
-        "demand": 4.2,
-        "scarcity": 25.0,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": 48,
-      "est_resale_max": 78,
-      "reasons": [
-        "small room (300 cap)",
-        "~300 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "vv1AaZkp8GkeWlaBy",
-      "name": "Wake the Wild",
-      "url": "https://www.ticketmaster.com/wake-the-wild-los-angeles-california-01-30-2027/event/09006590BDAC9EB9",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Wake the Wild"
-      ],
-      "artist_upcoming": 1,
-      "venue": "The Moroccan Lounge",
-      "city": "Los Angeles",
-      "state": "CA",
-      "capacity": 500,
-      "capacity_source": "venue type",
-      "event_date": "2027-01-31T05:30:00Z",
-      "onsale_start": "2026-12-16T21:30:00Z",
-      "onsale_end": "2027-01-31T07:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Wake+the+Wild",
-      "score": 60,
-      "score_parts": {
-        "demand": 4.2,
-        "scarcity": 25.0,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (500 cap)",
-        "~500 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
       "id": "1A4ZkpFGkd5fMYG",
       "name": "LOS AUT\u00c9NTICOS DECADENTES - USA TOUR 2027",
       "url": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-silver-spring-maryland-06-12-2027/event/15006588CB537C0C",
@@ -3376,7 +2920,7 @@
       "artists": [
         "Ed Maverick"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 39,
       "venue": "9:30 CLUB",
       "city": "Washington",
       "state": "DC",
@@ -3413,7 +2957,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Ed+Maverick",
       "score": 64,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.4,
         "scarcity": 20.7,
         "markup": 10.9,
         "timing": 10.0
@@ -4493,7 +4037,7 @@
       "artists": [
         "Ed Maverick"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 39,
       "venue": "713 Music Hall",
       "city": "Houston",
       "state": "TX",
@@ -4537,7 +4081,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Ed+Maverick",
       "score": 62,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.4,
         "scarcity": 18.7,
         "markup": 10.9,
         "timing": 10.0
@@ -4639,7 +4183,7 @@
       "artists": [
         "Ed Maverick"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 39,
       "venue": "Aztec Theatre",
       "city": "San Antonio",
       "state": "TX",
@@ -4683,7 +4227,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Ed+Maverick",
       "score": 61,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.4,
         "scarcity": 17.7,
         "markup": 10.9,
         "timing": 10.0
@@ -4915,7 +4459,7 @@
       "artists": [
         "Ed Maverick"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 39,
       "venue": "Abraham Chavez Theatre",
       "city": "El Paso",
       "state": "TX",
@@ -4973,7 +4517,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Ed+Maverick",
       "score": 61,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.4,
         "scarcity": 17.7,
         "markup": 10.9,
         "timing": 10.0
@@ -5334,7 +4878,7 @@
       "artists": [
         "Ed Maverick"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 39,
       "venue": "Fox Theater - Oakland",
       "city": "Oakland",
       "state": "CA",
@@ -5378,7 +4922,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Ed+Maverick",
       "score": 61,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.4,
         "scarcity": 17.7,
         "markup": 10.9,
         "timing": 10.0
@@ -5395,6 +4939,594 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGACXPbe",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-01-13-2027/event/170065901EFA5602",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-14T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-01-14T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGACTAb7",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-01-20-2027/event/170065901EFC5604",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-21T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-01-21T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGACTPb1",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-01-27-2027/event/170065901EFE560A",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-28T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-01-28T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2ZAb2",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-02-03-2027/event/170065901F00560F",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-04T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-02-04T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2ZPb3",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-02-17-2027/event/170065901F025612",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-18T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-02-18T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2vAbp",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-02-24-2027/event/170065901F045616",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-25T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-02-25T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2vPbh",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-03-2027/event/170065901F06561B",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-04T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-03-04T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2vgbq",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-10-2027/event/170065901F07561D",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-03-11T02:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-03-11T04:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2ePbO",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-31-2027/event/170065901F0A5620",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-01T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-04-01T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2egbN",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-04-07-2027/event/170065901F0B5623",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-08T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-04-08T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2d4bJ",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-04-21-2027/event/170065901F0D5626",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-22T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-04-22T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA2dPbn",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-04-28-2027/event/170065901F0E562A",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-29T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-04-29T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA27Abi",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-05-05-2027/event/170065901F10562C",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-06T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-05-06T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
+      ]
+    },
+    {
+      "id": "1kAYvP0vGA27Pbm",
+      "name": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
+      "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-05-19-2027/event/170065901F12562E",
+      "segment": "Music",
+      "genre": "Undefined",
+      "artists": [
+        "Deja Vu - Dance and Show Band"
+      ],
+      "artist_upcoming": 14,
+      "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
+      "city": "Las Vegas",
+      "state": "NV",
+      "capacity": 500,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-20T01:00:00Z",
+      "onsale_start": "2026-12-17T20:00:00Z",
+      "onsale_end": "2027-05-20T03:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Deja+Vu+-+Dance+and+Show+Band",
+      "score": 60,
+      "score_parts": {
+        "demand": 16.5,
+        "scarcity": 25.0,
+        "markup": 12.0,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.25,
+        1.9
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (500 cap)",
+        "~500 cap (from venue type)"
       ]
     },
     {
@@ -6272,7 +6404,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "The Fillmore Philadelphia",
       "city": "Philadelphia",
       "state": "PA",
@@ -6330,7 +6462,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -6360,7 +6492,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -6418,7 +6550,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -6638,106 +6770,6 @@
       ]
     },
     {
-      "id": "G5diZ_bRSWMw1",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 35,
-      "venue": "Beacon Theatre",
-      "city": "New York",
-      "state": "NY",
-      "capacity": 2894,
-      "capacity_source": "exact",
-      "event_date": "2027-06-26T00:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-26T00:30:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Fans invited by the Artist"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Verizon Shine Featured Venues",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-01-18T15:00:00Z",
-          "url": "",
-          "how": "For Verizon Shine Members"
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-26T00:30:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-19T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 66,
-      "score_parts": {
-        "demand": 21.8,
-        "scarcity": 16.4,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,894 cap)",
-        "est. 1.4-2.3x face",
-        "8 presale(s)"
-      ]
-    },
-    {
       "id": "G5diZ_bRST9w8",
       "name": "Earth, Wind & Fire",
       "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
@@ -6809,6 +6841,106 @@
           "name": "VIP Packages",
           "start": "2026-12-18T15:00:00Z",
           "end": "2027-06-20T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 66,
+      "score_parts": {
+        "demand": 21.8,
+        "scarcity": 16.4,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,894 cap)",
+        "est. 1.4-2.3x face",
+        "8 presale(s)"
+      ]
+    },
+    {
+      "id": "G5diZ_bRSWMw1",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 35,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 2894,
+      "capacity_source": "exact",
+      "event_date": "2027-06-26T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-26T00:30:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Verizon Shine Featured Venues",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-01-18T15:00:00Z",
+          "url": "",
+          "how": "For Verizon Shine Members"
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-26T00:30:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-19T02:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         }
@@ -6983,7 +7115,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "MGM Music Hall at Fenway",
       "city": "Boston",
       "state": "MA",
@@ -7034,7 +7166,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -7052,6 +7184,154 @@
         "~1,800 cap (from venue type)",
         "est. 1.3-2.1x face",
         "5 presale(s)"
+      ]
+    },
+    {
+      "id": "1AxZkpaGkdci4Pc",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-08-2027/event/22006589EDB1596D",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-08T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-04-09T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-02T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1AeFZ_bGkzA4ip_",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 YearAnniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-09-2027/event/2200658E0556C599",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-09T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-04-10T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-03T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -7275,6 +7555,78 @@
       ]
     },
     {
+      "id": "1AvfZ_bGkiEj0uE",
+      "name": "A Heartwell Ending",
+      "url": "https://www.ticketmaster.com/a-heartwell-ending-washington-district-of-columbia-07-07-2027/event/1500658B27724367",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "A Heartwell Ending"
+      ],
+      "artist_upcoming": 20,
+      "venue": "9:30 CLUB",
+      "city": "Washington",
+      "state": "DC",
+      "capacity": 1200,
+      "capacity_source": "exact",
+      "event_date": "2027-07-07T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-07-08T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T18:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Soundrink Presale",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Soundrink Presale"
+        },
+        {
+          "name": "VIP Package",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2027-07-02T02:00:00Z",
+          "url": "",
+          "how": "VIP Package"
+        },
+        {
+          "name": "Merch Package",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2027-07-02T02:00:00Z",
+          "url": "",
+          "how": "Merch Package"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=A+Heartwell+Ending",
+      "score": 64,
+      "score_parts": {
+        "demand": 18.5,
+        "scarcity": 20.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "vv177Z_bGklPz5y4",
       "name": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
       "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-boston-massachusetts-06-15-2027/event/0100658AE5E0BE55",
@@ -7438,226 +7790,6 @@
         "~1,500 cap (from venue type)",
         "est. 1.3-2.1x face",
         "8 presale(s)"
-      ]
-    },
-    {
-      "id": "1AvfZ_bGkiEj0uE",
-      "name": "A Heartwell Ending",
-      "url": "https://www.ticketmaster.com/a-heartwell-ending-washington-district-of-columbia-07-07-2027/event/1500658B27724367",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "A Heartwell Ending"
-      ],
-      "artist_upcoming": 20,
-      "venue": "9:30 CLUB",
-      "city": "Washington",
-      "state": "DC",
-      "capacity": 1200,
-      "capacity_source": "exact",
-      "event_date": "2027-07-07T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-07-08T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T18:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "Soundrink Presale",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Soundrink Presale"
-        },
-        {
-          "name": "VIP Package",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2027-07-02T02:00:00Z",
-          "url": "",
-          "how": "VIP Package"
-        },
-        {
-          "name": "Merch Package",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2027-07-02T02:00:00Z",
-          "url": "",
-          "how": "Merch Package"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=A+Heartwell+Ending",
-      "score": 64,
-      "score_parts": {
-        "demand": 18.5,
-        "scarcity": 20.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "1AxZkpaGkdci4Pc",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-08-2027/event/22006589EDB1596D",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-08T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-04-09T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-02T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "1AeFZ_bGkzA4ip_",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 YearAnniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-09-2027/event/2200658E0556C599",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-09T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-04-10T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-03T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
       ]
     },
     {
@@ -8272,86 +8404,6 @@
       ]
     },
     {
-      "id": "G5eVZ_bnCDMGR",
-      "name": "Foreigner: Celebrating Fifty Years",
-      "url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-columbia-south-carolina-05-12-2027/event/2D00658A8EEF732F",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Foreigner"
-      ],
-      "artist_upcoming": 57,
-      "venue": "Township Auditorium",
-      "city": "Columbia",
-      "state": "SC",
-      "capacity": 4000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-12T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-13T01:00:00Z",
-      "presales": [
-        {
-          "name": "Venue Presale - Internet Only!!",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Venue Presale - Internet Only!!"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-06T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Foreigner",
-      "score": 63,
-      "score_parts": {
-        "demand": 24.7,
-        "scarcity": 14.8,
-        "markup": 13.5,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.0
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "57 upcoming dates (heavy routing)",
-        "~4,000 cap (from venue type)",
-        "est. 1.3-2.0x face",
-        "5 presale(s)"
-      ]
-    },
-    {
       "id": "G5eVZ_bRq6u2E",
       "name": "Foreigner Celebrating 50 Years",
       "url": "https://www.ticketmaster.com/foreigner-celebrating-50-years-spartanburg-south-carolina-05-09-2027/event/2D00658BDD1CD3E7",
@@ -8402,6 +8454,86 @@
           "name": "VIP Packages Onsale",
           "start": "2026-12-18T15:00:00Z",
           "end": "2027-05-03T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Foreigner",
+      "score": 63,
+      "score_parts": {
+        "demand": 24.7,
+        "scarcity": 14.8,
+        "markup": 13.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.3,
+        2.0
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "57 upcoming dates (heavy routing)",
+        "~4,000 cap (from venue type)",
+        "est. 1.3-2.0x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "G5eVZ_bnCDMGR",
+      "name": "Foreigner: Celebrating Fifty Years",
+      "url": "https://www.ticketmaster.com/foreigner-celebrating-fifty-years-columbia-south-carolina-05-12-2027/event/2D00658A8EEF732F",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Foreigner"
+      ],
+      "artist_upcoming": 57,
+      "venue": "Township Auditorium",
+      "city": "Columbia",
+      "state": "SC",
+      "capacity": 4000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-12T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-13T01:00:00Z",
+      "presales": [
+        {
+          "name": "Venue Presale - Internet Only!!",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Venue Presale - Internet Only!!"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-05-06T02:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         }
@@ -8617,7 +8749,7 @@
       "artists": [
         "Judas Priest"
       ],
-      "artist_upcoming": 26,
+      "artist_upcoming": 28,
       "venue": "Ovation Hall at Ocean Casino Resort ",
       "city": "Atlantic City",
       "state": "NJ",
@@ -8675,7 +8807,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Judas+Priest",
       "score": 62,
       "score_parts": {
-        "demand": 20.0,
+        "demand": 20.5,
         "scarcity": 19.6,
         "markup": 12.0,
         "timing": 10.0
@@ -8780,6 +8912,81 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "5 presale(s)"
+      ]
+    },
+    {
+      "id": "k7vGF_bDG1z-Z",
+      "name": "TX2",
+      "url": "https://www.ticketmaster.com/tx2-new-york-new-york-05-23-2027/event/0000658ECC2B8840",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "TX2",
+        "Chri$tian Gate$",
+        "Pinknoise"
+      ],
+      "artist_upcoming": 23,
+      "venue": "Gramercy Theatre",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-23T22:30:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-24T00:30:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-26T02:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=TX2",
+      "score": 62,
+      "score_parts": {
+        "demand": 19.3,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -8968,81 +9175,6 @@
       ]
     },
     {
-      "id": "k7vGF_bDG1z-Z",
-      "name": "TX2",
-      "url": "https://www.ticketmaster.com/tx2-new-york-new-york-05-23-2027/event/0000658ECC2B8840",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "TX2",
-        "Chri$tian Gate$",
-        "Pinknoise"
-      ],
-      "artist_upcoming": 23,
-      "venue": "Gramercy Theatre",
-      "city": "New York",
-      "state": "NY",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-23T22:30:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-24T00:30:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-26T02:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=TX2",
-      "score": 62,
-      "score_parts": {
-        "demand": 19.3,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "vv17fZ_bGklagr2c",
       "name": "A Heartwell Ending",
       "url": "https://www.ticketmaster.com/a-heartwell-ending-cleveland-ohio-07-14-2027/event/0500658AC9D5E3ED",
@@ -9117,7 +9249,7 @@
     {
       "id": "G5vVZ_KU0igA0",
       "name": "Happy Together Tour",
-      "url": "https://www.ticketmaster.com/happy-together-tour-stamford-connecticut-06-19-2027/event/1D00653DA4B35164",
+      "url": "https://www.ticketmaster.com/happy-together-tour-stamford-connecticut-06-18-2027/event/1D00653DA4B35164",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
@@ -9129,9 +9261,9 @@
       "state": "CT",
       "capacity": 2200,
       "capacity_source": "venue type",
-      "event_date": "2027-06-20T00:00:00Z",
+      "event_date": "2027-06-19T00:00:00Z",
       "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-19T23:00:00Z",
+      "onsale_end": "2027-06-18T23:00:00Z",
       "presales": [
         {
           "name": "Palace Member Presale",
@@ -9141,16 +9273,16 @@
           "how": "Stamford Palace Members"
         },
         {
-          "name": "VIP Packages Onsale",
+          "name": "VIP Packages Presale",
           "start": "2026-12-15T15:00:00Z",
           "end": "2026-12-18T03:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         },
         {
-          "name": "VIP Package Presale",
+          "name": "VIP Package Onsale",
           "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-13T02:00:00Z",
+          "end": "2027-06-12T02:00:00Z",
           "url": "",
           "how": "The artist is offering VIP Packages for this event."
         },
@@ -9197,7 +9329,7 @@
         "Judas Priest",
         "In This Moment"
       ],
-      "artist_upcoming": 26,
+      "artist_upcoming": 28,
       "venue": "MGM Music Hall at Fenway",
       "city": "Boston",
       "state": "MA",
@@ -9255,7 +9387,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Judas+Priest",
       "score": 61,
       "score_parts": {
-        "demand": 20.0,
+        "demand": 20.5,
         "scarcity": 18.7,
         "markup": 12.0,
         "timing": 10.0
@@ -9603,106 +9735,6 @@
       ]
     },
     {
-      "id": "G5eVZ_bk0jIxW",
-      "name": "for King + Country: 'the most beautiful colours' tour",
-      "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "for KING + COUNTRY"
-      ],
-      "artist_upcoming": 28,
-      "venue": "Live Oak Bank Pavilion",
-      "city": "Wilmington",
-      "state": "NC",
-      "capacity": 12000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-09T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-10T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Spotify Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Ticketmaster Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Oak Bank Local Sponsor Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-02T21:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Life 90.5 Pre-Sale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": "Life 90.5 Pre-Sale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
-      "score": 60,
-      "score_parts": {
-        "demand": 20.5,
-        "scarcity": 9.3,
-        "markup": 19.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "~12,000 cap (from venue type)",
-        "est. 1.5-2.4x face",
-        "8 presale(s)"
-      ]
-    },
-    {
       "id": "vv1kv8vPraGAGUim7",
       "name": "for KING + COUNTRY",
       "url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
@@ -9711,7 +9743,7 @@
       "artists": [
         "for KING + COUNTRY"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 27,
       "venue": "Fishers Event Center",
       "city": "Fishers",
       "state": "IN",
@@ -9762,7 +9794,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
       "score": 60,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.3,
         "scarcity": 10.2,
         "markup": 19.8,
         "timing": 10.0
@@ -9790,7 +9822,7 @@
       "artists": [
         "for KING + COUNTRY"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 27,
       "venue": "Petersen Events Center",
       "city": "Pittsburgh",
       "state": "PA",
@@ -9848,7 +9880,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
       "score": 60,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.3,
         "scarcity": 10.2,
         "markup": 19.8,
         "timing": 10.0
@@ -10372,7 +10404,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "South Side Ballroom",
       "city": "Dallas",
       "state": "TX",
@@ -10416,7 +10448,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.7,
         "markup": 15.1,
         "timing": 10.0
@@ -10447,7 +10479,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -10512,7 +10544,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -10542,7 +10574,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "The Fillmore New Orleans",
       "city": "New Orleans",
       "state": "LA",
@@ -10586,7 +10618,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 67,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -10887,6 +10919,94 @@
       ]
     },
     {
+      "id": "G5dIZ_bNpRy0n",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-houston-texas-04-13-2027/event/3A006588D6BF992A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 32,
+      "venue": "House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-14T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-14T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-03-17T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-07T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 65,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 18.2,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "G5viZ_bSc97aY",
       "name": "Pop Evil",
       "url": "https://www.ticketmaster.com/pop-evil-memphis-tennessee-04-13-2027/event/1B00658CED5C4270",
@@ -10949,7 +11069,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "Satellite Music Hall",
       "city": "Memphis",
       "state": "TN",
@@ -10993,7 +11113,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -11011,94 +11131,6 @@
         "~1,800 cap (from venue type)",
         "est. 1.3-2.1x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "G5dIZ_bNpRy0n",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-houston-texas-04-13-2027/event/3A006588D6BF992A",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 31,
-      "venue": "House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-14T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-14T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-03-17T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-07T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 21.1,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
       ]
     },
     {
@@ -11328,7 +11360,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 32,
       "venue": "Uptown Theater",
       "city": "Kansas City",
       "state": "MO",
@@ -11372,7 +11404,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 21.1,
+        "demand": 21.3,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -11508,6 +11540,67 @@
       ]
     },
     {
+      "id": "G5dIZ__dM3CNl",
+      "name": "Mayday Parade",
+      "url": "https://www.axs.com/events/1737151/mayday-parade-tickets",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 32,
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-18T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "ACL Live Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 64,
+      "score_parts": {
+        "demand": 21.3,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "vv17bZ_bGkn-VCpc",
       "name": "A Heartwell Ending - Returns: 20th Anniversary Tour",
       "url": "https://www.ticketmaster.com/a-heartwell-ending-returns-20th-anniversary-saint-louis-missouri-07-20-2027/event/0600658AA1D0E5AD",
@@ -11627,7 +11720,7 @@
       "artists": [
         "Mayday Parade"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 29,
       "venue": "Ryman Auditorium",
       "city": "Nashville",
       "state": "TN",
@@ -11657,7 +11750,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 63,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.7,
         "scarcity": 17.4,
         "markup": 15.1,
         "timing": 10.0
@@ -12035,7 +12128,7 @@
         "Judas Priest",
         "In This Moment"
       ],
-      "artist_upcoming": 26,
+      "artist_upcoming": 28,
       "venue": "Vibrant Music Hall",
       "city": "Waukee",
       "state": "IA",
@@ -12100,7 +12193,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Judas+Priest",
       "score": 61,
       "score_parts": {
-        "demand": 20.0,
+        "demand": 20.5,
         "scarcity": 18.7,
         "markup": 12.0,
         "timing": 10.0
@@ -12441,7 +12534,7 @@
       "artists": [
         "for KING + COUNTRY"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 27,
       "venue": "Denny Sanford PREMIER Center",
       "city": "Sioux Falls",
       "state": "SD",
@@ -12506,7 +12599,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
       "score": 60,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.3,
         "scarcity": 10.2,
         "markup": 19.8,
         "timing": 10.0
@@ -12534,7 +12627,7 @@
       "artists": [
         "for KING + COUNTRY"
       ],
-      "artist_upcoming": 28,
+      "artist_upcoming": 27,
       "venue": "Pensacola Bay Center",
       "city": "Pensacola",
       "state": "FL",
@@ -12578,7 +12671,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
       "score": 60,
       "score_parts": {
-        "demand": 20.5,
+        "demand": 20.3,
         "scarcity": 10.2,
         "markup": 19.8,
         "timing": 10.0
@@ -12838,7 +12931,8 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "Saturday Night\u2019s Main Event"
       ],
       "artist_upcoming": 42,
       "venue": "Kia Center",
@@ -14853,7 +14947,7 @@
         "The Polyphonic Spree",
         "Broadway Dallas"
       ],
-      "artist_upcoming": 134,
+      "artist_upcoming": 133,
       "venue": "Music Hall At Fair Park",
       "city": "Dallas",
       "state": "TX",
@@ -14890,7 +14984,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "134 upcoming dates (heavy routing)",
+        "133 upcoming dates (heavy routing)",
         "small room (1,800 cap)",
         "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
