@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-18T16:54:11Z",
-    "generated_local": "Fri 18 Dec, 9:54 AM",
-    "scanned": 953,
-    "surfaced": 202,
-    "new": 7,
+    "generated_utc": "2026-12-18T17:52:24Z",
+    "generated_local": "Fri 18 Dec, 10:52 AM",
+    "scanned": 1001,
+    "surfaced": 207,
+    "new": 5,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2563,6 +2563,87 @@
       ]
     },
     {
+      "id": "vv1AFZkpaGkds55bb",
+      "name": "An Evening with Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Fox Theatre Detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-20T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-20T00:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-13T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "313 Presents Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "313 Presents Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.5x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "vv1AeZkpFGkeTiDWH",
       "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
       "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-philadelphia-pennsylvania-05-24-2027/event/02006588BFB3BF7C",
@@ -2573,7 +2654,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "The Fillmore Philadelphia",
       "city": "Philadelphia",
       "state": "PA",
@@ -2631,7 +2712,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 72,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 20.9,
         "markup": 18.2,
         "timing": 10.0
@@ -2645,10 +2726,91 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,150 cap)",
         "est. 1.4-2.3x face",
         "6 presale(s)"
+      ]
+    },
+    {
+      "id": "G5vVZ_b3xUNQP",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Northwell at Jones Beach Theater",
+      "city": "Wantagh",
+      "state": "NY",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-25T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-25T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Northwell Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Northwell Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-18T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.5x face",
+        "5 presale(s)"
       ]
     },
     {
@@ -2662,7 +2824,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -2720,7 +2882,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 72,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 20.9,
         "markup": 18.2,
         "timing": 10.0
@@ -2734,7 +2896,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,150 cap)",
         "est. 1.4-2.3x face",
         "6 presale(s)"
@@ -2874,6 +3036,208 @@
       ]
     },
     {
+      "id": "G5diZ_bRSWMw1",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 2894,
+      "capacity_source": "exact",
+      "event_date": "2027-06-26T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-26T00:30:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Verizon Shine Featured Venues",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-01-18T15:00:00Z",
+          "url": "",
+          "how": "For Verizon Shine Members"
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-26T00:30:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-19T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 70,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 16.4,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,894 cap)",
+        "est. 1.6-2.5x face",
+        "8 presale(s)"
+      ]
+    },
+    {
+      "id": "G5diZ_bRST9w8",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Beacon Theatre",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 2894,
+      "capacity_source": "exact",
+      "event_date": "2027-06-27T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-27T00:30:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Fans invited by the Artist"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Verizon Shine Featured Venues",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-01-18T15:00:00Z",
+          "url": "",
+          "how": "For Verizon Shine Members"
+        },
+        {
+          "name": "City National Bank Cardholder Preferred",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-27T00:30:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-20T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 70,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 16.4,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,894 cap)",
+        "est. 1.6-2.5x face",
+        "8 presale(s)"
+      ]
+    },
+    {
       "id": "vv1a8vPOS0k7kv5",
       "name": "Mayday Parade",
       "url": "https://www.ticketmaster.com/mayday-parade-boston-massachusetts-05-28-2027/event/010065833906106A",
@@ -2884,7 +3248,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "MGM Music Hall at Fenway",
       "city": "Boston",
       "state": "MA",
@@ -2935,7 +3299,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 70,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.7,
         "markup": 18.2,
         "timing": 10.0
@@ -2949,7 +3313,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,800 cap)",
         "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
@@ -3117,7 +3481,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -3140,7 +3504,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 69,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.2,
         "markup": 18.2,
         "timing": 10.0
@@ -3154,7 +3518,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (2,000 cap)",
         "est. 1.4-2.3x face",
         "1 presale(s)"
@@ -3171,7 +3535,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -3215,7 +3579,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 69,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.2,
         "markup": 18.2,
         "timing": 10.0
@@ -3229,7 +3593,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (2,000 cap)",
         "est. 1.4-2.3x face",
         "4 presale(s)"
@@ -3246,7 +3610,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -3290,7 +3654,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 69,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.2,
         "markup": 18.2,
         "timing": 10.0
@@ -3304,7 +3668,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (2,000 cap)",
         "est. 1.4-2.3x face",
         "4 presale(s)"
@@ -3478,166 +3842,6 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "vv1AFZkpaGkds55bb",
-      "name": "An Evening with Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Fox Theatre Detroit",
-      "city": "Detroit",
-      "state": "MI",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-06-20T00:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-20T00:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-13T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "313 Presents Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "313 Presents Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "5 presale(s)"
-      ]
-    },
-    {
-      "id": "G5vVZ_b3xUNQP",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Northwell at Jones Beach Theater",
-      "city": "Wantagh",
-      "state": "NY",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-06-25T00:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-25T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Northwell Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Northwell Presale"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-18T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "5 presale(s)"
       ]
     },
     {
@@ -3991,206 +4195,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face",
         "3 presale(s)"
-      ]
-    },
-    {
-      "id": "G5diZ_bRSWMw1",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Beacon Theatre",
-      "city": "New York",
-      "state": "NY",
-      "capacity": 2894,
-      "capacity_source": "exact",
-      "event_date": "2027-06-26T00:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-26T00:30:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Fans invited by the Artist"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Verizon Shine Featured Venues",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-01-18T15:00:00Z",
-          "url": "",
-          "how": "For Verizon Shine Members"
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-26T00:30:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-19T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 67,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 16.4,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,894 cap)",
-        "est. 1.4-2.3x face",
-        "8 presale(s)"
-      ]
-    },
-    {
-      "id": "G5diZ_bRST9w8",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Beacon Theatre",
-      "city": "New York",
-      "state": "NY",
-      "capacity": 2894,
-      "capacity_source": "exact",
-      "event_date": "2027-06-27T00:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-27T00:30:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Fans invited by the Artist"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Verizon Shine Featured Venues",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-01-18T15:00:00Z",
-          "url": "",
-          "how": "For Verizon Shine Members"
-        },
-        {
-          "name": "City National Bank Cardholder Preferred",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-27T00:30:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-06-20T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 67,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 16.4,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,894 cap)",
-        "est. 1.4-2.3x face",
-        "8 presale(s)"
       ]
     },
     {
@@ -4670,6 +4674,52 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkk4a",
+      "name": "Mayday Parade w/ Arm's Length",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk4a",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 41,
+      "venue": "Agora Theatre",
+      "city": "Cleveland",
+      "state": "OH",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-17T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-17T23:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 65,
+      "score_parts": {
+        "demand": 22.7,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "41 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
       ]
     },
     {
@@ -5798,52 +5848,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkk4a",
-      "name": "Mayday Parade w/ Arm's Length",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk4a",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 40,
-      "venue": "Agora Theatre",
-      "city": "Cleveland",
-      "state": "OH",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-17T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-17T23:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 22.6,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "40 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face"
       ]
     },
     {
@@ -7606,6 +7610,152 @@
       ]
     },
     {
+      "id": "vv17fZ_bGkcnmxfN",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-cuyahoga-falls-ohio-06-16-2027/event/0500658B6ABA2523",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Blossom Music Center",
+      "city": "Cuyahoga Falls",
+      "state": "OH",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-17T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-17T01:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-10T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Blossom Music Center Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 60,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 16.7,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.4,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.4-2.2x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "1ApZkp7GkdGHC9S",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-huber-heights-ohio-06-15-2027/event/16006584CCF0E5F3",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "The Rose Music Center at The Heights",
+      "city": "Huber Heights",
+      "state": "OH",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-16T00:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-16T01:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-06-06T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 60,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 16.7,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.4,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.4-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "1AvfZ_bGkDI4BG5",
       "name": "Lettuce - Fresh Produce Tour",
       "url": "https://www.ticketmaster.com/lettuce-fresh-produce-tour-washington-district-of-columbia-03-04-2027/event/1500658EE857A30B",
@@ -7827,7 +7977,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "South Side Ballroom",
       "city": "Dallas",
       "state": "TX",
@@ -7871,7 +8021,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 72,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 20.7,
         "markup": 18.2,
         "timing": 10.0
@@ -7885,11 +8035,71 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,200 cap)",
         "~1,200 cap (from venue type)",
         "est. 1.4-2.3x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1kvOvPx_GA2mrbB",
+      "name": "Earth, Wind & Fire",
+      "url": "https://tickets.kcstarlight.com/earthwindfire",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Starlight Theatre",
+      "city": "Kansas City",
+      "state": "MO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-09T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-06-09T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-16T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Live Nation",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-17T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.5x face",
+        "2 presale(s)"
       ]
     },
     {
@@ -7903,7 +8113,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -7968,7 +8178,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 72,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 20.9,
         "markup": 18.2,
         "timing": 10.0
@@ -7982,7 +8192,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,150 cap)",
         "est. 1.4-2.3x face",
         "7 presale(s)"
@@ -7999,7 +8209,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "The Fillmore New Orleans",
       "city": "New Orleans",
       "state": "LA",
@@ -8043,7 +8253,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 72,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 20.9,
         "markup": 18.2,
         "timing": 10.0
@@ -8057,7 +8267,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,150 cap)",
         "est. 1.4-2.3x face",
         "4 presale(s)"
@@ -8074,7 +8284,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "Satellite Music Hall",
       "city": "Memphis",
       "state": "TN",
@@ -8118,7 +8328,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 70,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.7,
         "markup": 18.2,
         "timing": 10.0
@@ -8132,7 +8342,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (1,800 cap)",
         "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
@@ -8150,7 +8360,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "House of Blues Houston",
       "city": "Houston",
       "state": "TX",
@@ -8208,7 +8418,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 69,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 18.2,
         "markup": 18.2,
         "timing": 10.0
@@ -8222,52 +8432,68 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (2,000 cap)",
         "est. 1.4-2.3x face",
         "6 presale(s)"
       ]
     },
     {
-      "id": "vv1kvOvPx_GA2mrbB",
-      "name": "Earth, Wind & Fire",
-      "url": "https://tickets.kcstarlight.com/earthwindfire",
+      "id": "vv1AkZkp6GkeWM9V_",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/mayday-parade-kansas-city-missouri-05-06-2027/event/06006587BDDD7D19",
       "segment": "Music",
-      "genre": "R&B",
+      "genre": "Rock",
       "artists": [
-        "Earth, Wind & Fire"
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
       ],
-      "artist_upcoming": 37,
-      "venue": "Starlight Theatre",
+      "artist_upcoming": 41,
+      "venue": "Uptown Theater",
       "city": "Kansas City",
       "state": "MO",
       "capacity": 2200,
       "capacity_source": "venue type",
-      "event_date": "2027-06-09T01:00:00Z",
+      "event_date": "2027-05-07T00:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-06-09T01:00:00Z",
+      "onsale_end": "2027-05-07T02:00:00Z",
       "presales": [
         {
-          "name": "Artist",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-16T04:00:00Z",
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
           "url": "",
           "how": ""
         },
         {
-          "name": "Live Nation",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-17T04:00:00Z",
+          "name": "Local Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
           "url": "",
           "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-30T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
         }
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 68,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
       "score_parts": {
-        "demand": 22.1,
+        "demand": 22.7,
         "scarcity": 17.7,
         "markup": 18.2,
         "timing": 10.0
@@ -8281,10 +8507,117 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
+        "41 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ__dM3CNl",
+      "name": "Mayday Parade",
+      "url": "https://www.axs.com/events/1737151/mayday-parade-tickets",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 41,
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-18T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "ACL Live Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.7,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "41 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.3x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAAzr6",
+      "name": "Earth Wind & Fire",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Starlight Theatre",
+      "city": "Kansas City",
+      "state": "MO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-09T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-06-09T01:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 21.4,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.5x face"
       ]
     },
     {
@@ -8345,82 +8678,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face",
         "2 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AkZkp6GkeWM9V_",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/mayday-parade-kansas-city-missouri-05-06-2027/event/06006587BDDD7D19",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 40,
-      "venue": "Uptown Theater",
-      "city": "Kansas City",
-      "state": "MO",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-07T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-07T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Local Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-30T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.6,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "40 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "4 presale(s)"
       ]
     },
     {
@@ -8491,25 +8748,23 @@
       ]
     },
     {
-      "id": "G5dIZ__dM3CNl",
+      "id": "G5viZ_bm1G1Ut",
       "name": "Mayday Parade",
-      "url": "https://www.axs.com/events/1737151/mayday-parade-tickets",
+      "url": "https://www.axs.com/events/1736917/mayday-parade-tickets?skin=ryman",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
+        "Mayday Parade"
       ],
       "artist_upcoming": 40,
-      "venue": "Austin City Limits Live at The Moody Theater",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-18T00:00:00Z",
+      "venue": "Ryman Auditorium",
+      "city": "Nashville",
+      "state": "TN",
+      "capacity": 2362,
+      "capacity_source": "exact",
+      "event_date": "2027-04-04T00:30:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-18T00:00:00Z",
+      "onsale_end": "2027-04-04T00:30:00Z",
       "presales": [
         {
           "name": "Artist Presale",
@@ -8519,7 +8774,7 @@
           "how": ""
         },
         {
-          "name": "ACL Live Presale",
+          "name": "Live Nation Presale",
           "start": "2026-12-17T16:00:00Z",
           "end": "2026-12-18T04:00:00Z",
           "url": "",
@@ -8532,7 +8787,7 @@
       "score": 68,
       "score_parts": {
         "demand": 22.6,
-        "scarcity": 17.7,
+        "scarcity": 17.4,
         "markup": 18.2,
         "timing": 10.0
       },
@@ -8546,8 +8801,7 @@
       "est_resale_max": null,
       "reasons": [
         "40 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
+        "small room (2,362 cap)",
         "est. 1.4-2.3x face",
         "2 presale(s)"
       ]
@@ -8608,7 +8862,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "Cain's Ballroom",
       "city": "Tulsa",
       "state": "OK",
@@ -8617,6 +8871,50 @@
       "event_date": "2027-04-16T00:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
       "onsale_end": "2027-04-16T00:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.7,
+        "scarcity": 20.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "41 upcoming dates (heavy routing)",
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkaq0",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkaq0",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade"
+      ],
+      "artist_upcoming": 40,
+      "venue": "The Regency Ballroom",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-27T02:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-27T02:00:00Z",
       "presales": [],
       "price_min": null,
       "price_max": null,
@@ -8977,61 +9275,49 @@
       ]
     },
     {
-      "id": "G5viZ_bm1G1Ut",
+      "id": "Z7r9jZ1AAkFvY",
       "name": "Mayday Parade",
-      "url": "https://www.axs.com/events/1736917/mayday-parade-tickets?skin=ryman",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkFvY",
       "segment": "Music",
-      "genre": "Rock",
+      "genre": "Alternative",
       "artists": [
-        "Mayday Parade"
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
       ],
-      "artist_upcoming": 39,
-      "venue": "Ryman Auditorium",
-      "city": "Nashville",
-      "state": "TN",
-      "capacity": 2362,
-      "capacity_source": "exact",
-      "event_date": "2027-04-04T00:30:00Z",
+      "artist_upcoming": 41,
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-04T00:30:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Nation Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
+      "onsale_end": "2027-04-18T00:00:00Z",
+      "presales": [],
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 22.4,
-        "scarcity": 17.4,
-        "markup": 15.1,
-        "timing": 10.0
+        "demand": 22.7,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.45,
+        2.3
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,362 cap)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
+        "41 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
       ]
     },
     {
@@ -9107,46 +9393,165 @@
       ]
     },
     {
-      "id": "Z7r9jZ1AAAzr6",
-      "name": "Earth Wind & Fire",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
+      "id": "G5dIZ_bBEe4h4",
+      "name": "PRIMUS - Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-houston-texas-05-09-2027/event/3A00658EA70956D5",
       "segment": "Music",
-      "genre": "R&B",
+      "genre": "Rock",
       "artists": [
-        "Earth, Wind & Fire"
+        "Primus",
+        "Amigo The Devil"
       ],
-      "artist_upcoming": 37,
-      "venue": "Starlight Theatre",
-      "city": "Kansas City",
-      "state": "MO",
-      "capacity": 2200,
+      "artist_upcoming": 25,
+      "venue": "White Oak Music Hall Lawn",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 1800,
       "capacity_source": "venue type",
-      "event_date": "2027-06-09T01:00:00Z",
+      "event_date": "2027-05-09T23:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-06-09T01:00:00Z",
-      "presales": [],
+      "onsale_end": "2027-05-10T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Local Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Local Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-04T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
       "score": 64,
       "score_parts": {
-        "demand": 22.1,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 6.0
+        "demand": 19.8,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.45,
-        2.3
+        1.35,
+        2.1
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face"
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1kF8vP-9GAGMOY5",
+      "name": "PRIMUS - Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-waukee-iowa-05-18-2027/event/210065857CDE0C0B",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Vibrant Music Hall",
+      "city": "Waukee",
+      "state": "IA",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-19T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-19T03:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-16T18:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-21T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-13T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "6 presale(s)"
       ]
     },
     {
@@ -9345,6 +9750,50 @@
       ]
     },
     {
+      "id": "Z7r9jZ1AAkAuz",
+      "name": "Primus w/ Amigo the Devil",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAuz",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 25,
+      "venue": "The Rave-Eagles Club",
+      "city": "Milwaukee",
+      "state": "WI",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-14T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-14T01:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 64,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 22.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
       "id": "vv17bZ_bGkDrUGL5",
       "name": "TX2",
       "url": "https://www.ticketmaster.com/tx2-saint-louis-missouri-05-15-2027/event/0600658EDED8C7CB",
@@ -9529,7 +9978,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 40,
+      "artist_upcoming": 41,
       "venue": "Ryman Auditorium",
       "city": "Nashville",
       "state": "TN",
@@ -9544,7 +9993,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 64,
       "score_parts": {
-        "demand": 22.6,
+        "demand": 22.7,
         "scarcity": 17.4,
         "markup": 18.2,
         "timing": 6.0
@@ -9558,98 +10007,9 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "40 upcoming dates (heavy routing)",
+        "41 upcoming dates (heavy routing)",
         "small room (2,362 cap)",
         "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkFvY",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkFvY",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 40,
-      "venue": "Austin City Limits Live at The Moody Theater",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-18T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-18T00:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 22.6,
-        "scarcity": 17.7,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "40 upcoming dates (heavy routing)",
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkaq0",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkaq0",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade"
-      ],
-      "artist_upcoming": 39,
-      "venue": "The Regency Ballroom",
-      "city": "San Francisco",
-      "state": "CA",
-      "capacity": 1200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-27T02:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-27T02:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 22.4,
-        "scarcity": 20.7,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "~1,200 cap (from venue type)",
-        "est. 1.3-2.1x face"
       ]
     },
     {
@@ -9696,24 +10056,119 @@
       ]
     },
     {
-      "id": "G5dIZ_bBEe4h4",
-      "name": "PRIMUS - Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-houston-texas-05-09-2027/event/3A00658EA70956D5",
+      "id": "vv17jZ_bGkmL5Epj",
+      "name": "Primus: Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-peoria-illinois-05-15-2027/event/0700658B9F2E759C",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
         "Primus",
         "Amigo The Devil"
       ],
-      "artist_upcoming": 22,
-      "venue": "White Oak Music Hall Lawn",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 1800,
+      "artist_upcoming": 25,
+      "venue": "Prairie Home Alliance Theater",
+      "city": "Peoria",
+      "state": "IL",
+      "capacity": 2200,
       "capacity_source": "venue type",
-      "event_date": "2027-05-09T23:00:00Z",
+      "event_date": "2027-05-16T01:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-10T02:00:00Z",
+      "onsale_end": "2027-05-16T02:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-10T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Radio Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Radio Presale"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "PCC Insider Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Prairie Home Alliance Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.8,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "7 presale(s)"
+      ]
+    },
+    {
+      "id": "vv17bZ_bGkmOe25h",
+      "name": "PRIMUS - Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-lincoln-nebraska-05-21-2027/event/0600658BA008F2DB",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 25,
+      "venue": "Pinewood Bowl Theater",
+      "city": "Lincoln",
+      "state": "NE",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-22T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-22T02:00:00Z",
       "presales": [
         {
           "name": "Artist Presale",
@@ -9723,11 +10178,18 @@
           "how": "Artist Presale"
         },
         {
-          "name": "Local Presale",
+          "name": "Venue/Radio Presale",
           "start": "2026-12-17T16:00:00Z",
           "end": "2026-12-18T04:00:00Z",
           "url": "",
-          "how": "Local Presale"
+          "how": "Venue Presale"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
         },
         {
           "name": "VIP Package Presale",
@@ -9739,7 +10201,7 @@
         {
           "name": "VIP Package Onsale",
           "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-04T22:00:00Z",
+          "end": "2027-05-16T22:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
         }
@@ -9749,8 +10211,8 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Primus",
       "score": 63,
       "score_parts": {
-        "demand": 19.1,
-        "scarcity": 18.7,
+        "demand": 19.8,
+        "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
       },
@@ -9763,142 +10225,10 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "1kF8vP-9GAGMOY5",
-      "name": "PRIMUS - Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-waukee-iowa-05-18-2027/event/210065857CDE0C0B",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 22,
-      "venue": "Vibrant Music Hall",
-      "city": "Waukee",
-      "state": "IA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-19T01:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-19T03:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-16T18:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-21T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-13T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.1,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkAuz",
-      "name": "Primus w/ Amigo the Devil",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAuz",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 22,
-      "venue": "The Rave-Eagles Club",
-      "city": "Milwaukee",
-      "state": "WI",
-      "capacity": 800,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-14T01:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-14T01:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 63,
-      "score_parts": {
-        "demand": 19.1,
-        "scarcity": 22.7,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (800 cap)",
-        "~800 cap (from venue type)",
-        "est. 1.3-2.1x face"
+        "5 presale(s)"
       ]
     },
     {
@@ -9994,182 +10324,6 @@
         "small room (1,200 cap)",
         "~1,200 cap (from venue type)",
         "est. 1.3-2.1x face"
-      ]
-    },
-    {
-      "id": "vv17jZ_bGkmL5Epj",
-      "name": "Primus: Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-peoria-illinois-05-15-2027/event/0700658B9F2E759C",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 22,
-      "venue": "Prairie Home Alliance Theater",
-      "city": "Peoria",
-      "state": "IL",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-16T01:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-16T02:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-10T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Radio Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Radio Presale"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "PCC Insider Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Prairie Home Alliance Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 62,
-      "score_parts": {
-        "demand": 19.1,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "7 presale(s)"
-      ]
-    },
-    {
-      "id": "vv17bZ_bGkmOe25h",
-      "name": "PRIMUS - Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-lincoln-nebraska-05-21-2027/event/0600658BA008F2DB",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 22,
-      "venue": "Pinewood Bowl Theater",
-      "city": "Lincoln",
-      "state": "NE",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-22T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-22T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "Venue/Radio Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-16T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 62,
-      "score_parts": {
-        "demand": 19.1,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "5 presale(s)"
       ]
     },
     {
@@ -11108,6 +11262,94 @@
       ]
     },
     {
+      "id": "1A_ZkpFGkdvE4-h",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Arizona Financial Theatre",
+      "city": "Phoenix",
+      "state": "AZ",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-18T02:30:00Z",
+      "onsale_start": "2026-12-18T17:00:00Z",
+      "onsale_end": "2027-08-18T04:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-14T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T17:00:00Z",
+          "end": "2027-07-21T05:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T17:00:00Z",
+          "end": "2027-08-11T05:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.6-2.5x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "16v0Z_b06G7Uq2l",
       "name": "BRIT FLOYD - ANIMALS 50",
       "url": "https://www.ticketmaster.com/brit-floyd-animals-50-phoenix-arizona-06-25-2027/event/1900658907D9D3EB",
@@ -11189,76 +11431,35 @@
       ]
     },
     {
-      "id": "1A_ZkpFGkdvE4-h",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
+      "id": "Z7r9jZ1AAkAfY",
+      "name": "Mayday Parade (16 and Over)",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAfY",
       "segment": "Music",
-      "genre": "R&B",
+      "genre": "Alternative",
       "artists": [
-        "Earth, Wind & Fire"
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
       ],
-      "artist_upcoming": 37,
-      "venue": "Arizona Financial Theatre",
-      "city": "Phoenix",
-      "state": "AZ",
-      "capacity": 2200,
+      "artist_upcoming": 41,
+      "venue": "Mission Ballroom",
+      "city": "Denver",
+      "state": "CO",
+      "capacity": 1200,
       "capacity_source": "venue type",
-      "event_date": "2027-08-18T02:30:00Z",
+      "event_date": "2027-05-05T01:00:00Z",
       "onsale_start": "2026-12-18T17:00:00Z",
-      "onsale_end": "2027-08-18T04:30:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T17:00:00Z",
-          "end": "2026-12-18T05:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T17:00:00Z",
-          "end": "2026-12-18T05:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-14T17:00:00Z",
-          "end": "2026-12-18T05:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T17:00:00Z",
-          "end": "2027-07-21T05:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T17:00:00Z",
-          "end": "2026-12-18T05:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T17:00:00Z",
-          "end": "2027-08-11T05:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
+      "onsale_end": "2027-05-05T01:00:00Z",
+      "presales": [],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 68,
       "score_parts": {
-        "demand": 22.1,
-        "scarcity": 17.7,
+        "demand": 22.7,
+        "scarcity": 20.7,
         "markup": 18.2,
-        "timing": 10.0
+        "timing": 6.0
       },
       "confidence": "low",
       "on_watchlist": false,
@@ -11269,10 +11470,10 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "6 presale(s)"
+        "41 upcoming dates (heavy routing)",
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
       ]
     },
     {
@@ -11986,6 +12187,167 @@
       ]
     },
     {
+      "id": "G5vzZ_bLvtA__",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-west-valley-city-utah-08-25-2027/event/1E006587C1A45659",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Canyon View Credit Union Stage at Maverik Center",
+      "city": "West Valley City",
+      "state": "UT",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-26T01:30:00Z",
+      "onsale_start": "2026-12-18T17:00:00Z",
+      "onsale_end": "2027-08-26T02:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-16T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        },
+        {
+          "name": "Canyon View Credit Union Presale",
+          "start": "2026-12-16T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "Canyon View Credit Union Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T17:00:00Z",
+          "end": "2026-12-18T05:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T17:00:00Z",
+          "end": "2027-08-19T04:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 60,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 10.2,
+        "markup": 16.7,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.4,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "~10,000 cap (from venue type)",
+        "est. 1.4-2.2x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1HZ_bKnXDoc",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-ridgefield-washington-08-27-2027/event/0F006584EAFBB46D",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Ilani Cowlitz Ballroom",
+      "city": "Ridgefield",
+      "state": "WA",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-08-28T03:00:00Z",
+      "onsale_start": "2026-12-18T18:00:00Z",
+      "onsale_end": "2027-08-28T05:00:00Z",
+      "presales": [
+        {
+          "name": "Tribal Presale",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T17:59:00Z",
+          "url": "",
+          "how": "Tribal Presale"
+        },
+        {
+          "name": "Forever Rewards Presale",
+          "start": "2026-12-16T18:00:00Z",
+          "end": "2026-12-18T17:59:00Z",
+          "url": "",
+          "how": "Forever Rewards"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T17:59:00Z",
+          "url": "",
+          "how": "Artist"
+        },
+        {
+          "name": "VIP Package Presales",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T18:00:00Z",
+          "end": "2027-08-21T05:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 75,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 20.7,
+        "markup": 21.4,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.5
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.6-2.5x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "vv1A7Zkp8Gkd3A4aA",
       "name": "Club 90s Presents: Body Ball",
       "url": "https://www.ticketmaster.com/club-90s-presents-body-ball-chicago-illinois-01-23-2027/event/04006590D2155245",
@@ -12100,86 +12462,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.6-2.7x face",
         "3 presale(s)"
-      ]
-    },
-    {
-      "id": "vvG1HZ_bKnXDoc",
-      "name": "Earth, Wind & Fire",
-      "url": "https://www.ticketmaster.com/earth-wind-fire-ridgefield-washington-08-27-2027/event/0F006584EAFBB46D",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Ilani Cowlitz Ballroom",
-      "city": "Ridgefield",
-      "state": "WA",
-      "capacity": 1200,
-      "capacity_source": "venue type",
-      "event_date": "2027-08-28T03:00:00Z",
-      "onsale_start": "2026-12-18T18:00:00Z",
-      "onsale_end": "2027-08-28T05:00:00Z",
-      "presales": [
-        {
-          "name": "Tribal Presale",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2026-12-18T17:59:00Z",
-          "url": "",
-          "how": "Tribal Presale"
-        },
-        {
-          "name": "Forever Rewards Presale",
-          "start": "2026-12-16T18:00:00Z",
-          "end": "2026-12-18T17:59:00Z",
-          "url": "",
-          "how": "Forever Rewards"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2026-12-18T17:59:00Z",
-          "url": "",
-          "how": "Artist"
-        },
-        {
-          "name": "VIP Package Presales",
-          "start": "2026-12-15T18:00:00Z",
-          "end": "2026-12-18T06:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T18:00:00Z",
-          "end": "2027-08-21T05:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 71,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 20.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "~1,200 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "5 presale(s)"
       ]
     },
     {
@@ -12608,6 +12890,85 @@
       ]
     },
     {
+      "id": "G5vYZ_b76xf8E",
+      "name": "Earth, Wind & Fire",
+      "url": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Greek Theatre-U.C. Berkeley",
+      "city": "Berkeley",
+      "state": "CA",
+      "capacity": 5900,
+      "capacity_source": "exact",
+      "event_date": "2027-09-06T02:00:00Z",
+      "onsale_start": "2026-12-18T18:00:00Z",
+      "onsale_end": "2027-09-06T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "APE Presale",
+          "start": "2026-12-16T18:00:00Z",
+          "end": "2026-12-18T06:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T18:00:00Z",
+          "end": "2026-12-18T06:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T18:00:00Z",
+          "end": "2027-08-30T05:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Official Platinum Onsale",
+          "start": "2026-12-18T18:00:00Z",
+          "end": "2027-09-06T02:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 62,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 12.8,
+        "markup": 16.7,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.4,
+        2.2
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "est. 1.4-2.2x face",
+        "5 presale(s)"
+      ]
+    },
+    {
       "id": "vv170Z_bGkBnl6sE",
       "name": "TX2 w/Special Guests: Chri$tian Gate$, Pinknoise",
       "url": "https://www.ticketmaster.com/tx2-wspecial-guests-chritian-gate-pinknoise-los-angeles-california-06-11-2027/event/0900658EAAAC7C67",
@@ -12801,6 +13162,13 @@
           "end": "2026-12-18T07:59:00Z",
           "url": "https://www.livenation.com/allaccess",
           "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Package",
+          "start": "2026-12-18T18:00:00Z",
+          "end": "2027-03-27T05:00:00Z",
+          "url": "",
+          "how": "VIP Package"
         }
       ],
       "price_min": null,
@@ -12824,7 +13192,7 @@
       "reasons": [
         "small room (2,000 cap)",
         "est. 1.6-2.7x face",
-        "4 presale(s)"
+        "5 presale(s)"
       ]
     },
     {
@@ -13082,7 +13450,7 @@
       "segment": "Music",
       "genre": "Rock",
       "artists": [
-        "Roger Waters Presents LEGACY - A Pink Floyd Show"
+        "Roger Waters Presents LEGACY - A Pink Floyd Tribute Show"
       ],
       "artist_upcoming": 90,
       "venue": "Vina Robles Amphitheatre",
@@ -13125,7 +13493,7 @@
       ],
       "price_min": null,
       "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Roger+Waters+Presents+LEGACY+-+A+Pink+Floyd+Show",
+      "seatgeek_url": "https://seatgeek.com/search?search=Roger+Waters+Presents+LEGACY+-+A+Pink+Floyd+Tribute+Show",
       "score": 60,
       "score_parts": {
         "demand": 27.4,
