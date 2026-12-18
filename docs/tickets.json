@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-18T15:56:24Z",
-    "generated_local": "Fri 18 Dec, 8:56 AM",
-    "scanned": 884,
-    "surfaced": 194,
-    "new": 15,
+    "generated_utc": "2026-12-18T16:54:11Z",
+    "generated_local": "Fri 18 Dec, 9:54 AM",
+    "scanned": 953,
+    "surfaced": 202,
+    "new": 7,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2563,6 +2563,184 @@
       ]
     },
     {
+      "id": "vv1AeZkpFGkeTiDWH",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-philadelphia-pennsylvania-05-24-2027/event/02006588BFB3BF7C",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "The Fillmore Philadelphia",
+      "city": "Philadelphia",
+      "state": "PA",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-05-24T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-25T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-05-18T02:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-05-18T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 20.9,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,150 cap)",
+        "est. 1.4-2.3x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv17OZ_bGkl-3hBo",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/mayday-parade-detroit-michigan-05-15-2027/event/0800658AE149BE91",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "The Fillmore Detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-05-15T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-16T00:00:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-18T02:00:00Z",
+          "url": "",
+          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-05-09T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 20.9,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,150 cap)",
+        "est. 1.4-2.3x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "vv177Z_bGkRWnxd-",
       "name": "Avery Anna",
       "url": "https://www.ticketmaster.com/avery-anna-charlottesville-virginia-02-12-2027/event/0100658BFDAA20E1",
@@ -2691,6 +2869,89 @@
         "59 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1a8vPOS0k7kv5",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/mayday-parade-boston-massachusetts-05-28-2027/event/010065833906106A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "MGM Music Hall at Fenway",
+      "city": "Boston",
+      "state": "MA",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-28T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-29T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citizens Bank Presale",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
+          "how": "Exclusive Presale for Citizens Bank Cardholders"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-05-22T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 70,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
         "5 presale(s)"
       ]
@@ -2843,6 +3104,210 @@
         "small room (1,150 cap)",
         "est. 1.4-2.1x face",
         "6 presale(s)"
+      ]
+    },
+    {
+      "id": "16xZkpoZaZAuakk5",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-07-2027/event/22006591009C855A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-07T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-04-08T00:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-01T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.2,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,000 cap)",
+        "est. 1.4-2.3x face",
+        "1 presale(s)"
+      ]
+    },
+    {
+      "id": "1AxZkpaGkdci4Pc",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-08-2027/event/22006589EDB1596D",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-08T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-04-09T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-02T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.2,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,000 cap)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1AeFZ_bGkzA4ip_",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 YearAnniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-09-2027/event/2200658E0556C599",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "House of Blues Orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-09T22:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-04-10T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T19:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-03T02:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.2,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,000 cap)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -3024,7 +3489,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Fox Theatre Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -3075,7 +3540,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 68,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 17.7,
         "markup": 18.2,
         "timing": 10.0
@@ -3096,94 +3561,6 @@
       ]
     },
     {
-      "id": "vv1AeZkpFGkeTiDWH",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-philadelphia-pennsylvania-05-24-2027/event/02006588BFB3BF7C",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "The Fillmore Philadelphia",
-      "city": "Philadelphia",
-      "state": "PA",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-05-24T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-25T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-18T02:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-18T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 20.9,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
-      ]
-    },
-    {
       "id": "G5vVZ_b3xUNQP",
       "name": "Earth, Wind & Fire",
       "url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
@@ -3192,7 +3569,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Northwell at Jones Beach Theater",
       "city": "Wantagh",
       "state": "NY",
@@ -3243,7 +3620,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 68,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 17.7,
         "markup": 18.2,
         "timing": 10.0
@@ -3261,94 +3638,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.4-2.3x face",
         "5 presale(s)"
-      ]
-    },
-    {
-      "id": "vv17OZ_bGkl-3hBo",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/mayday-parade-detroit-michigan-05-15-2027/event/0800658AE149BE91",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "The Fillmore Detroit",
-      "city": "Detroit",
-      "state": "MI",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-05-15T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-16T00:00:00Z",
-      "presales": [
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-18T02:00:00Z",
-          "url": "",
-          "how": "To access the sale, use the first 6 digits of your eligible Citi\u00ae credit card or Citibank Debit Card as your presale code. You will also need to use your Citi\u00ae card to successfully"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-09T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 20.9,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
       ]
     },
     {
@@ -3713,7 +4002,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Beacon Theatre",
       "city": "New York",
       "state": "NY",
@@ -3785,7 +4074,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 67,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 16.4,
         "markup": 18.2,
         "timing": 10.0
@@ -3813,7 +4102,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Beacon Theatre",
       "city": "New York",
       "state": "NY",
@@ -3885,7 +4174,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 67,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 16.4,
         "markup": 18.2,
         "timing": 10.0
@@ -3913,7 +4202,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "The Fillmore Detroit",
       "city": "Detroit",
       "state": "MI",
@@ -3957,7 +4246,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 67,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -4108,289 +4397,6 @@
         "~1,800 cap (from venue type)",
         "est. 1.6-2.7x face",
         "3 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1a8vPOS0k7kv5",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/mayday-parade-boston-massachusetts-05-28-2027/event/010065833906106A",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "MGM Music Hall at Fenway",
-      "city": "Boston",
-      "state": "MA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-28T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-29T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citizens Bank Presale",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.citizensbank.com/about-us/our-company/corporate-sponsorships/citizens-live.aspx",
-          "how": "Exclusive Presale for Citizens Bank Cardholders"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-05-22T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "5 presale(s)"
-      ]
-    },
-    {
-      "id": "16xZkpoZaZAuakk5",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-07-2027/event/22006591009C855A",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-07T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-04-08T00:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-01T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "1AxZkpaGkdci4Pc",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-08-2027/event/22006589EDB1596D",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-08T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-04-09T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-02T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "1AeFZ_bGkzA4ip_",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 YearAnniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-orlando-florida-04-09-2027/event/2200658E0556C599",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "House of Blues Orlando",
-      "city": "Orlando",
-      "state": "FL",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-09T22:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-04-10T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T19:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-03T02:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
       ]
     },
     {
@@ -4667,6 +4673,65 @@
       ]
     },
     {
+      "id": "1AdZZ_bGkDPoMOU",
+      "name": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
+      "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-allentown-pennsylvania-06-18-2027/event/3000658EE5477836",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Reel Big Fish"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Archer Music Hall",
+      "city": "Allentown",
+      "state": "PA",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-18T22:30:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-06-19T00:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T15:00:00Z",
+          "end": "2026-12-18T03:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
+      "score": 65,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "2 presale(s)"
+      ]
+    },
+    {
       "id": "G5vVZ_bl6GpLT",
       "name": "Dark Star Orchestra",
       "url": "https://www.ticketmaster.com/dark-star-orchestra-red-bank-new-jersey-03-11-2027/event/1D00658AC73167FF",
@@ -4800,7 +4865,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "Citizens House of Blues Boston",
       "city": "Boston",
       "state": "MA",
@@ -4837,7 +4902,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -5038,7 +5103,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Orlando",
       "city": "Orlando",
       "state": "FL",
@@ -5068,7 +5133,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -5393,7 +5458,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "State Theatre",
       "city": "Portland",
       "state": "ME",
@@ -5423,7 +5488,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -5452,7 +5517,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Myrtle Beach",
       "city": "North Myrtle Beach",
       "state": "SC",
@@ -5496,7 +5561,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -5671,7 +5736,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "Dome at Toyota Oakdale Theatre",
       "city": "Wallingford",
       "state": "CT",
@@ -5715,7 +5780,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -5733,6 +5798,52 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkk4a",
+      "name": "Mayday Parade w/ Arm's Length",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk4a",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Agora Theatre",
+      "city": "Cleveland",
+      "state": "OH",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-17T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-17T23:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 64,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
       ]
     },
     {
@@ -5776,65 +5887,6 @@
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face"
-      ]
-    },
-    {
-      "id": "1AdZZ_bGkDPoMOU",
-      "name": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
-      "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-allentown-pennsylvania-06-18-2027/event/3000658EE5477836",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Reel Big Fish"
-      ],
-      "artist_upcoming": 29,
-      "venue": "Archer Music Hall",
-      "city": "Allentown",
-      "state": "PA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-06-18T22:30:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-06-19T00:30:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T15:00:00Z",
-          "end": "2026-12-18T03:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
-      "score": 64,
-      "score_parts": {
-        "demand": 20.7,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
       ]
     },
     {
@@ -6866,6 +6918,171 @@
       ]
     },
     {
+      "id": "vv1kv8vPraGAGUim7",
+      "name": "for KING + COUNTRY",
+      "url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "for KING + COUNTRY"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Fishers Event Center",
+      "city": "Fishers",
+      "state": "IN",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-06T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-07T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Spotify Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Ticketmaster/Venue Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-29T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
+      "score": 61,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 10.2,
+        "markup": 19.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.4x face",
+        "5 presale(s)"
+      ]
+    },
+    {
+      "id": "1ApZkpaGkdMT_7L",
+      "name": "for KING + COUNTRY The Most Beautiful Colours 2027 Arena Tour",
+      "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "for KING + COUNTRY"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Petersen Events Center",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-02T23:00:00Z",
+      "onsale_start": "2026-12-18T15:00:00Z",
+      "onsale_end": "2027-05-03T02:00:00Z",
+      "presales": [
+        {
+          "name": "for King + Country Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Petersen Events Center Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Spotify Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T15:00:00Z",
+          "end": "2027-04-25T21:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
+      "score": 61,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 10.2,
+        "markup": 19.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.4x face",
+        "6 presale(s)"
+      ]
+    },
+    {
       "id": "G5vVZ_bR_v6bG",
       "name": "KC & the Sunshine Band",
       "url": "https://www.ticketmaster.com/kc-the-sunshine-band-red-bank-new-jersey-08-12-2027/event/1D00658BD904760C",
@@ -7289,68 +7506,23 @@
       ]
     },
     {
-      "id": "Z7r9jZ1AAkk4a",
-      "name": "Mayday Parade w/ Arm's Length",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkk4a",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "Agora Theatre",
-      "city": "Cleveland",
-      "state": "OH",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-17T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-17T23:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 61,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face"
-      ]
-    },
-    {
-      "id": "vv1kv8vPraGAGUim7",
-      "name": "for KING + COUNTRY",
-      "url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
+      "id": "G5eVZ_bk0jIxW",
+      "name": "for King + Country: 'the most beautiful colours' tour",
+      "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
       "segment": "Music",
       "genre": "Pop",
       "artists": [
         "for KING + COUNTRY"
       ],
-      "artist_upcoming": 27,
-      "venue": "Fishers Event Center",
-      "city": "Fishers",
-      "state": "IN",
-      "capacity": 10000,
+      "artist_upcoming": 30,
+      "venue": "Live Oak Bank Pavilion",
+      "city": "Wilmington",
+      "state": "NC",
+      "capacity": 12000,
       "capacity_source": "venue type",
-      "event_date": "2027-05-06T23:00:00Z",
+      "event_date": "2027-05-09T23:00:00Z",
       "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-07T00:00:00Z",
+      "onsale_end": "2027-05-10T01:00:00Z",
       "presales": [
         {
           "name": "Artist Presale",
@@ -7367,85 +7539,6 @@
           "how": ""
         },
         {
-          "name": "Ticketmaster/Venue Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-29T21:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
-      "score": 60,
-      "score_parts": {
-        "demand": 20.3,
-        "scarcity": 10.2,
-        "markup": 19.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "~10,000 cap (from venue type)",
-        "est. 1.5-2.4x face",
-        "5 presale(s)"
-      ]
-    },
-    {
-      "id": "1ApZkpaGkdMT_7L",
-      "name": "for KING + COUNTRY The Most Beautiful Colours 2027 Arena Tour",
-      "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "for KING + COUNTRY"
-      ],
-      "artist_upcoming": 27,
-      "venue": "Petersen Events Center",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-02T23:00:00Z",
-      "onsale_start": "2026-12-18T15:00:00Z",
-      "onsale_end": "2027-05-03T02:00:00Z",
-      "presales": [
-        {
-          "name": "for King + Country Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Petersen Events Center Presale",
-          "start": "2026-12-15T15:00:00Z",
-          "end": "2026-12-18T04:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
           "name": "Ticketmaster Presale",
           "start": "2026-12-15T15:00:00Z",
           "end": "2026-12-18T04:59:00Z",
@@ -7453,11 +7546,18 @@
           "how": ""
         },
         {
-          "name": "Spotify Presale",
+          "name": "Live Oak Bank Local Sponsor Presale",
           "start": "2026-12-15T15:00:00Z",
           "end": "2026-12-18T04:59:00Z",
           "url": "",
           "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
         },
         {
           "name": "VIP Package Presale",
@@ -7469,9 +7569,16 @@
         {
           "name": "VIP Package Onsale",
           "start": "2026-12-18T15:00:00Z",
-          "end": "2027-04-25T21:00:00Z",
+          "end": "2027-05-02T21:00:00Z",
           "url": "",
           "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Life 90.5 Pre-Sale",
+          "start": "2026-12-15T15:00:00Z",
+          "end": "2026-12-18T04:59:00Z",
+          "url": "",
+          "how": "Life 90.5 Pre-Sale"
         }
       ],
       "price_min": null,
@@ -7479,8 +7586,8 @@
       "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
       "score": 60,
       "score_parts": {
-        "demand": 20.3,
-        "scarcity": 10.2,
+        "demand": 20.9,
+        "scarcity": 9.3,
         "markup": 19.8,
         "timing": 10.0
       },
@@ -7493,9 +7600,9 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "~10,000 cap (from venue type)",
+        "~12,000 cap (from venue type)",
         "est. 1.5-2.4x face",
-        "6 presale(s)"
+        "8 presale(s)"
       ]
     },
     {
@@ -7507,7 +7614,7 @@
       "artists": [
         "Lettuce"
       ],
-      "artist_upcoming": 9,
+      "artist_upcoming": 10,
       "venue": "9:30 CLUB",
       "city": "Washington",
       "state": "DC",
@@ -7544,7 +7651,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Lettuce",
       "score": 60,
       "score_parts": {
-        "demand": 14.0,
+        "demand": 14.6,
         "scarcity": 20.7,
         "markup": 15.1,
         "timing": 10.0
@@ -7572,7 +7679,7 @@
       "artists": [
         "Lettuce"
       ],
-      "artist_upcoming": 9,
+      "artist_upcoming": 10,
       "venue": "Mercury Ballroom",
       "city": "Louisville",
       "state": "KY",
@@ -7616,7 +7723,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Lettuce",
       "score": 60,
       "score_parts": {
-        "demand": 14.0,
+        "demand": 14.6,
         "scarcity": 20.7,
         "markup": 15.1,
         "timing": 10.0
@@ -7720,7 +7827,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 40,
       "venue": "South Side Ballroom",
       "city": "Dallas",
       "state": "TX",
@@ -7762,69 +7869,10 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 68,
+      "score": 72,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.6,
         "scarcity": 20.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,200 cap)",
-        "~1,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1kvOvPx_GA2mrbB",
-      "name": "Earth, Wind & Fire",
-      "url": "https://tickets.kcstarlight.com/earthwindfire",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "Earth, Wind & Fire"
-      ],
-      "artist_upcoming": 36,
-      "venue": "Starlight Theatre",
-      "city": "Kansas City",
-      "state": "MO",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-06-09T01:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-06-09T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-16T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Nation",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-17T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
-      "score": 68,
-      "score_parts": {
-        "demand": 22.0,
-        "scarcity": 17.7,
         "markup": 18.2,
         "timing": 10.0
       },
@@ -7837,10 +7885,11 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
+        "40 upcoming dates (heavy routing)",
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
         "est. 1.4-2.3x face",
-        "2 presale(s)"
+        "4 presale(s)"
       ]
     },
     {
@@ -7854,7 +7903,7 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 38,
+      "artist_upcoming": 40,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -7917,25 +7966,325 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 68,
+      "score": 72,
       "score_parts": {
-        "demand": 22.3,
+        "demand": 22.6,
         "scarcity": 20.9,
-        "markup": 15.1,
+        "markup": 18.2,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.45,
+        2.3
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
+        "40 upcoming dates (heavy routing)",
         "small room (1,150 cap)",
-        "est. 1.3-2.1x face",
+        "est. 1.4-2.3x face",
         "7 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_bnu7_wl",
+      "name": "Mayday Parade -  A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-new-orleans-louisiana-04-11-2027/event/1B00658A8D119CAB",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "The Fillmore New Orleans",
+      "city": "New Orleans",
+      "state": "LA",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-04-11T23:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-12T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-05T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 72,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 20.9,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,150 cap)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_bN4H3tQ",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/mayday-parade-memphis-tennessee-04-02-2027/event/1B006588D5F12A5A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Satellite Music Hall",
+      "city": "Memphis",
+      "state": "TN",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-02T23:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-03T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-03-27T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 70,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
+      ]
+    },
+    {
+      "id": "G5dIZ_bNpRy0n",
+      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-houston-texas-04-13-2027/event/3A006588D6BF992A",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "House of Blues Houston",
+      "city": "Houston",
+      "state": "TX",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-04-14T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-14T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "LIVE NATION PRESALE",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "https://www.livenation.com/allaccess",
+          "how": "Available exclusively to Live Nation All Access members"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-03-17T03:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-07T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 69,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 18.2,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,000 cap)",
+        "est. 1.4-2.3x face",
+        "6 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1kvOvPx_GA2mrbB",
+      "name": "Earth, Wind & Fire",
+      "url": "https://tickets.kcstarlight.com/earthwindfire",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 37,
+      "venue": "Starlight Theatre",
+      "city": "Kansas City",
+      "state": "MO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-09T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-06-09T01:00:00Z",
+      "presales": [
+        {
+          "name": "Artist",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-16T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Live Nation",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-17T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.1,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "2 presale(s)"
       ]
     },
     {
@@ -7996,6 +8345,82 @@
         "~2,200 cap (from venue type)",
         "est. 1.5-2.6x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "vv1AkZkp6GkeWM9V_",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/mayday-parade-kansas-city-missouri-05-06-2027/event/06006587BDDD7D19",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Uptown Theater",
+      "city": "Kansas City",
+      "state": "MO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-07T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-07T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Local Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-30T03:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "4 presale(s)"
       ]
     },
     {
@@ -8066,9 +8491,9 @@
       ]
     },
     {
-      "id": "G5viZ_bnu7_wl",
-      "name": "Mayday Parade -  A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-new-orleans-louisiana-04-11-2027/event/1B00658A8D119CAB",
+      "id": "G5dIZ__dM3CNl",
+      "name": "Mayday Parade",
+      "url": "https://www.axs.com/events/1737151/mayday-parade-tickets",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
@@ -8076,15 +8501,15 @@
         "Arm's Length",
         "Taylor Acorn"
       ],
-      "artist_upcoming": 38,
-      "venue": "The Fillmore New Orleans",
-      "city": "New Orleans",
-      "state": "LA",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-04-11T23:00:00Z",
+      "artist_upcoming": 40,
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-12T01:00:00Z",
+      "onsale_end": "2027-04-18T00:00:00Z",
       "presales": [
         {
           "name": "Artist Presale",
@@ -8094,25 +8519,11 @@
           "how": ""
         },
         {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "LIVE NATION PRESALE",
+          "name": "ACL Live Presale",
           "start": "2026-12-17T16:00:00Z",
           "end": "2026-12-18T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-05T03:00:00Z",
           "url": "",
-          "how": "For events with prior presales, availability may be limited."
+          "how": ""
         }
       ],
       "price_min": null,
@@ -8120,23 +8531,25 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 68,
       "score_parts": {
-        "demand": 22.3,
-        "scarcity": 20.9,
-        "markup": 15.1,
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 18.2,
         "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
       "resale_multiple": [
-        1.35,
-        2.1
+        1.45,
+        2.3
       ],
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "2 presale(s)"
       ]
     },
     {
@@ -8185,6 +8598,52 @@
       ]
     },
     {
+      "id": "Z7r9jZ1AAkaQa",
+      "name": "Mayday Parade w/ Arm's Length",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkaQa",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Cain's Ballroom",
+      "city": "Tulsa",
+      "state": "OK",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-16T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-16T00:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 68,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 20.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
       "id": "vv17bZ_bGkRm5uvt",
       "name": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
       "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-minneapolis-minnesota-04-09-2027/event/0600658BEE2CD069",
@@ -8193,7 +8652,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "The Fillmore Minneapolis presented by Affinity Plus",
       "city": "Minneapolis",
       "state": "MN",
@@ -8244,7 +8703,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 67,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 20.9,
         "markup": 15.1,
         "timing": 10.0
@@ -8338,94 +8797,6 @@
         "~1,800 cap (from venue type)",
         "est. 1.4-2.1x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "G5dIZ_bNpRy0n",
-      "name": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
-      "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-houston-texas-04-13-2027/event/3A006588D6BF992A",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "House of Blues Houston",
-      "city": "Houston",
-      "state": "TX",
-      "capacity": 2000,
-      "capacity_source": "exact",
-      "event_date": "2027-04-14T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-14T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Exclusive Presale for Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "Citi\u00ae Cardmember Preferred Tickets",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-03-17T03:00:00Z",
-          "url": "",
-          "how": "For Citi\u00ae Cardmembers"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-07T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.2,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,000 cap)",
-        "est. 1.3-2.1x face",
-        "6 presale(s)"
       ]
     },
     {
@@ -8554,156 +8925,6 @@
       ]
     },
     {
-      "id": "G5viZ_bN4H3tQ",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/mayday-parade-memphis-tennessee-04-02-2027/event/1B006588D5F12A5A",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "Satellite Music Hall",
-      "city": "Memphis",
-      "state": "TN",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-02T23:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-03T01:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "LIVE NATION PRESALE",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "https://www.livenation.com/allaccess",
-          "how": "Available exclusively to Live Nation All Access members"
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-03-27T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 66,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 18.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
-      "id": "vv1AkZkp6GkeWM9V_",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/mayday-parade-kansas-city-missouri-05-06-2027/event/06006587BDDD7D19",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "Uptown Theater",
-      "city": "Kansas City",
-      "state": "MO",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-07T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-07T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Local Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-30T03:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 65,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "G5viZ_bSc97aY",
       "name": "Pop Evil",
       "url": "https://www.ticketmaster.com/pop-evil-memphis-tennessee-04-13-2027/event/1B00658CED5C4270",
@@ -8756,25 +8977,23 @@
       ]
     },
     {
-      "id": "G5dIZ__dM3CNl",
+      "id": "G5viZ_bm1G1Ut",
       "name": "Mayday Parade",
-      "url": "https://www.axs.com/events/1737151/mayday-parade-tickets",
+      "url": "https://www.axs.com/events/1736917/mayday-parade-tickets?skin=ryman",
       "segment": "Music",
       "genre": "Rock",
       "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
+        "Mayday Parade"
       ],
-      "artist_upcoming": 38,
-      "venue": "Austin City Limits Live at The Moody Theater",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-18T00:00:00Z",
+      "artist_upcoming": 39,
+      "venue": "Ryman Auditorium",
+      "city": "Nashville",
+      "state": "TN",
+      "capacity": 2362,
+      "capacity_source": "exact",
+      "event_date": "2027-04-04T00:30:00Z",
       "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-18T00:00:00Z",
+      "onsale_end": "2027-04-04T00:30:00Z",
       "presales": [
         {
           "name": "Artist Presale",
@@ -8784,7 +9003,7 @@
           "how": ""
         },
         {
-          "name": "ACL Live Presale",
+          "name": "Live Nation Presale",
           "start": "2026-12-17T16:00:00Z",
           "end": "2026-12-18T04:00:00Z",
           "url": "",
@@ -8796,8 +9015,8 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
       "score": 65,
       "score_parts": {
-        "demand": 22.3,
-        "scarcity": 17.7,
+        "demand": 22.4,
+        "scarcity": 17.4,
         "markup": 15.1,
         "timing": 10.0
       },
@@ -8810,8 +9029,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
+        "small room (2,362 cap)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
       ]
@@ -8825,7 +9043,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Houston",
       "city": "Houston",
       "state": "TX",
@@ -8869,7 +9087,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -8889,6 +9107,49 @@
       ]
     },
     {
+      "id": "Z7r9jZ1AAAzr6",
+      "name": "Earth Wind & Fire",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "Earth, Wind & Fire"
+      ],
+      "artist_upcoming": 37,
+      "venue": "Starlight Theatre",
+      "city": "Kansas City",
+      "state": "MO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-09T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-06-09T01:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
+      "score": 64,
+      "score_parts": {
+        "demand": 22.1,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
       "id": "vv178Z_bGkngJ4dE",
       "name": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
       "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-chicago-illinois-04-06-2027/event/0400658AB59950E7",
@@ -8897,7 +9158,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Chicago",
       "city": "Chicago",
       "state": "IL",
@@ -8941,7 +9202,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -8969,7 +9230,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Chicago",
       "city": "Chicago",
       "state": "IL",
@@ -8992,7 +9253,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -9020,7 +9281,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "House of Blues Dallas ",
       "city": "Dallas",
       "state": "TX",
@@ -9064,7 +9325,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 18.2,
         "markup": 15.1,
         "timing": 10.0
@@ -9146,7 +9407,7 @@
       "artists": [
         "Reel Big Fish"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 30,
       "venue": "The Astro Theater",
       "city": "La Vista",
       "state": "NE",
@@ -9176,7 +9437,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
       "score": 64,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 20.9,
         "scarcity": 17.7,
         "markup": 15.1,
         "timing": 10.0
@@ -9192,64 +9453,6 @@
       "reasons": [
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "2 presale(s)"
-      ]
-    },
-    {
-      "id": "G5viZ_bm1G1Ut",
-      "name": "Mayday Parade",
-      "url": "https://www.axs.com/events/1736917/mayday-parade-tickets?skin=ryman",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Mayday Parade"
-      ],
-      "artist_upcoming": 36,
-      "venue": "Ryman Auditorium",
-      "city": "Nashville",
-      "state": "TN",
-      "capacity": 2362,
-      "capacity_source": "exact",
-      "event_date": "2027-04-04T00:30:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-04T00:30:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Live Nation Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 64,
-      "score_parts": {
-        "demand": 22.0,
-        "scarcity": 17.4,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,362 cap)",
         "est. 1.3-2.1x face",
         "2 presale(s)"
       ]
@@ -9316,6 +9519,140 @@
       ]
     },
     {
+      "id": "Z7r9jZ1AAkvqf",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqf",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Ryman Auditorium",
+      "city": "Nashville",
+      "state": "TN",
+      "capacity": 2362,
+      "capacity_source": "exact",
+      "event_date": "2027-04-04T00:30:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-04T00:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 64,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.4,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,362 cap)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkFvY",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkFvY",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "artist_upcoming": 40,
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "city": "Austin",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-18T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-18T00:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 64,
+      "score_parts": {
+        "demand": 22.6,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "40 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkaq0",
+      "name": "Mayday Parade",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkaq0",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Mayday Parade"
+      ],
+      "artist_upcoming": 39,
+      "venue": "The Regency Ballroom",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-27T02:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-27T02:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
+      "score": 64,
+      "score_parts": {
+        "demand": 22.4,
+        "scarcity": 20.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
       "id": "Z7r9jZ1AAkA3a",
       "name": "Mary Chapin Carpenter w/ Kathleen Edwards",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkA3a",
@@ -9359,58 +9696,6 @@
       ]
     },
     {
-      "id": "vv17bZ_bGkn-VCpc",
-      "name": "A Heartwell Ending - Returns: 20th Anniversary Tour",
-      "url": "https://www.ticketmaster.com/a-heartwell-ending-returns-20th-anniversary-saint-louis-missouri-07-20-2027/event/0600658AA1D0E5AD",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "A Heartwell Ending"
-      ],
-      "artist_upcoming": 20,
-      "venue": "Delmar Hall",
-      "city": "Saint Louis",
-      "state": "MO",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-07-21T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-07-21T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T18:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=A+Heartwell+Ending",
-      "score": 63,
-      "score_parts": {
-        "demand": 18.5,
-        "scarcity": 19.6,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "G5dIZ_bBEe4h4",
       "name": "PRIMUS - Spring 2027",
       "url": "https://www.ticketmaster.com/primus-spring-2027-houston-texas-05-09-2027/event/3A00658EA70956D5",
@@ -9420,7 +9705,7 @@
         "Primus",
         "Amigo The Devil"
       ],
-      "artist_upcoming": 20,
+      "artist_upcoming": 22,
       "venue": "White Oak Music Hall Lawn",
       "city": "Houston",
       "state": "TX",
@@ -9462,9 +9747,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 62,
+      "score": 63,
       "score_parts": {
-        "demand": 18.5,
+        "demand": 19.1,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -9494,7 +9779,7 @@
         "Primus",
         "Amigo The Devil"
       ],
-      "artist_upcoming": 20,
+      "artist_upcoming": 22,
       "venue": "Vibrant Music Hall",
       "city": "Waukee",
       "state": "IA",
@@ -9550,9 +9835,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 62,
+      "score": 63,
       "score_parts": {
-        "demand": 18.5,
+        "demand": 19.1,
         "scarcity": 18.7,
         "markup": 15.1,
         "timing": 10.0
@@ -9570,6 +9855,321 @@
         "~1,800 cap (from venue type)",
         "est. 1.3-2.1x face",
         "6 presale(s)"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAkAuz",
+      "name": "Primus w/ Amigo the Devil",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAuz",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 22,
+      "venue": "The Rave-Eagles Club",
+      "city": "Milwaukee",
+      "state": "WI",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-14T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-14T01:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 63,
+      "score_parts": {
+        "demand": 19.1,
+        "scarcity": 22.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
+      "id": "vv17bZ_bGkn-VCpc",
+      "name": "A Heartwell Ending - Returns: 20th Anniversary Tour",
+      "url": "https://www.ticketmaster.com/a-heartwell-ending-returns-20th-anniversary-saint-louis-missouri-07-20-2027/event/0600658AA1D0E5AD",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "A Heartwell Ending"
+      ],
+      "artist_upcoming": 20,
+      "venue": "Delmar Hall",
+      "city": "Saint Louis",
+      "state": "MO",
+      "capacity": 1500,
+      "capacity_source": "venue type",
+      "event_date": "2027-07-21T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-07-21T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T18:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=A+Heartwell+Ending",
+      "score": 63,
+      "score_parts": {
+        "demand": 18.5,
+        "scarcity": 19.6,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,500 cap)",
+        "~1,500 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "1 presale(s)"
+      ]
+    },
+    {
+      "id": "Z7r9jZ1AAk6p8",
+      "name": "Reel Big Fish",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6p8",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Reel Big Fish"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Starland Ballroom",
+      "city": "Sayreville",
+      "state": "NJ",
+      "capacity": 1200,
+      "capacity_source": "venue type",
+      "event_date": "2027-06-12T23:30:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-06-12T23:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Reel+Big+Fish",
+      "score": 63,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 20.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,200 cap)",
+        "~1,200 cap (from venue type)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
+      "id": "vv17jZ_bGkmL5Epj",
+      "name": "Primus: Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-peoria-illinois-05-15-2027/event/0700658B9F2E759C",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 22,
+      "venue": "Prairie Home Alliance Theater",
+      "city": "Peoria",
+      "state": "IL",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-16T01:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-16T02:00:00Z",
+      "presales": [
+        {
+          "name": "VIP Packages Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Packages Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-10T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Radio Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Radio Presale"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
+        },
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "PCC Insider Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "Prairie Home Alliance Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": ""
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 62,
+      "score_parts": {
+        "demand": 19.1,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "7 presale(s)"
+      ]
+    },
+    {
+      "id": "vv17bZ_bGkmOe25h",
+      "name": "PRIMUS - Spring 2027",
+      "url": "https://www.ticketmaster.com/primus-spring-2027-lincoln-nebraska-05-21-2027/event/0600658BA008F2DB",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "Primus",
+        "Amigo The Devil"
+      ],
+      "artist_upcoming": 22,
+      "venue": "Pinewood Bowl Theater",
+      "city": "Lincoln",
+      "state": "NE",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-22T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-22T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Venue/Radio Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        },
+        {
+          "name": "Promoter Presale",
+          "start": "2026-12-17T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "Promoter Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-16T16:00:00Z",
+          "end": "2026-12-18T04:00:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-16T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
+      "score": 62,
+      "score_parts": {
+        "demand": 19.1,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.3-2.1x face",
+        "5 presale(s)"
       ]
     },
     {
@@ -9717,6 +10317,171 @@
       ]
     },
     {
+      "id": "vv1AkZkp6GkdVA5Il",
+      "name": "for KING + COUNTRY's 'the most beautiful colours' | 2027 Arena Tour",
+      "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "for KING + COUNTRY"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Denny Sanford PREMIER Center",
+      "city": "Sioux Falls",
+      "state": "SD",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-25T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-04-25T02:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-04-17T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        },
+        {
+          "name": "Radio Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "Radio Presale"
+        },
+        {
+          "name": "Spotify Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "Spotify Presale"
+        },
+        {
+          "name": "Ticketmaster Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "Ticketmaster Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
+      "score": 61,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 10.2,
+        "markup": 19.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.4x face",
+        "7 presale(s)"
+      ]
+    },
+    {
+      "id": "G5viZ_9E1EjnB",
+      "name": "for King + Country's the most beautiful colours",
+      "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "for KING + COUNTRY"
+      ],
+      "artist_upcoming": 30,
+      "venue": "Pensacola Bay Center",
+      "city": "Pensacola",
+      "state": "FL",
+      "capacity": 10000,
+      "capacity_source": "venue type",
+      "event_date": "2027-05-21T00:00:00Z",
+      "onsale_start": "2026-12-18T16:00:00Z",
+      "onsale_end": "2027-05-21T00:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "General Presales",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-12-15T16:00:00Z",
+          "end": "2026-12-18T05:59:00Z",
+          "url": "",
+          "how": "The artist is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-12-18T16:00:00Z",
+          "end": "2027-05-13T22:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
+      "score": 61,
+      "score_parts": {
+        "demand": 20.9,
+        "scarcity": 10.2,
+        "markup": 19.8,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~10,000 cap (from venue type)",
+        "est. 1.5-2.4x face",
+        "4 presale(s)"
+      ]
+    },
+    {
       "id": "1kF8vP-9GACGZYU",
       "name": "Judas Priest: Only The Strong Survive Tour",
       "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
@@ -9811,101 +10576,6 @@
       ]
     },
     {
-      "id": "vv17jZ_bGkmL5Epj",
-      "name": "Primus: Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-peoria-illinois-05-15-2027/event/0700658B9F2E759C",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 20,
-      "venue": "Prairie Home Alliance Theater",
-      "city": "Peoria",
-      "state": "IL",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-16T01:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-16T02:00:00Z",
-      "presales": [
-        {
-          "name": "VIP Packages Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Packages Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-10T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Radio Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Radio Presale"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "PCC Insider Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Prairie Home Alliance Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 61,
-      "score_parts": {
-        "demand": 18.5,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "7 presale(s)"
-      ]
-    },
-    {
       "id": "vv1AkZkpFGkdLOiJE",
       "name": "An Evening With KC & The Sunshine Band",
       "url": "https://www.ticketmaster.com/an-evening-with-kc-the-sunshine-kansas-city-missouri-04-15-2027/event/06006588DF82C9A7",
@@ -9955,87 +10625,6 @@
         "~2,200 cap (from venue type)",
         "est. 1.3-2.1x face",
         "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vv17bZ_bGkmOe25h",
-      "name": "PRIMUS - Spring 2027",
-      "url": "https://www.ticketmaster.com/primus-spring-2027-lincoln-nebraska-05-21-2027/event/0600658BA008F2DB",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "Primus",
-        "Amigo The Devil"
-      ],
-      "artist_upcoming": 20,
-      "venue": "Pinewood Bowl Theater",
-      "city": "Lincoln",
-      "state": "NE",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-22T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-22T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "Venue/Radio Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        },
-        {
-          "name": "Promoter Presale",
-          "start": "2026-12-17T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "Promoter Presale"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-16T16:00:00Z",
-          "end": "2026-12-18T04:00:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-16T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Primus",
-      "score": 61,
-      "score_parts": {
-        "demand": 18.5,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "5 presale(s)"
       ]
     },
     {
@@ -10278,260 +10867,6 @@
       ]
     },
     {
-      "id": "Z7r9jZ1AAkvqf",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqf",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "Ryman Auditorium",
-      "city": "Nashville",
-      "state": "TN",
-      "capacity": 2362,
-      "capacity_source": "exact",
-      "event_date": "2027-04-04T00:30:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-04T00:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 61,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 17.4,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,362 cap)",
-        "est. 1.3-2.1x face"
-      ]
-    },
-    {
-      "id": "Z7r9jZ1AAkFvY",
-      "name": "Mayday Parade",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkFvY",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Mayday Parade",
-        "Arm's Length",
-        "Taylor Acorn"
-      ],
-      "artist_upcoming": 38,
-      "venue": "Austin City Limits Live at The Moody Theater",
-      "city": "Austin",
-      "state": "TX",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-18T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-18T00:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Mayday+Parade",
-      "score": 61,
-      "score_parts": {
-        "demand": 22.3,
-        "scarcity": 17.7,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.3-2.1x face"
-      ]
-    },
-    {
-      "id": "vv1AkZkp6GkdVA5Il",
-      "name": "for KING + COUNTRY's 'the most beautiful colours' | 2027 Arena Tour",
-      "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "for KING + COUNTRY"
-      ],
-      "artist_upcoming": 27,
-      "venue": "Denny Sanford PREMIER Center",
-      "city": "Sioux Falls",
-      "state": "SD",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-25T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-04-25T02:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-04-17T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        },
-        {
-          "name": "Radio Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "Radio Presale"
-        },
-        {
-          "name": "Spotify Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "Spotify Presale"
-        },
-        {
-          "name": "Ticketmaster Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "Ticketmaster Presale"
-        },
-        {
-          "name": "Venue Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "Venue Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
-      "score": 60,
-      "score_parts": {
-        "demand": 20.3,
-        "scarcity": 10.2,
-        "markup": 19.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "~10,000 cap (from venue type)",
-        "est. 1.5-2.4x face",
-        "7 presale(s)"
-      ]
-    },
-    {
-      "id": "G5viZ_9E1EjnB",
-      "name": "for King + Country's the most beautiful colours",
-      "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "for KING + COUNTRY"
-      ],
-      "artist_upcoming": 27,
-      "venue": "Pensacola Bay Center",
-      "city": "Pensacola",
-      "state": "FL",
-      "capacity": 10000,
-      "capacity_source": "venue type",
-      "event_date": "2027-05-21T00:00:00Z",
-      "onsale_start": "2026-12-18T16:00:00Z",
-      "onsale_end": "2027-05-21T00:00:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "General Presales",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-12-15T16:00:00Z",
-          "end": "2026-12-18T05:59:00Z",
-          "url": "",
-          "how": "The artist is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-12-18T16:00:00Z",
-          "end": "2027-05-13T22:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=for+KING+%2B+COUNTRY",
-      "score": 60,
-      "score_parts": {
-        "demand": 20.3,
-        "scarcity": 10.2,
-        "markup": 19.8,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.5,
-        2.4
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "~10,000 cap (from venue type)",
-        "est. 1.5-2.4x face",
-        "4 presale(s)"
-      ]
-    },
-    {
       "id": "G5dIZ_bmf1ktE",
       "name": "Forever K-Pop",
       "url": "https://www.ticketmaster.com/forever-kpop-houston-texas-04-01-2027/event/3A00658B94286A67",
@@ -10663,7 +10998,7 @@
       "artists": [
         "Club 90s"
       ],
-      "artist_upcoming": 29,
+      "artist_upcoming": 31,
       "venue": "Paradise Rock Club presented by Citizens",
       "city": "Boston",
       "state": "MA",
@@ -10678,7 +11013,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Club+90s",
       "score": 74,
       "score_parts": {
-        "demand": 20.7,
+        "demand": 21.1,
         "scarcity": 22.7,
         "markup": 24.5,
         "timing": 6.0
@@ -10862,7 +11197,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Arizona Financial Theatre",
       "city": "Phoenix",
       "state": "AZ",
@@ -10920,7 +11255,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 68,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 17.7,
         "markup": 18.2,
         "timing": 10.0
@@ -11651,6 +11986,57 @@
       ]
     },
     {
+      "id": "vv1A7Zkp8Gkd3A4aA",
+      "name": "Club 90s Presents: Body Ball",
+      "url": "https://www.ticketmaster.com/club-90s-presents-body-ball-chicago-illinois-01-23-2027/event/04006590D2155245",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Club 90s"
+      ],
+      "artist_upcoming": 31,
+      "venue": "House of Blues Chicago",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 2000,
+      "capacity_source": "exact",
+      "event_date": "2027-01-24T02:30:00Z",
+      "onsale_start": "2026-12-18T18:00:00Z",
+      "onsale_end": "2027-01-24T02:30:00Z",
+      "presales": [
+        {
+          "name": "Citi\u00ae Cardmember Preferred Tickets",
+          "start": "2026-12-18T18:00:00Z",
+          "end": "2026-12-27T04:00:00Z",
+          "url": "",
+          "how": "For Citi\u00ae Cardmembers"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Club+90s",
+      "score": 74,
+      "score_parts": {
+        "demand": 21.1,
+        "scarcity": 18.2,
+        "markup": 24.5,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,000 cap)",
+        "est. 1.6-2.7x face",
+        "1 presale(s)"
+      ]
+    },
+    {
       "id": "vvG1iZ_b6tF7x9",
       "name": "TOArts presents Forever K-POP: The Concert",
       "url": "https://www.ticketmaster.com/toarts-presents-forever-kpop-the-concert-thousand-oaks-california-04-11-2027/event/0B006581E9204897",
@@ -11725,7 +12111,7 @@
       "artists": [
         "Earth, Wind & Fire"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Ilani Cowlitz Ballroom",
       "city": "Ridgefield",
       "state": "WA",
@@ -11776,7 +12162,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Earth%2C+Wind+%26+Fire",
       "score": 71,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 20.7,
         "markup": 18.2,
         "timing": 10.0
@@ -11794,6 +12180,49 @@
         "~1,200 cap (from venue type)",
         "est. 1.4-2.3x face",
         "5 presale(s)"
+      ]
+    },
+    {
+      "id": "vvG1YZ__17Id5d",
+      "name": "Club 90s Presents: The Body Ball - 18+ Event",
+      "url": "https://www.ticketmaster.com/club-90s-presents-the-body-ball-dallas-texas-01-17-2027/event/0C00659284A032C3",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Club 90s"
+      ],
+      "artist_upcoming": 31,
+      "venue": "The Echo Lounge & Music Hall",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-18T02:30:00Z",
+      "onsale_start": "2026-12-18T18:00:00Z",
+      "onsale_end": "2027-01-18T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Club+90s",
+      "score": 70,
+      "score_parts": {
+        "demand": 21.1,
+        "scarcity": 18.7,
+        "markup": 24.5,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.6-2.7x face"
       ]
     },
     {
