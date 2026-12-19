@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-19T16:01:05Z",
-    "generated_local": "Sat 19 Dec, 9:01 AM",
-    "scanned": 172,
+    "generated_utc": "2026-12-19T17:15:49Z",
+    "generated_local": "Sat 19 Dec, 10:15 AM",
+    "scanned": 175,
     "surfaced": 36,
     "new": 0,
     "threshold": 60,
@@ -2567,7 +2567,7 @@
         "The Polyphonic Spree",
         "Broadway Dallas"
       ],
-      "artist_upcoming": 131,
+      "artist_upcoming": 130,
       "venue": "Music Hall At Fair Park",
       "city": "Dallas",
       "state": "TX",
@@ -2604,7 +2604,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "131 upcoming dates (heavy routing)",
+        "130 upcoming dates (heavy routing)",
         "small room (1,800 cap)",
         "~1,800 cap (from venue type)",
         "est. 1.4-2.3x face",
