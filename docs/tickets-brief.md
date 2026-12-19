@@ -1,10 +1,4 @@
-213 ticket drops scoring 60+ in the next 14 days.
-
-  68 - WWE
-  PeoplesBank Arena, Hartford CT
-  On sale Sun 31 Dec, 11:00 PM (passed)
-  Event Fri 18 Dec, 5:30 PM
-  Face TBA - est. resale 1.4-2.45x face (low conf)
+37 ticket drops scoring 60+ in the next 14 days.
 
   68 - WWE
   Grand Casino Arena, Saint Paul MN
@@ -70,4 +64,10 @@
   Benchmark International Arena, Tampa FL
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Mon 28 Dec, 4:30 PM
+  Face TBA - est. resale 1.4-2.45x face (low conf)
+
+  72 - WWE Holiday Live Tour, WWE
+  PPG Paints Arena, Pittsburgh PA
+  On sale Fri 2 Oct, 8:00 AM (passed)
+  Event Wed 30 Dec, 5:30 PM
   Face TBA - est. resale 1.4-2.45x face (low conf)
