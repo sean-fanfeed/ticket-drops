@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-19T12:46:01Z",
-    "generated_local": "Sat 19 Dec, 5:46 AM",
-    "scanned": 169,
+    "generated_utc": "2026-12-19T15:09:15Z",
+    "generated_local": "Sat 19 Dec, 8:09 AM",
+    "scanned": 171,
     "surfaced": 37,
-    "new": 1,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2544,7 +2544,7 @@
       "artists": [
         "Bingo Loco"
       ],
-      "artist_upcoming": 36,
+      "artist_upcoming": 37,
       "venue": "Capital City Music Hall",
       "city": "Harrisburg",
       "state": "PA",
@@ -2559,7 +2559,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=Bingo+Loco",
       "score": 71,
       "score_parts": {
-        "demand": 22.0,
+        "demand": 22.1,
         "scarcity": 18.7,
         "markup": 24.5,
         "timing": 6.0
