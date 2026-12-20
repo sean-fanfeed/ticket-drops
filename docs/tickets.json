@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_utc": "2026-12-19T17:41:11Z",
-    "generated_local": "Sat 19 Dec, 10:41 AM",
-    "scanned": 175,
-    "surfaced": 36,
+    "generated_utc": "2026-12-20T12:51:56Z",
+    "generated_local": "Sun 20 Dec, 5:51 AM",
+    "scanned": 155,
+    "surfaced": 33,
     "new": 0,
     "threshold": 60,
     "days": 14,
@@ -2460,158 +2460,6 @@
       ]
     },
     {
-      "id": "vv1kFZ__FpG7ziEw",
-      "name": "Bingo Loco presents Name That Song",
-      "url": "https://www.ticketmaster.com/bingo-loco-presents-name-that-song-harrisburg-pennsylvania-02-20-2027/event/0200659216E2C9F2",
-      "segment": "Music",
-      "genre": "Pop",
-      "artists": [
-        "Bingo Loco"
-      ],
-      "artist_upcoming": 37,
-      "venue": "Capital City Music Hall",
-      "city": "Harrisburg",
-      "state": "PA",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-20T22:30:00Z",
-      "onsale_start": "2026-12-19T15:00:00Z",
-      "onsale_end": "2027-02-20T23:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Bingo+Loco",
-      "score": 71,
-      "score_parts": {
-        "demand": 22.1,
-        "scarcity": 18.7,
-        "markup": 24.5,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.65,
-        2.7
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.6-2.7x face"
-      ]
-    },
-    {
-      "id": "vv170Z_bGkB-uUwz",
-      "name": "David J w/ special guest Dusty Gannon (Vision Video/The Agonal Gasps) ",
-      "url": "https://www.ticketmaster.com/david-j-w-special-guest-dusty-los-angeles-california-04-24-2027/event/0900658EA1376CB8",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "David J",
-        "Paul Wallfisch",
-        "Gregory Allison",
-        "Dusty Gannon"
-      ],
-      "artist_upcoming": 4,
-      "venue": "The Moroccan Lounge",
-      "city": "Los Angeles",
-      "state": "CA",
-      "capacity": 500,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-25T01:30:00Z",
-      "onsale_start": "2026-12-19T18:00:00Z",
-      "onsale_end": "2027-04-25T03:30:00Z",
-      "presales": [
-        {
-          "name": "DOS",
-          "start": "2027-04-24T10:00:00Z",
-          "end": "2027-04-25T02:45:00Z",
-          "url": "",
-          "how": "DOS"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=David+J",
-      "score": 60,
-      "score_parts": {
-        "demand": 9.8,
-        "scarcity": 25.0,
-        "markup": 15.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (500 cap)",
-        "~500 cap (from venue type)",
-        "est. 1.3-2.1x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "vvG1YZ_buBZ3E7",
-      "name": "The Polyphonic Spree 24th Annual Holiday Extravaganza",
-      "url": "https://www.ticketmaster.com/the-polyphonic-spree-24th-annual-holiday-dallas-texas-12-11-2027/event/0C0065837A0129C4",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "The Polyphonic Spree",
-        "Broadway Dallas"
-      ],
-      "artist_upcoming": 130,
-      "venue": "Music Hall At Fair Park",
-      "city": "Dallas",
-      "state": "TX",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-12-12T01:00:00Z",
-      "onsale_start": "2026-12-20T04:55:00Z",
-      "onsale_end": "2027-12-12T01:00:00Z",
-      "presales": [
-        {
-          "name": "Group Presale",
-          "start": "2026-12-14T16:00:00Z",
-          "end": "2026-12-19T05:59:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=The+Polyphonic+Spree",
-      "score": 75,
-      "score_parts": {
-        "demand": 28,
-        "scarcity": 18.7,
-        "markup": 18.2,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "130 upcoming dates (heavy routing)",
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.4-2.3x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "vv1kbZ_bJ9G7gG5J",
       "name": "The Rock Orchestra",
       "url": "https://www.ticketmaster.com/the-rock-orchestra-duluth-minnesota-09-11-2027/event/0600658997D4C2E6",
@@ -2633,12 +2481,12 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=The+Rock+Orchestra",
-      "score": 66,
+      "score": 69,
       "score_parts": {
         "demand": 24.8,
         "scarcity": 19.6,
         "markup": 18.2,
-        "timing": 3.0
+        "timing": 6.0
       },
       "confidence": "low",
       "on_watchlist": false,
