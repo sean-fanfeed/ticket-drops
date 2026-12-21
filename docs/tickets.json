@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-21T16:12:37Z",
-    "generated_local": "Mon 21 Dec, 9:12 AM",
-    "scanned": 297,
-    "surfaced": 36,
-    "new": 3,
+    "generated_utc": "2026-12-21T19:25:01Z",
+    "generated_local": "Mon 21 Dec, 12:25 PM",
+    "scanned": 351,
+    "surfaced": 38,
+    "new": 2,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2585,6 +2585,94 @@
       "reasons": [
         "~4,000 cap (from venue type)",
         "est. 1.5-2.4x face"
+      ]
+    },
+    {
+      "id": "G5dIZ__pYJUek",
+      "name": "COLORS PRESENTS R&B ONLY! 18+",
+      "url": "https://www.universe.com/events/r-b-only-live-san-antonio-tx-tickets-87WCLM",
+      "segment": "Music",
+      "genre": "R&B",
+      "artists": [
+        "R&B ONLY"
+      ],
+      "artist_upcoming": 33,
+      "venue": "Aztec Theatre",
+      "city": "San Antonio",
+      "state": "TX",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-17T01:30:00Z",
+      "onsale_start": "2026-12-21T18:33:00Z",
+      "onsale_end": "2027-01-17T01:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=R%26B+ONLY",
+      "score": 63,
+      "score_parts": {
+        "demand": 21.4,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face"
+      ]
+    },
+    {
+      "id": "G5vzZ__AXg38U",
+      "name": "Paramount Theatre Club Seating: Professor Brian Cox",
+      "url": "https://www.ticketmaster.com/paramount-theatre-club-seating-professor-brian-denver-colorado-01-31-2027/event/1E0065917ED52436",
+      "segment": "Music",
+      "genre": "Other",
+      "artists": [
+        "Club Seating: Paramount Theatre",
+        "Professor Brian Cox"
+      ],
+      "artist_upcoming": 46,
+      "venue": "Paramount Theatre",
+      "city": "Denver",
+      "state": "CO",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-01T02:30:00Z",
+      "onsale_start": "2026-12-21T19:00:00Z",
+      "onsale_end": "2027-02-01T04:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Club+Seating%3A+Paramount+Theatre",
+      "score": 62,
+      "score_parts": {
+        "demand": 23.4,
+        "scarcity": 17.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "46 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.1x face"
       ]
     },
     {
