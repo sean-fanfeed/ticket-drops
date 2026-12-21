@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-20T17:50:02Z",
-    "generated_local": "Sun 20 Dec, 10:50 AM",
-    "scanned": 161,
-    "surfaced": 33,
-    "new": 0,
+    "generated_utc": "2026-12-21T16:12:37Z",
+    "generated_local": "Mon 21 Dec, 9:12 AM",
+    "scanned": 297,
+    "surfaced": 36,
+    "new": 3,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2457,6 +2457,134 @@
         "~10,000 cap (from venue type)",
         "est. 1.3-2.2x face",
         "4 presale(s)"
+      ]
+    },
+    {
+      "id": "1kGZvP0eGA20jkb",
+      "name": "Bingo Loco Presents Name That Song - Evening - 21+",
+      "url": "https://www.ticketmaster.com/bingo-loco-presents-name-that-song-allentown-pennsylvania-02-06-2027/event/300065902F91C198",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Bingo Loco"
+      ],
+      "artist_upcoming": 36,
+      "venue": "Archer Music Hall",
+      "city": "Allentown",
+      "state": "PA",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-06T22:00:00Z",
+      "onsale_start": "2026-12-21T15:00:00Z",
+      "onsale_end": "2027-02-06T22:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Bingo+Loco",
+      "score": 71,
+      "score_parts": {
+        "demand": 22.0,
+        "scarcity": 18.7,
+        "markup": 24.5,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.6-2.7x face"
+      ]
+    },
+    {
+      "id": "1kGZvP0eGA2Dj61",
+      "name": "Bingo Loco Presents Name That Song - Late Nite - 21+",
+      "url": "https://www.ticketmaster.com/bingo-loco-presents-name-that-song-allentown-pennsylvania-02-06-2027/event/300065902FEDC1CA",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Bingo Loco"
+      ],
+      "artist_upcoming": 36,
+      "venue": "Archer Music Hall",
+      "city": "Allentown",
+      "state": "PA",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-07T02:00:00Z",
+      "onsale_start": "2026-12-21T15:00:00Z",
+      "onsale_end": "2027-02-07T02:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Bingo+Loco",
+      "score": 71,
+      "score_parts": {
+        "demand": 22.0,
+        "scarcity": 18.7,
+        "markup": 24.5,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.6-2.7x face"
+      ]
+    },
+    {
+      "id": "vvG1iZ__kMeKts",
+      "name": "Bingo Loco (21+)",
+      "url": "https://www.ticketmaster.com/bingo-loco-21-riverside-california-02-05-2027/event/0B006591B7093A71",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Bingo Loco"
+      ],
+      "artist_upcoming": 36,
+      "venue": "Riverside Municipal Auditorium",
+      "city": "Riverside",
+      "state": "CA",
+      "capacity": 4000,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-06T03:00:00Z",
+      "onsale_start": "2026-12-21T18:00:00Z",
+      "onsale_end": "2027-02-06T05:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Bingo+Loco",
+      "score": 63,
+      "score_parts": {
+        "demand": 22.0,
+        "scarcity": 14.8,
+        "markup": 19.8,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.5,
+        2.4
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "~4,000 cap (from venue type)",
+        "est. 1.5-2.4x face"
       ]
     },
     {

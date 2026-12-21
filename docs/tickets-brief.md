@@ -1,4 +1,4 @@
-33 ticket drops scoring 60+ in the next 14 days.
+36 ticket drops scoring 60+ in the next 14 days.
 
   64 - WWE
   Grand Casino Arena, Saint Paul MN
