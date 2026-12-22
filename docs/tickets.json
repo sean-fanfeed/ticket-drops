@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-22T17:12:25Z",
-    "generated_local": "Tue 22 Dec, 10:12 AM",
-    "scanned": 241,
+    "generated_utc": "2026-12-22T18:13:51Z",
+    "generated_local": "Tue 22 Dec, 11:13 AM",
+    "scanned": 257,
     "surfaced": 36,
-    "new": 1,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2106,8 +2106,7 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE",
-        "WWE Monday Night RAW"
+        "WWE"
       ],
       "artist_upcoming": 39,
       "venue": "CFG Bank Arena",
