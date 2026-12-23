@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-23T16:51:18Z",
-    "generated_local": "Wed 23 Dec, 9:51 AM",
-    "scanned": 197,
+    "generated_utc": "2026-12-23T18:10:18Z",
+    "generated_local": "Wed 23 Dec, 11:10 AM",
+    "scanned": 210,
     "surfaced": 37,
-    "new": 1,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2448,7 +2448,7 @@
       "artists": [
         "R&B ONLY"
       ],
-      "artist_upcoming": 33,
+      "artist_upcoming": 34,
       "venue": "The Fillmore Silver Spring",
       "city": "Silver Spring",
       "state": "MD",
@@ -2461,9 +2461,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=R%26B+ONLY",
-      "score": 66,
+      "score": 67,
       "score_parts": {
-        "demand": 21.4,
+        "demand": 21.6,
         "scarcity": 20.9,
         "markup": 18.2,
         "timing": 6.0
