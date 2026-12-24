@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_utc": "2026-12-23T19:37:58Z",
-    "generated_local": "Wed 23 Dec, 12:37 PM",
-    "scanned": 212,
-    "surfaced": 37,
+    "generated_utc": "2026-12-24T14:21:09Z",
+    "generated_local": "Thu 24 Dec, 7:21 AM",
+    "scanned": 165,
+    "surfaced": 33,
     "new": 0,
     "threshold": 60,
     "days": 14,
@@ -2388,196 +2388,6 @@
       ]
     },
     {
-      "id": "G5vVZ__6iZVW3",
-      "name": "Tim McGraw",
-      "url": "https://www.ticketmaster.com/tim-mcgraw-mashantucket-connecticut-02-27-2027/event/1D006591EC034F52",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Tim McGraw"
-      ],
-      "artist_upcoming": 16,
-      "venue": "Premier Theater at Foxwoods Resort Casino",
-      "city": "Mashantucket",
-      "state": "CT",
-      "capacity": 2200,
-      "capacity_source": "venue type",
-      "event_date": "2027-02-28T01:00:00Z",
-      "onsale_start": "2026-12-23T15:00:00Z",
-      "onsale_end": "2027-02-28T03:00:00Z",
-      "presales": [
-        {
-          "name": "Venue/Artist Presale",
-          "start": "2026-12-22T15:00:00Z",
-          "end": "2026-12-23T14:59:00Z",
-          "url": "",
-          "how": "Venue/Atist Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=Tim+McGraw",
-      "score": 67,
-      "score_parts": {
-        "demand": 17.2,
-        "scarcity": 17.7,
-        "markup": 22.4,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.55,
-        2.6
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (2,200 cap)",
-        "~2,200 cap (from venue type)",
-        "est. 1.5-2.6x face",
-        "1 presale(s)"
-      ]
-    },
-    {
-      "id": "1avfZ__rbeKZd521",
-      "name": "COLORS R&B Only Live",
-      "url": "https://www.universe.com/events/r-b-only-live-washington-d-c-tickets-2FTHQD",
-      "segment": "Music",
-      "genre": "R&B",
-      "artists": [
-        "R&B ONLY"
-      ],
-      "artist_upcoming": 34,
-      "venue": "The Fillmore Silver Spring",
-      "city": "Silver Spring",
-      "state": "MD",
-      "capacity": 1150,
-      "capacity_source": "exact",
-      "event_date": "2027-01-17T01:00:00Z",
-      "onsale_start": "2026-12-23T15:48:00Z",
-      "onsale_end": "2027-01-17T01:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=R%26B+ONLY",
-      "score": 67,
-      "score_parts": {
-        "demand": 21.6,
-        "scarcity": 20.9,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "small room (1,150 cap)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "vv1kbZ_bJ9G7gG5J",
-      "name": "The Rock Orchestra",
-      "url": "https://www.ticketmaster.com/the-rock-orchestra-duluth-minnesota-09-11-2027/event/0600658997D4C2E6",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "The Rock Orchestra"
-      ],
-      "artist_upcoming": 59,
-      "venue": "DECC Symphony Hall",
-      "city": "Duluth",
-      "state": "MN",
-      "capacity": 1500,
-      "capacity_source": "venue type",
-      "event_date": "2027-09-12T01:00:00Z",
-      "onsale_start": "2026-12-23T19:00:00Z",
-      "onsale_end": "2027-09-12T03:00:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=The+Rock+Orchestra",
-      "score": 69,
-      "score_parts": {
-        "demand": 24.9,
-        "scarcity": 19.6,
-        "markup": 18.2,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.45,
-        2.3
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "59 upcoming dates (heavy routing)",
-        "small room (1,500 cap)",
-        "~1,500 cap (from venue type)",
-        "est. 1.4-2.3x face"
-      ]
-    },
-    {
-      "id": "vv17bZ_bGkmPcsej",
-      "name": "The Rock Orchestra",
-      "url": "https://www.ticketmaster.com/the-rock-orchestra-rochester-minnesota-09-10-2027/event/0600658BA5B7109C",
-      "segment": "Music",
-      "genre": "Rock",
-      "artists": [
-        "The Rock Orchestra"
-      ],
-      "artist_upcoming": 59,
-      "venue": "Mayo Civic Center Auditorium",
-      "city": "Rochester",
-      "state": "MN",
-      "capacity": 4000,
-      "capacity_source": "venue type",
-      "event_date": "2027-09-11T00:30:00Z",
-      "onsale_start": "2026-12-23T19:00:00Z",
-      "onsale_end": "2027-09-11T02:30:00Z",
-      "presales": [
-        {
-          "name": "Artist Presale",
-          "start": "2026-12-21T19:26:00Z",
-          "end": "2026-12-22T19:00:00Z",
-          "url": "",
-          "how": "Artist Presale"
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=The+Rock+Orchestra",
-      "score": 63,
-      "score_parts": {
-        "demand": 24.9,
-        "scarcity": 14.8,
-        "markup": 13.5,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.3,
-        2.0
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "59 upcoming dates (heavy routing)",
-        "~4,000 cap (from venue type)",
-        "est. 1.3-2.0x face",
-        "1 presale(s)"
-      ]
-    },
-    {
       "id": "G5vVZ__G7KMbY",
       "name": "JABBAWOCKEEZ - Timeless",
       "url": "https://www.ticketmaster.com/jabbawockeez-timeless-mashantucket-connecticut-04-03-2027/event/1D006593044F7630",
@@ -2586,7 +2396,7 @@
       "artists": [
         "Jabbawockeez"
       ],
-      "artist_upcoming": 431,
+      "artist_upcoming": 430,
       "venue": "Premier Theater at Foxwoods Resort Casino",
       "city": "Mashantucket",
       "state": "CT",
@@ -2623,7 +2433,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "431 upcoming dates (heavy routing)",
+        "430 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.4x face",
