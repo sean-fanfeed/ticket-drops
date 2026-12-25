@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-24T19:34:13Z",
-    "generated_local": "Thu 24 Dec, 12:34 PM",
-    "scanned": 168,
+    "generated_utc": "2026-12-25T14:16:53Z",
+    "generated_local": "Fri 25 Dec, 7:16 AM",
+    "scanned": 156,
     "surfaced": 33,
     "new": 0,
     "threshold": 60,
@@ -2396,7 +2396,7 @@
       "artists": [
         "Jabbawockeez"
       ],
-      "artist_upcoming": 430,
+      "artist_upcoming": 428,
       "venue": "Premier Theater at Foxwoods Resort Casino",
       "city": "Mashantucket",
       "state": "CT",
@@ -2433,7 +2433,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "430 upcoming dates (heavy routing)",
+        "428 upcoming dates (heavy routing)",
         "small room (2,200 cap)",
         "~2,200 cap (from venue type)",
         "est. 1.4-2.4x face",
