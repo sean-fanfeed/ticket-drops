@@ -98,7 +98,7 @@ padding:28px 16px;text-align:center;color:var(--ink3)}
   <header>
     <h1>Ticket drops</h1>
     <div class="sub"><span id="freshness"></span> &middot; 33 scoring
-      60+ of 158 on-sales</div>
+      60+ of 161 on-sales</div>
   </header>
 
   <div class="tabs" role="tablist">
@@ -406,9 +406,9 @@ document.querySelectorAll("[data-open]").forEach(b =>
 
 // say plainly how old the underlying pull is, in case a scheduled run was missed
 (function freshness() {
-  const built = dt("2026-12-25T17:54:55Z");
+  const built = dt("2026-12-25T18:58:39Z");
   const el = document.getElementById("freshness");
-  if (!built) { el.textContent = "Fri 25 Dec, 10:54 AM"; return; }
+  if (!built) { el.textContent = "Fri 25 Dec, 11:58 AM"; return; }
   const mins = Math.round((Date.now() - built) / 60000);
   const age = mins < 90 ? mins + " min ago"
             : mins < 36 * 60 ? Math.round(mins / 60) + "h ago"
