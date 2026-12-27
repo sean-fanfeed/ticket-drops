@@ -1,4 +1,4 @@
-32 ticket drops scoring 60+ in the next 14 days.
+29 ticket drops scoring 60+ in the next 14 days.
 
   64 - WWE
   Grand Casino Arena, Saint Paul MN
@@ -12,7 +12,7 @@
   Event Fri 19 Mar, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  81 - WWE
+  80 - WWE
   Shrine Expo Hall, Los Angeles CA
   On sale Mon 1 Jan, 11:00 AM (passed)
   Event Sun 7 Feb, 8:00 PM
@@ -24,34 +24,28 @@
   Event Sat 30 Jan, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  71 - WWE, WWE Friday Night SmackDown
+  70 - WWE, WWE Friday Night SmackDown
   Spectrum Center, Charlotte NC
   On sale Fri 15 May, 8:00 AM (passed)
   Event Fri 19 Feb, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  71 - WWE Holiday Live Tour, WWE
+  70 - WWE Holiday Live Tour, WWE
   Upstate Medical University Arena at The Oncenter War Memorial, Syracuse NY
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Sun 27 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  71 - WWE Holiday Live Tour, WWE
+  70 - WWE Holiday Live Tour, WWE
   Columbus Civic Center, Columbus GA
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Wed 30 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  69 - WWE Holiday Live Tour, WWE
+  68 - WWE Holiday Live Tour, WWE
   Hampton Coliseum, Hampton VA
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Sun 27 Dec, 5:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
-  68 - WWE Holiday Live Tour, WWE
-  Mohegan Arena at Casey Plaza, Wilkes Barre PA
-  On sale Fri 2 Oct, 8:00 AM (passed)
-  Event Sat 26 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
   68 - WWE, WWE Monday Night RAW
@@ -67,7 +61,13 @@
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
   67 - WWE Holiday Live Tour, WWE
-  Madison Square Garden, New York NY
+  Little Caesars Arena, Detroit MI
   On sale Fri 2 Oct, 8:00 AM (passed)
-  Event Sat 26 Dec, 5:30 PM
+  Event Tue 29 Dec, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  67 - WWE Holiday Live Tour, WWE
+  Bridgestone Arena, Nashville TN
+  On sale Fri 2 Oct, 9:00 AM (passed)
+  Event Tue 29 Dec, 6:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
