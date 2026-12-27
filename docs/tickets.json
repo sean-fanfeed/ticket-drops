@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_utc": "2026-12-27T13:58:14Z",
-    "generated_local": "Sun 27 Dec, 6:58 AM",
-    "scanned": 150,
+    "generated_utc": "2026-12-27T16:36:25Z",
+    "generated_local": "Sun 27 Dec, 9:36 AM",
+    "scanned": 152,
     "surfaced": 29,
     "new": 0,
     "threshold": 60,
@@ -1346,8 +1346,7 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE",
-        "WWE Friday Night SmackDown"
+        "WWE"
       ],
       "artist_upcoming": 37,
       "venue": "FedExForum",
