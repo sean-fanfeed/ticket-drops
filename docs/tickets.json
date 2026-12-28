@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-28T22:57:11Z",
-    "generated_local": "Mon 28 Dec, 3:57 PM",
-    "scanned": 273,
-    "surfaced": 29,
-    "new": 0,
+    "generated_utc": "2026-12-28T23:25:14Z",
+    "generated_local": "Mon 28 Dec, 4:25 PM",
+    "scanned": 279,
+    "surfaced": 31,
+    "new": 2,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -2098,6 +2098,101 @@
         "~1,500 cap (from venue type)",
         "est. 1.4-2.3x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "rZ7HnEZ1A4AZ4K",
+      "name": "Living Colour",
+      "url": "https://www.ticketweb.com/event/living-colour-club-la-tickets/15140553",
+      "segment": "Music",
+      "genre": "Alternative",
+      "artists": [
+        "Living Colour"
+      ],
+      "artist_upcoming": 18,
+      "venue": "Club LA",
+      "city": "Destin",
+      "state": "FL",
+      "capacity": 800,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-14T01:00:00Z",
+      "onsale_start": "2027-01-01T16:00:00Z",
+      "onsale_end": "2027-04-14T02:00:00Z",
+      "presales": [],
+      "price_min": 33.14,
+      "price_max": 47.29,
+      "seatgeek_url": "https://seatgeek.com/search?search=Living+Colour",
+      "score": 62,
+      "score_parts": {
+        "demand": 17.9,
+        "scarcity": 22.7,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": 45,
+      "est_resale_max": 99,
+      "reasons": [
+        "small room (800 cap)",
+        "~800 cap (from venue type)",
+        "est. 1.3-2.1x face"
+      ]
+    },
+    {
+      "id": "vvG1HZ__dQFJla",
+      "name": "Hailai Ahmu : Let's meet Concert",
+      "url": "https://www.ticketmaster.com/hailai-ahmu-lets-meet-concert-seattle-washington-02-24-2027/event/0F006590DA226AC9",
+      "segment": "Music",
+      "genre": "Pop",
+      "artists": [
+        "Hailai Amu \u6d77\u6765\u963f\u6728"
+      ],
+      "artist_upcoming": 3,
+      "venue": "McCaw Hall",
+      "city": "Seattle",
+      "state": "WA",
+      "capacity": 1500,
+      "capacity_source": "venue type",
+      "event_date": "2027-02-25T03:00:00Z",
+      "onsale_start": "2027-01-05T23:00:00Z",
+      "onsale_end": "2027-02-25T04:00:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2027-01-05T21:00:00Z",
+          "end": "2027-01-05T22:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Hailai+Amu+%E6%B5%B7%E6%9D%A5%E9%98%BF%E6%9C%A8",
+      "score": 60,
+      "score_parts": {
+        "demand": 8.4,
+        "scarcity": 19.6,
+        "markup": 24.5,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.65,
+        2.7
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,500 cap)",
+        "~1,500 cap (from venue type)",
+        "est. 1.6-2.7x face",
+        "1 presale(s)"
       ]
     },
     {
