@@ -1,12 +1,12 @@
-31 ticket drops scoring 60+ in the next 14 days.
+30 ticket drops scoring 60+ in the next 14 days.
 
-  64 - WWE
+  63 - WWE
   Grand Casino Arena, Saint Paul MN
   On sale Sun 31 Dec, 11:00 PM (passed)
   Event Fri 1 Jan, 6:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  64 - WWE
+  63 - WWE
   Rocket Arena, Cleveland OH
   On sale Sun 31 Dec, 11:00 PM (passed)
   Event Fri 19 Mar, 5:30 PM
@@ -18,7 +18,7 @@
   Event Sun 7 Feb, 8:00 PM
   Face TBA - est. resale 1.45-2.55x face (low conf)
 
-  71 - WWE
+  70 - WWE
   War Memorial Auditorium-FL, Fort Lauderdale FL
   On sale Mon 1 Jan, 11:00 AM (passed)
   Event Sat 30 Jan, 5:30 PM
@@ -36,31 +36,25 @@
   Event Wed 30 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  68 - WWE, WWE Monday Night RAW
-  Benchmark International Arena, Tampa FL
-  On sale Fri 2 Oct, 8:00 AM (passed)
-  Event Mon 28 Dec, 4:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
-  68 - WWE Holiday Live Tour, WWE
+  67 - WWE Holiday Live Tour, WWE
   PPG Paints Arena, Pittsburgh PA
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Wed 30 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  67 - WWE Holiday Live Tour, WWE
+  66 - WWE Holiday Live Tour, WWE
   Little Caesars Arena, Detroit MI
   On sale Fri 2 Oct, 8:00 AM (passed)
   Event Tue 29 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  67 - WWE Holiday Live Tour, WWE
+  66 - WWE Holiday Live Tour, WWE
   Bridgestone Arena, Nashville TN
   On sale Fri 2 Oct, 9:00 AM (passed)
   Event Tue 29 Dec, 6:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  68 - WWE, WWE Monday Night RAW
+  67 - WWE, WWE Monday Night RAW
   State Farm Arena, Atlanta GA
   On sale Wed 11 Nov, 8:00 AM (passed)
   Event Mon 15 Feb, 5:30 PM
@@ -70,4 +64,10 @@
   Gainbridge Fieldhouse, Indianapolis IN
   On sale Wed 11 Nov, 8:00 AM (passed)
   Event Mon 22 Feb, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  67 - WWE
+  Frost Bank Center, San Antonio TX
+  On sale Wed 11 Nov, 9:00 AM (passed)
+  Event Mon 4 Jan, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)

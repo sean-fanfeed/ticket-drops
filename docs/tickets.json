@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-28T23:25:14Z",
-    "generated_local": "Mon 28 Dec, 4:25 PM",
-    "scanned": 279,
-    "surfaced": 31,
-    "new": 2,
+    "generated_utc": "2026-12-29T15:26:09Z",
+    "generated_local": "Tue 29 Dec, 8:26 AM",
+    "scanned": 181,
+    "surfaced": 30,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -19,7 +19,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Grand Casino Arena",
       "city": "Saint Paul",
       "state": "MN",
@@ -32,9 +32,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 64,
+      "score": 63,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 6.0
@@ -62,7 +62,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "state": "OH",
@@ -75,9 +75,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 64,
+      "score": 63,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 6.0
@@ -105,7 +105,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Shrine Expo Hall",
       "city": "Los Angeles",
       "state": "CA",
@@ -120,7 +120,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 80,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 19.6,
         "markup": 20.8,
         "timing": 6.0
@@ -149,7 +149,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "War Memorial Auditorium-FL",
       "city": "Fort Lauderdale",
       "state": "FL",
@@ -162,9 +162,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 71,
+      "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 14.8,
         "markup": 16.1,
         "timing": 6.0
@@ -193,7 +193,7 @@
         "WWE",
         "WWE Friday Night SmackDown"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "state": "NC",
@@ -272,7 +272,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -302,7 +302,7 @@
         "WWE Holiday Live Tour",
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Columbus Civic Center",
       "city": "Columbus",
       "state": "GA",
@@ -395,7 +395,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE+Holiday+Live+Tour",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -416,109 +416,6 @@
       ]
     },
     {
-      "id": "vvG1VZ_8wMwM95",
-      "name": "Two Shows. One Night: WWE RAW & SmackDown",
-      "url": "https://www.ticketmaster.com/two-shows-one-night-wwe-raw-tampa-florida-12-28-2026/event/0D00650CB7CB75CB",
-      "segment": "Sports",
-      "genre": "Wrestling",
-      "artists": [
-        "WWE",
-        "WWE Monday Night RAW",
-        "WWE Friday Night SmackDown"
-      ],
-      "artist_upcoming": 35,
-      "venue": "Benchmark International Arena",
-      "city": "Tampa",
-      "state": "FL",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2026-12-28T23:30:00Z",
-      "onsale_start": "2026-10-02T14:00:00Z",
-      "onsale_end": "2026-12-29T01:30:00Z",
-      "presales": [
-        {
-          "name": "Presale",
-          "start": "2026-10-01T14:00:00Z",
-          "end": "2026-10-02T03:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-10-01T14:00:00Z",
-          "end": "2026-10-02T03:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-10-02T14:00:00Z",
-          "end": "2026-12-22T03:00:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "Cash In & Save Ticket Offer",
-          "start": "2026-10-05T14:00:00Z",
-          "end": "2026-10-13T03:59:00Z",
-          "url": "",
-          "how": "Cash In & Save Ticket Offer"
-        },
-        {
-          "name": "Very Nice, Very Evil Ticket Treat",
-          "start": "2026-10-30T14:00:00Z",
-          "end": "2026-11-02T04:59:00Z",
-          "url": "",
-          "how": "Very Nice, Very Evil Ticket Treat"
-        },
-        {
-          "name": "TM Holiday Offer",
-          "start": "2026-11-27T05:00:00Z",
-          "end": "2026-12-28T04:59:00Z",
-          "url": "",
-          "how": "TM Holiday Offer"
-        },
-        {
-          "name": "Black Friday Cyber Monday Offer",
-          "start": "2026-11-27T05:01:00Z",
-          "end": "2026-12-01T04:59:00Z",
-          "url": "",
-          "how": "Black Friday Cyber Monday Offer"
-        },
-        {
-          "name": "Club WWE Members Offer",
-          "start": "2026-11-25T15:00:00Z",
-          "end": "2026-12-01T04:59:00Z",
-          "url": "",
-          "how": ""
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 68,
-      "score_parts": {
-        "demand": 33.8,
-        "scarcity": 7.9,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": true,
-      "resale_multiple": [
-        1.3,
-        2.25
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "on your watchlist",
-        "~16,000 cap (from venue type)",
-        "est. 1.3-2.2x face",
-        "8 presale(s)"
-      ]
-    },
-    {
       "id": "1ApZkftGkduaB11",
       "name": "WWE Holiday Live Tour",
       "url": "https://www.ticketmaster.com/wwe-holiday-live-tour-pittsburgh-pennsylvania-12-30-2026/event/16006529CD27A28A",
@@ -528,7 +425,7 @@
         "WWE Holiday Live Tour",
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "PPG Paints Arena",
       "city": "Pittsburgh",
       "state": "PA",
@@ -591,9 +488,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE+Holiday+Live+Tour",
-      "score": 68,
+      "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -623,7 +520,7 @@
         "WWE Holiday Live Tour",
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Little Caesars Arena",
       "city": "Detroit",
       "state": "MI",
@@ -679,9 +576,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE+Holiday+Live+Tour",
-      "score": 67,
+      "score": 66,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 6.7,
         "markup": 16.1,
         "timing": 10.0
@@ -710,7 +607,7 @@
         "WWE Holiday Live Tour",
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Bridgestone Arena",
       "city": "Nashville",
       "state": "TN",
@@ -752,9 +649,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE+Holiday+Live+Tour",
-      "score": 67,
+      "score": 66,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 6.8,
         "markup": 16.1,
         "timing": 10.0
@@ -783,7 +680,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "state": "GA",
@@ -818,9 +715,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 68,
+      "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -849,7 +746,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "state": "IN",
@@ -886,7 +783,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 60,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 0.0,
         "markup": 16.1,
         "timing": 10.0
@@ -914,7 +811,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Frost Bank Center",
       "city": "San Antonio",
       "state": "TX",
@@ -1028,7 +925,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1048,6 +945,71 @@
       ]
     },
     {
+      "id": "vv1A7Zk4NGkeS9ket",
+      "name": "WWE Monday Night RAW",
+      "url": "https://www.ticketmaster.com/wwe-monday-night-raw-chicago-illinois-01-11-2027/event/04006563B35C60A9",
+      "segment": "Sports",
+      "genre": "Wrestling",
+      "artists": [
+        "WWE"
+      ],
+      "artist_upcoming": 33,
+      "venue": "United Center",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 23500,
+      "capacity_source": "exact",
+      "event_date": "2027-01-12T00:30:00Z",
+      "onsale_start": "2026-11-11T16:00:00Z",
+      "onsale_end": "2027-01-11T23:30:00Z",
+      "presales": [
+        {
+          "name": "Presale",
+          "start": "2026-11-10T16:00:00Z",
+          "end": "2026-11-11T05:59:00Z",
+          "url": "",
+          "how": ""
+        },
+        {
+          "name": "VIP Package Presale",
+          "start": "2026-11-10T16:00:00Z",
+          "end": "2026-11-11T04:00:00Z",
+          "url": "",
+          "how": "WWE is offering VIP Packages for this event."
+        },
+        {
+          "name": "VIP Package Onsale",
+          "start": "2026-11-11T16:00:00Z",
+          "end": "2027-01-05T04:00:00Z",
+          "url": "",
+          "how": "For events with prior presales, availability may be limited."
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
+      "score": 66,
+      "score_parts": {
+        "demand": 33.4,
+        "scarcity": 6.0,
+        "markup": 16.1,
+        "timing": 10.0
+      },
+      "confidence": "low",
+      "on_watchlist": true,
+      "resale_multiple": [
+        1.3,
+        2.25
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "on your watchlist",
+        "est. 1.3-2.2x face",
+        "3 presale(s)"
+      ]
+    },
+    {
       "id": "vvG1YZ_4hSVuni",
       "name": "WWE Friday Night SmackDown",
       "url": "https://www.ticketmaster.com/wwe-friday-night-smackdown-dallas-texas-02-12-2027/event/0C006556F3D0DAAC",
@@ -1056,7 +1018,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "American Airlines Center",
       "city": "Dallas",
       "state": "TX",
@@ -1098,9 +1060,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 67,
+      "score": 66,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 6.8,
         "markup": 16.1,
         "timing": 10.0
@@ -1120,80 +1082,16 @@
       ]
     },
     {
-      "id": "vv1A7Zk4NGkeS9ket",
-      "name": "WWE Monday Night RAW",
-      "url": "https://www.ticketmaster.com/wwe-monday-night-raw-chicago-illinois-01-11-2027/event/04006563B35C60A9",
-      "segment": "Sports",
-      "genre": "Wrestling",
-      "artists": [
-        "WWE"
-      ],
-      "artist_upcoming": 35,
-      "venue": "United Center",
-      "city": "Chicago",
-      "state": "IL",
-      "capacity": 23500,
-      "capacity_source": "exact",
-      "event_date": "2027-01-12T00:30:00Z",
-      "onsale_start": "2026-11-11T16:00:00Z",
-      "onsale_end": "2027-01-11T23:30:00Z",
-      "presales": [
-        {
-          "name": "Presale",
-          "start": "2026-11-10T16:00:00Z",
-          "end": "2026-11-11T05:59:00Z",
-          "url": "",
-          "how": ""
-        },
-        {
-          "name": "VIP Package Presale",
-          "start": "2026-11-10T16:00:00Z",
-          "end": "2026-11-11T04:00:00Z",
-          "url": "",
-          "how": "WWE is offering VIP Packages for this event."
-        },
-        {
-          "name": "VIP Package Onsale",
-          "start": "2026-11-11T16:00:00Z",
-          "end": "2027-01-05T04:00:00Z",
-          "url": "",
-          "how": "For events with prior presales, availability may be limited."
-        }
-      ],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 66,
-      "score_parts": {
-        "demand": 33.8,
-        "scarcity": 6.0,
-        "markup": 16.1,
-        "timing": 10.0
-      },
-      "confidence": "low",
-      "on_watchlist": true,
-      "resale_multiple": [
-        1.3,
-        2.25
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "on your watchlist",
-        "est. 1.3-2.2x face",
-        "3 presale(s)"
-      ]
-    },
-    {
       "id": "G5viZ_pKuUX5P",
       "name": "WWE Friday Night SmackDown",
       "url": "https://www.ticketmaster.com/wwe-friday-night-smackdown-memphis-tennessee-01-08-2027/event/1B006564CDDBE2E5",
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "WWE Friday Night SmackDown"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "FedExForum",
       "city": "Memphis",
       "state": "TN",
@@ -1237,7 +1135,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 60,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 0.0,
         "markup": 16.1,
         "timing": 10.0
@@ -1266,7 +1164,7 @@
         "WWE",
         "WWE Raw"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Honda Center",
       "city": "Anaheim",
       "state": "CA",
@@ -1303,7 +1201,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1332,7 +1230,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Climate Pledge Arena",
       "city": "Seattle",
       "state": "WA",
@@ -1388,9 +1286,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 68,
+      "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1419,7 +1317,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Moda Center",
       "city": "Portland",
       "state": "OR",
@@ -1482,9 +1380,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 67,
+      "score": 66,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.0,
         "markup": 16.1,
         "timing": 10.0
@@ -1513,7 +1411,7 @@
         "WWE",
         "WWE Elimination Chamber"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Prudential Center",
       "city": "Newark",
       "state": "NJ",
@@ -1543,7 +1441,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1572,7 +1470,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "KeyBank Center",
       "city": "Buffalo",
       "state": "NY",
@@ -1609,7 +1507,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1639,7 +1537,7 @@
         "WWE",
         "WWE Road to WrestleMania"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "PPL Center",
       "city": "Allentown",
       "state": "PA",
@@ -1683,7 +1581,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1713,7 +1611,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "CFG Bank Arena",
       "city": "Baltimore",
       "state": "MD",
@@ -1755,9 +1653,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 68,
+      "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1787,7 +1685,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Colonial Life Arena",
       "city": "Columbia",
       "state": "SC",
@@ -1822,9 +1720,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 68,
+      "score": 67,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1853,7 +1751,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "TD Garden",
       "city": "Boston",
       "state": "MA",
@@ -1895,9 +1793,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 67,
+      "score": 66,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 6.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1926,7 +1824,7 @@
         "WWE",
         "Saturday Night\u2019s Main Event"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Kia Center",
       "city": "Orlando",
       "state": "FL",
@@ -1970,7 +1868,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -2205,7 +2103,7 @@
         "WWE",
         "WWE Road to WrestleMania"
       ],
-      "artist_upcoming": 35,
+      "artist_upcoming": 33,
       "venue": "Capital One Arena",
       "city": "Washington",
       "state": "DC",
@@ -2247,9 +2145,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 61,
+      "score": 60,
       "score_parts": {
-        "demand": 33.8,
+        "demand": 33.4,
         "scarcity": 6.7,
         "markup": 16.1,
         "timing": 4.0
