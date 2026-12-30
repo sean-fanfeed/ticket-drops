@@ -1,4 +1,4 @@
-30 ticket drops scoring 60+ in the next 14 days.
+26 ticket drops scoring 60+ in the next 14 days.
 
   63 - WWE
   Grand Casino Arena, Saint Paul MN
@@ -42,32 +42,32 @@
   Event Wed 30 Dec, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  66 - WWE Holiday Live Tour, WWE
-  Little Caesars Arena, Detroit MI
-  On sale Fri 2 Oct, 8:00 AM (passed)
-  Event Tue 29 Dec, 5:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
-  66 - WWE Holiday Live Tour, WWE
-  Bridgestone Arena, Nashville TN
-  On sale Fri 2 Oct, 9:00 AM (passed)
-  Event Tue 29 Dec, 6:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
   67 - WWE, WWE Monday Night RAW
   State Farm Arena, Atlanta GA
   On sale Wed 11 Nov, 8:00 AM (passed)
   Event Mon 15 Feb, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  60 - WWE
-  Gainbridge Fieldhouse, Indianapolis IN
-  On sale Wed 11 Nov, 8:00 AM (passed)
-  Event Mon 22 Feb, 5:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
-
   67 - WWE
   Frost Bank Center, San Antonio TX
   On sale Wed 11 Nov, 9:00 AM (passed)
   Event Mon 4 Jan, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  66 - WWE
+  American Airlines Center, Dallas TX
+  On sale Wed 11 Nov, 9:00 AM (passed)
+  Event Fri 12 Feb, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  65 - WWE
+  United Center, Chicago IL
+  On sale Wed 11 Nov, 9:00 AM (passed)
+  Event Mon 11 Jan, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  70 - WWE, WWE Raw
+  Honda Center, Anaheim CA
+  On sale Wed 11 Nov, 11:00 AM (passed)
+  Event Mon 8 Feb, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
