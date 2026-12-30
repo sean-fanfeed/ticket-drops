@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-30T14:42:14Z",
-    "generated_local": "Wed 30 Dec, 7:42 AM",
-    "scanned": 176,
-    "surfaced": 26,
-    "new": 0,
+    "generated_utc": "2026-12-30T17:16:15Z",
+    "generated_local": "Wed 30 Dec, 10:16 AM",
+    "scanned": 207,
+    "surfaced": 27,
+    "new": 1,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -1698,6 +1698,49 @@
         "~1,500 cap (from venue type)",
         "est. 1.4-2.3x face",
         "2 presale(s)"
+      ]
+    },
+    {
+      "id": "rZ7HnEZ1A4A7fN",
+      "name": "The Rock and Roll Playhouse plays Music of Chappell Roan + More for Kids",
+      "url": "https://www.ticketweb.com/event/the-rock-and-roll-playhouse-thalia-hall-tickets/15144523",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "The Rock and Roll Playhouse"
+      ],
+      "artist_upcoming": 27,
+      "venue": "Thalia Hall",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 1500,
+      "capacity_source": "venue type",
+      "event_date": "2027-01-24T17:30:00Z",
+      "onsale_start": "2026-12-30T17:00:00Z",
+      "onsale_end": "2027-01-24T17:30:00Z",
+      "presales": [],
+      "price_min": 20.03,
+      "price_max": 20.03,
+      "seatgeek_url": "https://seatgeek.com/search?search=The+Rock+and+Roll+Playhouse",
+      "score": 61,
+      "score_parts": {
+        "demand": 20.3,
+        "scarcity": 19.6,
+        "markup": 15.1,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": 27,
+      "est_resale_max": 42,
+      "reasons": [
+        "small room (1,500 cap)",
+        "~1,500 cap (from venue type)",
+        "est. 1.3-2.1x face"
       ]
     },
     {
