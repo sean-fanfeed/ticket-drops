@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_utc": "2026-12-31T14:53:22Z",
-    "generated_local": "Thu 31 Dec, 7:53 AM",
-    "scanned": 173,
-    "surfaced": 23,
+    "generated_utc": "2026-12-31T17:29:43Z",
+    "generated_local": "Thu 31 Dec, 10:29 AM",
+    "scanned": 185,
+    "surfaced": 24,
     "new": 1,
     "threshold": 60,
     "days": 14,
@@ -1416,6 +1416,51 @@
       ]
     },
     {
+      "id": "vvG1YZ__buiyjo",
+      "name": "LIFT OFF!!",
+      "url": "https://www.ticketmaster.com/lift-off-dallas-texas-04-11-2027/event/0C0065960DB39711",
+      "segment": "Music",
+      "genre": "World",
+      "artists": [
+        "Adnan Sami",
+        "Broadway Dallas"
+      ],
+      "artist_upcoming": 116,
+      "venue": "Music Hall At Fair Park",
+      "city": "Dallas",
+      "state": "TX",
+      "capacity": 1800,
+      "capacity_source": "venue type",
+      "event_date": "2027-04-12T00:30:00Z",
+      "onsale_start": "2027-01-05T16:00:00Z",
+      "onsale_end": "2027-04-12T00:30:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Adnan+Sami",
+      "score": 65,
+      "score_parts": {
+        "demand": 28,
+        "scarcity": 18.7,
+        "markup": 15.1,
+        "timing": 3.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.35,
+        2.1
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "116 upcoming dates (heavy routing)",
+        "small room (1,800 cap)",
+        "~1,800 cap (from venue type)",
+        "est. 1.4-2.1x face"
+      ]
+    },
+    {
       "id": "vvG1HZ__dQFJla",
       "name": "Hailai Ahmu : Let's meet Concert",
       "url": "https://www.ticketmaster.com/hailai-ahmu-lets-meet-concert-seattle-washington-02-24-2027/event/0F006590DA226AC9",
@@ -1474,8 +1519,7 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE",
-        "WWE Friday Night SmackDown"
+        "WWE"
       ],
       "artist_upcoming": 31,
       "venue": "PPG Paints Arena",
