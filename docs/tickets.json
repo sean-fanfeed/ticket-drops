@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-31T18:58:25Z",
-    "generated_local": "Thu 31 Dec, 11:58 AM",
-    "scanned": 189,
-    "surfaced": 24,
-    "new": 0,
+    "generated_utc": "2026-12-31T20:11:06Z",
+    "generated_local": "Thu 31 Dec, 1:11 PM",
+    "scanned": 191,
+    "surfaced": 25,
+    "new": 1,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -1510,6 +1510,66 @@
         "~1,500 cap (from venue type)",
         "est. 1.6-2.7x face",
         "1 presale(s)"
+      ]
+    },
+    {
+      "id": "vv17bZ__GkX4lglH",
+      "name": "The Rock Orchestra By Candlelight",
+      "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-sioux-city-iowa-09-14-2027/event/0600659F95AF5AFC",
+      "segment": "Music",
+      "genre": "Rock",
+      "artists": [
+        "The Rock Orchestra"
+      ],
+      "artist_upcoming": 60,
+      "venue": "Orpheum Theatre Sioux City",
+      "city": "Sioux City",
+      "state": "IA",
+      "capacity": 2200,
+      "capacity_source": "venue type",
+      "event_date": "2027-09-15T00:30:00Z",
+      "onsale_start": "2027-01-07T19:00:00Z",
+      "onsale_end": "2027-09-15T02:30:00Z",
+      "presales": [
+        {
+          "name": "Artist Presale",
+          "start": "2027-01-05T19:00:00Z",
+          "end": "2027-01-07T19:00:00Z",
+          "url": "",
+          "how": "Artist Presale"
+        },
+        {
+          "name": "Venue Presale",
+          "start": "2027-01-06T19:00:00Z",
+          "end": "2027-01-07T19:00:00Z",
+          "url": "",
+          "how": "Venue Presale"
+        }
+      ],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=The+Rock+Orchestra",
+      "score": 68,
+      "score_parts": {
+        "demand": 25.0,
+        "scarcity": 17.7,
+        "markup": 18.2,
+        "timing": 7.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.45,
+        2.3
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "60 upcoming dates (heavy routing)",
+        "small room (2,200 cap)",
+        "~2,200 cap (from venue type)",
+        "est. 1.4-2.3x face",
+        "2 presale(s)"
       ]
     },
     {
