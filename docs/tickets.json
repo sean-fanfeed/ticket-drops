@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2027-01-01T17:41:26Z",
-    "generated_local": "Fri 1 Jan, 10:41 AM",
-    "scanned": 189,
+    "generated_utc": "2027-01-01T18:59:34Z",
+    "generated_local": "Fri 1 Jan, 11:59 AM",
+    "scanned": 192,
     "surfaced": 27,
-    "new": 1,
+    "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
