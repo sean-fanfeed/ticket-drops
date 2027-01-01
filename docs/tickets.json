@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-12-31T20:35:32Z",
-    "generated_local": "Thu 31 Dec, 1:35 PM",
-    "scanned": 193,
-    "surfaced": 25,
-    "new": 0,
+    "generated_utc": "2027-01-01T15:22:37Z",
+    "generated_local": "Fri 1 Jan, 8:22 AM",
+    "scanned": 179,
+    "surfaced": 26,
+    "new": 1,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
@@ -1416,6 +1416,48 @@
       ]
     },
     {
+      "id": "vvG1VZ_bIeCUlP",
+      "name": "Warrior Family Foundation Benefit Concert ft Kip Moore",
+      "url": "https://www.ticketmaster.com/warrior-family-foundation-benefit-concert-ft-miami-beach-florida-03-03-2027/event/0D00658A023B6AE5",
+      "segment": "Music",
+      "genre": "Country",
+      "artists": [
+        "Kip Moore"
+      ],
+      "artist_upcoming": 5,
+      "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+      "city": "Miami Beach",
+      "state": "FL",
+      "capacity": 1150,
+      "capacity_source": "exact",
+      "event_date": "2027-03-04T00:00:00Z",
+      "onsale_start": "2027-01-05T15:00:00Z",
+      "onsale_end": "2027-03-04T02:00:00Z",
+      "presales": [],
+      "price_min": null,
+      "price_max": null,
+      "seatgeek_url": "https://seatgeek.com/search?search=Kip+Moore",
+      "score": 60,
+      "score_parts": {
+        "demand": 10.9,
+        "scarcity": 20.9,
+        "markup": 22.4,
+        "timing": 6.0
+      },
+      "confidence": "low",
+      "on_watchlist": false,
+      "resale_multiple": [
+        1.55,
+        2.6
+      ],
+      "est_resale_min": null,
+      "est_resale_max": null,
+      "reasons": [
+        "small room (1,150 cap)",
+        "est. 1.5-2.6x face"
+      ]
+    },
+    {
       "id": "vvG1YZ__buiyjo",
       "name": "LIFT OFF!!",
       "url": "https://www.ticketmaster.com/lift-off-dallas-texas-04-11-2027/event/0C0065960DB39711",
@@ -1425,7 +1467,7 @@
         "Adnan Sami",
         "Broadway Dallas"
       ],
-      "artist_upcoming": 116,
+      "artist_upcoming": 115,
       "venue": "Music Hall At Fair Park",
       "city": "Dallas",
       "state": "TX",
@@ -1454,7 +1496,7 @@
       "est_resale_min": null,
       "est_resale_max": null,
       "reasons": [
-        "116 upcoming dates (heavy routing)",
+        "115 upcoming dates (heavy routing)",
         "small room (1,800 cap)",
         "~1,800 cap (from venue type)",
         "est. 1.4-2.1x face"
@@ -1579,7 +1621,8 @@
       "segment": "Sports",
       "genre": "Wrestling",
       "artists": [
-        "WWE"
+        "WWE",
+        "WWE Friday Night SmackDown"
       ],
       "artist_upcoming": 31,
       "venue": "PPG Paints Arena",
