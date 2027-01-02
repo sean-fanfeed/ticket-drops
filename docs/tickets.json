@@ -1,58 +1,15 @@
 {
   "meta": {
-    "generated_utc": "2027-01-01T20:54:39Z",
-    "generated_local": "Fri 1 Jan, 1:54 PM",
-    "scanned": 194,
-    "surfaced": 27,
+    "generated_utc": "2027-01-02T14:02:59Z",
+    "generated_local": "Sat 2 Jan, 7:02 AM",
+    "scanned": 113,
+    "surfaced": 24,
     "new": 0,
     "threshold": 60,
     "days": 14,
     "seatgeek": false
   },
   "events": [
-    {
-      "id": "Z7r9jZ1AAAvqf",
-      "name": "WWE Holiday Live Tour\r\nOn Sale Now\r\nWWE Holiday Live Tour\r\nOn Sale Now\r\nWWE Holiday Live Tour",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvqf",
-      "segment": "Sports",
-      "genre": "Wrestling",
-      "artists": [
-        "WWE"
-      ],
-      "artist_upcoming": 31,
-      "venue": "Grand Casino Arena",
-      "city": "Saint Paul",
-      "state": "MN",
-      "capacity": 16000,
-      "capacity_source": "venue type",
-      "event_date": "2027-01-02T01:30:00Z",
-      "onsale_start": "1900-01-01T06:00:00Z",
-      "onsale_end": "2027-01-02T01:30:00Z",
-      "presales": [],
-      "price_min": null,
-      "price_max": null,
-      "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 63,
-      "score_parts": {
-        "demand": 33.1,
-        "scarcity": 7.9,
-        "markup": 16.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": true,
-      "resale_multiple": [
-        1.3,
-        2.25
-      ],
-      "est_resale_min": null,
-      "est_resale_max": null,
-      "reasons": [
-        "on your watchlist",
-        "~16,000 cap (from venue type)",
-        "est. 1.3-2.2x face"
-      ]
-    },
     {
       "id": "Z7r9jZ1AAAI_b",
       "name": "WWE Friday Night Smackdown",
@@ -62,7 +19,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "state": "OH",
@@ -77,7 +34,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 63,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 6.0
@@ -105,7 +62,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Shrine Expo Hall",
       "city": "Los Angeles",
       "state": "CA",
@@ -118,9 +75,9 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
-      "score": 80,
+      "score": 79,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 19.6,
         "markup": 20.8,
         "timing": 6.0
@@ -149,7 +106,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "War Memorial Auditorium-FL",
       "city": "Fort Lauderdale",
       "state": "FL",
@@ -164,7 +121,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 70,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 14.8,
         "markup": 16.1,
         "timing": 6.0
@@ -193,7 +150,7 @@
         "WWE",
         "WWE Friday Night SmackDown"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "state": "NC",
@@ -272,7 +229,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -302,7 +259,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "state": "GA",
@@ -339,7 +296,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 67,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -368,7 +325,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Frost Bank Center",
       "city": "San Antonio",
       "state": "TX",
@@ -482,7 +439,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 66,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.2,
         "markup": 16.1,
         "timing": 10.0
@@ -510,7 +467,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "American Airlines Center",
       "city": "Dallas",
       "state": "TX",
@@ -554,7 +511,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 66,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 6.8,
         "markup": 16.1,
         "timing": 10.0
@@ -582,7 +539,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "United Center",
       "city": "Chicago",
       "state": "IL",
@@ -619,7 +576,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 65,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 6.0,
         "markup": 16.1,
         "timing": 10.0
@@ -648,7 +605,7 @@
         "WWE",
         "WWE Raw"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Honda Center",
       "city": "Anaheim",
       "state": "CA",
@@ -685,7 +642,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -714,7 +671,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Climate Pledge Arena",
       "city": "Seattle",
       "state": "WA",
@@ -772,7 +729,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 67,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -801,7 +758,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Moda Center",
       "city": "Portland",
       "state": "OR",
@@ -866,7 +823,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 66,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.0,
         "markup": 16.1,
         "timing": 10.0
@@ -895,7 +852,7 @@
         "WWE",
         "WWE Elimination Chamber"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Prudential Center",
       "city": "Newark",
       "state": "NJ",
@@ -925,7 +882,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -954,7 +911,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "KeyBank Center",
       "city": "Buffalo",
       "state": "NY",
@@ -991,7 +948,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1021,7 +978,7 @@
         "WWE",
         "WWE Road to WrestleMania"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "PPL Center",
       "city": "Allentown",
       "state": "PA",
@@ -1065,7 +1022,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1095,7 +1052,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "CFG Bank Arena",
       "city": "Baltimore",
       "state": "MD",
@@ -1139,7 +1096,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 67,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1169,7 +1126,7 @@
         "WWE",
         "WWE Monday Night RAW"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Colonial Life Arena",
       "city": "Columbia",
       "state": "SC",
@@ -1206,7 +1163,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 67,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1235,7 +1192,7 @@
       "artists": [
         "WWE"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "TD Garden",
       "city": "Boston",
       "state": "MA",
@@ -1279,7 +1236,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 66,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 6.9,
         "markup": 16.1,
         "timing": 10.0
@@ -1308,7 +1265,7 @@
         "WWE",
         "Saturday Night\u2019s Main Event"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Kia Center",
       "city": "Orlando",
       "state": "FL",
@@ -1352,7 +1309,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 69,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 10.2,
         "markup": 16.1,
         "timing": 10.0
@@ -1370,92 +1327,6 @@
         "~10,000 cap (from venue type)",
         "est. 1.3-2.2x face",
         "4 presale(s)"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A4A9OK",
-      "name": "Line Dance Night - Denim Edition",
-      "url": "https://www.ticketweb.com/event/line-dance-night-diamondback-music-hall-tickets/15157813",
-      "segment": "Music",
-      "genre": "Country",
-      "artists": [
-        "Line Dancing & Game Night"
-      ],
-      "artist_upcoming": 10,
-      "venue": "Diamondback Music Hall",
-      "city": "Belleville",
-      "state": "MI",
-      "capacity": 1800,
-      "capacity_source": "venue type",
-      "event_date": "2027-01-23T01:00:00Z",
-      "onsale_start": "2027-01-01T13:10:00Z",
-      "onsale_end": "2027-01-23T06:30:00Z",
-      "presales": [],
-      "price_min": 13.35,
-      "price_max": 25.69,
-      "seatgeek_url": "https://seatgeek.com/search?search=Line+Dancing+%26+Game+Night",
-      "score": 62,
-      "score_parts": {
-        "demand": 14.6,
-        "scarcity": 18.7,
-        "markup": 22.4,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.55,
-        2.6
-      ],
-      "est_resale_min": 21,
-      "est_resale_max": 67,
-      "reasons": [
-        "small room (1,800 cap)",
-        "~1,800 cap (from venue type)",
-        "est. 1.5-2.6x face"
-      ]
-    },
-    {
-      "id": "rZ7HnEZ1A4AZ4K",
-      "name": "Living Colour",
-      "url": "https://www.ticketweb.com/event/living-colour-club-la-tickets/15140553",
-      "segment": "Music",
-      "genre": "Alternative",
-      "artists": [
-        "Living Colour"
-      ],
-      "artist_upcoming": 18,
-      "venue": "Club LA",
-      "city": "Destin",
-      "state": "FL",
-      "capacity": 800,
-      "capacity_source": "venue type",
-      "event_date": "2027-04-14T01:00:00Z",
-      "onsale_start": "2027-01-01T16:00:00Z",
-      "onsale_end": "2027-04-14T02:00:00Z",
-      "presales": [],
-      "price_min": 33.14,
-      "price_max": 47.29,
-      "seatgeek_url": "https://seatgeek.com/search?search=Living+Colour",
-      "score": 62,
-      "score_parts": {
-        "demand": 17.9,
-        "scarcity": 22.7,
-        "markup": 15.1,
-        "timing": 6.0
-      },
-      "confidence": "low",
-      "on_watchlist": false,
-      "resale_multiple": [
-        1.35,
-        2.1
-      ],
-      "est_resale_min": 45,
-      "est_resale_max": 99,
-      "reasons": [
-        "small room (800 cap)",
-        "~800 cap (from venue type)",
-        "est. 1.3-2.1x face"
       ]
     },
     {
@@ -1575,12 +1446,12 @@
       "price_min": null,
       "price_max": null,
       "seatgeek_url": "https://seatgeek.com/search?search=Hailai+Amu+%E6%B5%B7%E6%9D%A5%E9%98%BF%E6%9C%A8",
-      "score": 60,
+      "score": 62,
       "score_parts": {
         "demand": 8.4,
         "scarcity": 19.6,
         "markup": 24.5,
-        "timing": 7.0
+        "timing": 10.0
       },
       "confidence": "low",
       "on_watchlist": false,
@@ -1667,7 +1538,7 @@
         "WWE",
         "WWE Friday Night SmackDown"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "PPG Paints Arena",
       "city": "Pittsburgh",
       "state": "PA",
@@ -1718,7 +1589,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 61,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 7.9,
         "markup": 16.1,
         "timing": 4.0
@@ -1748,7 +1619,7 @@
         "WWE",
         "WWE Road to WrestleMania"
       ],
-      "artist_upcoming": 31,
+      "artist_upcoming": 30,
       "venue": "Capital One Arena",
       "city": "Washington",
       "state": "DC",
@@ -1792,7 +1663,7 @@
       "seatgeek_url": "https://seatgeek.com/search?search=WWE",
       "score": 60,
       "score_parts": {
-        "demand": 33.1,
+        "demand": 32.9,
         "scarcity": 6.7,
         "markup": 16.1,
         "timing": 4.0

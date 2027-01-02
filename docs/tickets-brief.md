@@ -1,10 +1,4 @@
-27 ticket drops scoring 60+ in the next 14 days.
-
-  63 - WWE
-  Grand Casino Arena, Saint Paul MN
-  On sale Sun 31 Dec, 11:00 PM (passed)
-  Event Fri 1 Jan, 6:30 PM
-  Face TBA - est. resale 1.3-2.25x face (low conf)
+24 ticket drops scoring 60+ in the next 14 days.
 
   63 - WWE
   Rocket Arena, Cleveland OH
@@ -12,7 +6,7 @@
   Event Fri 19 Mar, 5:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
 
-  80 - WWE
+  79 - WWE
   Shrine Expo Hall, Los Angeles CA
   On sale Mon 1 Jan, 11:00 AM (passed)
   Event Sun 7 Feb, 8:00 PM
@@ -70,4 +64,10 @@
   Moda Center, Portland OR
   On sale Wed 11 Nov, 11:00 AM (passed)
   Event Fri 29 Jan, 5:30 PM
+  Face TBA - est. resale 1.3-2.25x face (low conf)
+
+  69 - WWE, WWE Elimination Chamber
+  Prudential Center, Newark NJ
+  On sale Fri 4 Dec, 8:00 AM (passed)
+  Event Sat 27 Feb, 3:30 PM
   Face TBA - est. resale 1.3-2.25x face (low conf)
